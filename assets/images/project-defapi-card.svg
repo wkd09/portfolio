@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="40" x2="1090" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#18232e"/><stop offset="1" stop-color="#080b10"/></linearGradient>
+    <linearGradient id="line" x1="168" y1="200" x2="1008" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#8bd3ff" stop-opacity=".76"/><stop offset="1" stop-color="#8bd3ff" stop-opacity=".08"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v800H0z"/>
+  <circle cx="890" cy="236" r="235" fill="#3187b6" fill-opacity=".08"/>
+  <path stroke="#fff" stroke-opacity=".08" d="M0 120h1200M0 680h1200M120 0v800M1080 0v800"/>
+  <rect x="154" y="152" width="892" height="496" rx="18" fill="#0c1118" stroke="#9bb3c6" stroke-opacity=".25"/>
+  <path stroke="#fff" stroke-opacity=".1" d="M154 226h892"/>
+  <circle cx="196" cy="190" r="7" fill="#8bd3ff"/><circle cx="222" cy="190" r="7" fill="#dce6ef" fill-opacity=".35"/><circle cx="248" cy="190" r="7" fill="#dce6ef" fill-opacity=".2"/>
+  <text x="194" y="292" fill="#9ba9b7" font-family="monospace" font-size="18" letter-spacing="5">SECURITY SCAN / FINDING CONTRACT</text>
+  <text x="190" y="390" fill="#f0f4f7" font-family="Arial,sans-serif" font-size="62" font-weight="700">Finding Pipeline</text>
+  <path stroke="url(#line)" stroke-width="2" d="M194 430h750"/>
+  <rect x="194" y="478" width="228" height="94" rx="9" fill="#111a23" stroke="#8bd3ff" stroke-opacity=".32"/>
+  <rect x="486" y="478" width="228" height="94" rx="9" fill="#111a23" stroke="#8bd3ff" stroke-opacity=".32"/>
+  <rect x="778" y="478" width="228" height="94" rx="9" fill="#111a23" stroke="#8bd3ff" stroke-opacity=".32"/>
+  <text x="224" y="534" fill="#cbd5df" font-family="monospace" font-size="18">SCANNER</text><text x="516" y="534" fill="#cbd5df" font-family="monospace" font-size="18">NORMALIZE</text><text x="808" y="534" fill="#cbd5df" font-family="monospace" font-size="18">REVIEW</text>
+  <path stroke="#8bd3ff" stroke-opacity=".5" stroke-width="2" d="M430 525h42m250 0h42"/><path stroke="#8bd3ff" stroke-width="2" d="m462 517 10 8-10 8m292-8 10 8-10 8"/>
+  <text x="194" y="610" fill="#8bd3ff" font-family="monospace" font-size="15" letter-spacing="3">SEMgrep · TRIVY · CODEQL</text>
+</svg>

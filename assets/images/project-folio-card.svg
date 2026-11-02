@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="110" y1="32" x2="1080" y2="788" gradientUnits="userSpaceOnUse"><stop stop-color="#25313a"/><stop offset="1" stop-color="#090b0f"/></linearGradient>
+    <linearGradient id="paper" x1="410" y1="158" x2="810" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#f3f5f7"/><stop offset="1" stop-color="#cdd7df"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v800H0z"/>
+  <circle cx="256" cy="248" r="240" fill="#8bd3ff" fill-opacity=".06"/><circle cx="960" cy="640" r="330" fill="#8bd3ff" fill-opacity=".045"/>
+  <path stroke="#fff" stroke-opacity=".07" d="M0 120h1200M0 680h1200M120 0v800M1080 0v800"/>
+  <rect x="353" y="136" width="482" height="540" rx="12" fill="#000" fill-opacity=".24" transform="rotate(5 353 136)"/>
+  <rect x="340" y="124" width="482" height="540" rx="12" fill="url(#paper)" transform="rotate(-4 340 124)"/>
+  <text x="408" y="255" fill="#28323b" font-family="monospace" font-size="18" letter-spacing="5" transform="rotate(-4 408 255)">DOCUMENT INTELLIGENCE</text>
+  <text x="396" y="347" fill="#111820" font-family="Arial,sans-serif" font-size="49" font-weight="700" transform="rotate(-4 396 347)">OCR → INSIGHT</text>
+  <path stroke="#6e899a" stroke-opacity=".55" stroke-width="2" d="m397 382 365-26m-358 66 365-26m-358 66 365-26m-358 66 260-19"/>
+  <rect x="688" y="487" width="116" height="74" rx="8" fill="#dce8ef" stroke="#7b9bad" transform="rotate(-4 688 487)"/>
+  <path stroke="#47758f" stroke-width="5" d="m716 525 19 14 38-43"/>
+  <circle cx="908" cy="268" r="3" fill="#d9efff"/><circle cx="948" cy="302" r="2" fill="#d9efff"/><circle cx="978" cy="242" r="2" fill="#d9efff"/><circle cx="930" cy="350" r="2" fill="#d9efff"/>
+  <text x="876" y="410" fill="#b4c4d0" font-family="monospace" font-size="15" letter-spacing="3">OCR → ANALYZE</text>
+</svg>

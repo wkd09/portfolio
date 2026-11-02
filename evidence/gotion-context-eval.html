@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gotion Agent 멀티턴 문맥 비교 평가의 조건, 결과, 해석 범위">
+  <title>Gotion Agent 문맥 비교 평가 — 장준민</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../portfolio.css?v=20261102a">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header"><div class="shell header-inner"><a class="brand" href="../generated-page.html#main">JANGJUNMIN<span>./</span></a><nav class="primary-nav" aria-label="평가 문서 메뉴"><a href="../generated-page.html#project-gotion/evaluation">포트폴리오로 돌아가기</a></nav></div></header>
+  <main class="shell detail evidence-page" id="main" tabindex="-1">
+    <header class="detail-header">
+      <p class="eyebrow">Evaluation record / 2026-09-30</p>
+      <h1>Gotion Agent<br>멀티턴 문맥 비교</h1>
+      <p class="lede">이 페이지는 로컬 Gotion 저장소의 평가 문서에서 포트폴리오 공개용으로 조건과 집계 수치만 옮긴 요약입니다. 사례별 대화 원문과 결과 파일은 공개하지 않았으며, 공개 원본 저장소 링크도 제공되지 않았습니다.</p>
+    </header>
+    <section class="detail-section" aria-labelledby="method-heading">
+      <div class="detail-heading"><p class="eyebrow">01 / Method</p><h2 id="method-heading">평가 조건</h2></div>
+      <div class="detail-content">
+        <ul class="evidence-list">
+          <li>고정 멀티턴 사례 15건: 일반 대화 13건, 노트 답변 2건. 개선 전·후 각 사례를 한 번씩 실행했습니다.</li>
+          <li>모델: <code>gpt-4o-mini-2024-07-18</code>, temperature 0. 동일 Agent 그래프에서 규칙 Planner·Critic·Executor와 실제 LLM 답변 Tool을 사용했습니다.</li>
+          <li>변경한 항목은 답변 Tool에 제공한 대화 문맥입니다. 개선 전은 서버 최근 메시지 8개(메시지당 1,000자 제한)와 chat 최근 6개를 사용했고, 개선 후는 문맥 예산을 적용했습니다.</li>
+          <li>저장된 최종 답변을 사례별 필수 사실·형식 기준으로 검토했습니다. LLM Planner와 실제 DB 검색은 제외했습니다.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="detail-section" aria-labelledby="result-heading">
+      <div class="detail-heading"><p class="eyebrow">02 / Results</p><h2 id="result-heading">비교 결과</h2></div>
+      <div class="detail-content">
+        <div class="metric-table-wrap" role="region" aria-label="Gotion evaluation metrics" tabindex="0"><table class="metric-table">
+          <thead><tr><th scope="col">지표</th><th scope="col">개선 전</th><th scope="col">개선 후</th><th scope="col">변화</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">사례별 답변 기준 충족</th><td>8/15 · 53.3%</td><td>13/15 · 86.7%</td><td>+5건</td></tr>
+            <tr><th scope="row">모델 보고 입력 토큰</th><td>17,577</td><td>9,551</td><td>−45.7%</td></tr>
+            <tr><th scope="row">입력·출력 토큰 합계</th><td>20,469</td><td>12,453</td><td>−39.2%</td></tr>
+            <tr><th scope="row">답변 호출 추정 비용</th><td>$0.003921</td><td>$0.002675</td><td>−31.8%</td></tr>
+            <tr><th scope="row">응답 지연시간 p50</th><td>1,596 ms</td><td>1,225 ms</td><td>−371 ms</td></tr>
+            <tr><th scope="row">응답 지연시간 p95</th><td>7,683 ms</td><td>7,771 ms</td><td>+88 ms</td></tr>
+          </tbody>
+        </table></div>
+        <p class="evidence-note">비용은 15건 답변 호출의 추정 합계입니다. 모델이 반환한 입력·출력·캐시 토큰에 평가 기록의 당시 단가를 적용했습니다. 실제 청구액이나 전체 Agent/API 비용이 아닙니다. 캐시 토큰은 실행 순서의 영향을 받습니다.</p>
+      </div>
+    </section>
+    <section class="detail-section" aria-labelledby="limits-heading">
+      <div class="detail-heading"><p class="eyebrow">03 / Limits</p><h2 id="limits-heading">해석 범위와 남은 실패</h2></div>
+      <div class="detail-content">
+        <p>15건 단일 실행이라 통계적 유의성이나 재현성을 주장할 수 없습니다. 운영 환경의 LLM Planner, DB 검색, 전체 요청 체인의 성공률과 비용을 측정한 평가도 아닙니다.</p>
+        <p>개선 후에도 영어 응답 요청을 한국어로 답한 사례와, 반복 문자로 가득 찬 대화에서 불필요하게 긴 답을 만든 사례가 실패했습니다. 저장소 원본 문서는 <code>docs/agent-context-live-eval.md</code>와 JSON 결과를 가리키지만, 이를 열람할 공개 저장소 링크는 현재 제공되지 않았습니다.</p>
+        <p><a href="../generated-page.html#project-gotion/evaluation">Gotion 프로젝트 평가 섹션으로 돌아가기 ↗</a></p>
+      </div>
+    </section>
+    <section class="detail-section evidence-english" lang="en" aria-labelledby="english-heading">
+      <div class="detail-heading"><p class="eyebrow">English summary</p><h2 id="english-heading">Scope and limits</h2></div>
+      <div class="detail-content">
+        <p>This page summarizes aggregate conditions and results from local Gotion evaluation records. Per-case transcripts and result files are not public, and no public source-repository URL was provided.</p>
+        <p>Fifteen fixed cases (13 chat and 2 note-answer cases) ran once before and once after the context change. The model was <code>gpt-4o-mini-2024-07-18</code> at temperature 0. Saved answers were reviewed against case-specific fact and format criteria. LLM planning and live database retrieval were excluded.</p>
+        <p>The estimated cost totals 15 answer calls using model-reported input, output, and cached tokens with prices recorded in the evaluation report at the time. It is not an invoice or full agent/API cost. A single run does not establish reproducibility or production impact. English-answer and low-information repeated-text cases still failed after the change.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>© 2026 JANGJUNMIN</span><span>집계 결과는 해당 실험 조건에서만 해석합니다.</span></footer>
+</body>
+</html>
