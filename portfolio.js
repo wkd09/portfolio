@@ -14,7 +14,7 @@
           <marker id="gc-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
           <marker id="gc-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
         </defs>
-        <text x="0" y="18" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#7C7972">BEFORE — FIXED 8-TURN WINDOW</text>
+        <text x="0" y="18" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#7C7972">개선 전 — 최근 8턴 단순 절단</text>
         <line x1="0" y1="26" x2="640" y2="26" stroke="#D6D3CB" stroke-width="0.8"/>
         <rect x="0" y="42" width="160" height="44" fill="none" stroke="#B5B1A8" stroke-width="1"/>
         <text x="12" y="61" font-size="10.5" font-weight="600" fill="#4A4A46">세션 대화 이력</text>
@@ -28,12 +28,12 @@
         <text x="464" y="61" font-size="10.5" font-weight="600" fill="#7C7972">기준 충족 8 / 15</text>
         <text x="464" y="76" font-size="9" fill="#7C7972">53.3% · 입력 17,577 tok</text>
 
-        <text x="0" y="132" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#C83E2B">AFTER — CONTEXT MANAGER (3-STAGE BUDGETED ASSEMBLY)</text>
+        <text x="0" y="132" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#C83E2B">개선 후 — 문맥 관리 (3단계 예산 조립)</text>
         <line x1="0" y1="140" x2="640" y2="140" stroke="#111110" stroke-width="1.2"/>
 
         <rect x="0" y="158" width="194" height="206" fill="none" stroke="#111110" stroke-width="1"/>
         <rect x="0" y="158" width="194" height="3" fill="#C83E2B"/>
-        <text x="14" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#C83E2B">01 / RETRIEVAL</text>
+        <text x="14" y="182" font-size="9" font-weight="600" letter-spacing="0.4" fill="#C83E2B">01 / 발화 선별</text>
         <text x="14" y="202" font-size="12" font-weight="600" fill="#111110">현재 질문 + 세션 이력</text>
         <line x1="14" y1="214" x2="180" y2="214" stroke="#D6D3CB" stroke-width="0.8"/>
         <text x="14" y="236" font-size="10" fill="#3A3936">— 최신 발화 우선 확보</text>
@@ -46,7 +46,7 @@
 
         <rect x="224" y="158" width="196" height="206" fill="none" stroke="#111110" stroke-width="1"/>
         <rect x="224" y="158" width="196" height="3" fill="#111110"/>
-        <text x="238" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#7C7972">02 / BUDGET SPLIT</text>
+        <text x="238" y="182" font-size="9" font-weight="600" letter-spacing="0.4" fill="#7C7972">02 / 예산 분리</text>
         <text x="238" y="202" font-size="12" font-weight="600" fill="#111110">정보 유형별 예산 분리</text>
         <line x1="238" y1="214" x2="406" y2="214" stroke="#D6D3CB" stroke-width="0.8"/>
         <rect x="238" y="228" width="168" height="46" fill="#ECEAE3"/>
@@ -57,17 +57,16 @@
         <line x1="238" y1="284" x2="238" y2="330" stroke="#111110" stroke-width="2.5"/>
         <text x="248" y="303" font-size="10" font-weight="600" fill="#111110">도구 결과 · 1,600 tok</text>
         <text x="248" y="319" font-size="9.2" fill="#4A4A46">장문 검색 결과 핵심 압축</text>
-        <text x="238" y="350" font-size="8.8" fill="#7C7972">추정: o200k_base 토크나이저</text>
         <line x1="420" y1="261" x2="446" y2="261" stroke="#111110" stroke-width="1.4" marker-end="url(#gc-ko-ink)"/>
 
         <rect x="450" y="158" width="190" height="206" fill="#141413"/>
-        <text x="464" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#E25845">03 / SHARED CONTEXT</text>
+        <text x="464" y="182" font-size="9" font-weight="600" letter-spacing="0.4" fill="#E25845">03 / 문맥 공유</text>
         <text x="464" y="202" font-size="12" font-weight="600" fill="#F4F3EE">판단·답변 일관성</text>
         <line x1="464" y1="214" x2="626" y2="214" stroke="#2E2D2A" stroke-width="0.8"/>
         <rect x="464" y="230" width="162" height="36" fill="none" stroke="#57554E" stroke-width="1"/>
-        <text x="545" y="252" text-anchor="middle" font-size="10.5" font-weight="600" fill="#F4F3EE">Planner (계획 수립)</text>
+        <text x="545" y="252" text-anchor="middle" font-size="10.5" font-weight="600" fill="#F4F3EE">계획 수립 (Planner)</text>
         <rect x="464" y="276" width="162" height="36" fill="#C83E2B"/>
-        <text x="545" y="298" text-anchor="middle" font-size="10.5" font-weight="600" fill="#F4F3EE">Answer Tool (답변 생성)</text>
+        <text x="545" y="298" text-anchor="middle" font-size="10.5" font-weight="600" fill="#F4F3EE">답변 생성 (Answer)</text>
         <text x="464" y="340" font-size="10.5" font-weight="600" fill="#F4F3EE">충족 13 / 15 (86.7%)</text>
         <text x="464" y="355" font-size="9" fill="#C5C2B8">입력 토큰 -45.7% 절감</text>
       </svg>`,
@@ -77,11 +76,11 @@
           <marker id="gr-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
           <marker id="gr-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
         </defs>
-        <text x="0" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#7C7972">STAGE 01 · SCOPE FILTERING</text>
+        <text x="0" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#7C7972">1단계 · 허용 도구 제한</text>
         <line x1="0" y1="24" x2="310" y2="24" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="334" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#C83E2B">STAGE 02 · PLAN &amp; DUAL VERIFICATION GATE</text>
+        <text x="334" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#C83E2B">2단계 · 계획 및 실행 전 2중 검증</text>
         <line x1="334" y1="24" x2="736" y2="24" stroke="#C83E2B" stroke-width="1.2"/>
-        <text x="760" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#111110">STAGE 03 · EXECUTION</text>
+        <text x="760" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#111110">3단계 · 검증 후 실행</text>
         <line x1="760" y1="24" x2="980" y2="24" stroke="#111110" stroke-width="1.2"/>
 
         <rect x="0" y="44" width="90" height="148" fill="none" stroke="#111110" stroke-width="1"/>
@@ -116,7 +115,7 @@
 
         <rect x="474" y="44" width="124" height="148" fill="none" stroke="#C83E2B" stroke-width="1.2"/>
         <rect x="474" y="44" width="124" height="3" fill="#C83E2B"/>
-        <text x="486" y="68" font-size="8.5" font-weight="600" fill="#C83E2B">05 · CODE</text>
+        <text x="486" y="68" font-size="8.5" font-weight="600" fill="#C83E2B">05 · 코드 검사</text>
         <text x="486" y="90" font-size="12" font-weight="600" fill="#111110">Validator</text>
         <text x="486" y="114" font-size="9.5" fill="#3A3936">허용 목록</text>
         <text x="486" y="129" font-size="9.5" fill="#3A3936">필수 인자</text>
@@ -125,7 +124,7 @@
 
         <rect x="618" y="44" width="118" height="148" fill="none" stroke="#C83E2B" stroke-width="1.2"/>
         <rect x="618" y="44" width="118" height="3" fill="#C83E2B"/>
-        <text x="630" y="68" font-size="8.5" font-weight="600" fill="#C83E2B">06 · INTENT</text>
+        <text x="630" y="68" font-size="8.5" font-weight="600" fill="#C83E2B">06 · 의도 검토</text>
         <text x="630" y="90" font-size="12" font-weight="600" fill="#111110">Critic</text>
         <text x="630" y="114" font-size="9.5" fill="#3A3936">현재 의도와</text>
         <text x="630" y="129" font-size="9.5" fill="#3A3936">도구 순서의</text>
@@ -133,7 +132,7 @@
         <line x1="736" y1="118" x2="758" y2="118" stroke="#111110" stroke-width="1.4" marker-end="url(#gr-ko-ink)"/>
 
         <rect x="760" y="44" width="220" height="148" fill="#141413"/>
-        <text x="776" y="68" font-size="8.5" font-weight="600" fill="#E25845">07 · VERIFIED RUN</text>
+        <text x="776" y="68" font-size="8.5" font-weight="600" fill="#E25845">07 · 검증 통과 실행</text>
         <text x="776" y="92" font-size="13" font-weight="600" fill="#F4F3EE">Executor → Result Validator</text>
         <line x1="776" y1="106" x2="964" y2="106" stroke="#2E2D2A" stroke-width="0.8"/>
         <text x="776" y="128" font-size="10" fill="#C5C2B8">• 검증 통과 계획만 실제 도구 호출</text>
@@ -160,15 +159,15 @@
 
         <rect x="212" y="28" width="194" height="144" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
         <rect x="212" y="28" width="194" height="3" fill="#C83E2B"/>
-        <text x="226" y="54" font-size="8.5" font-weight="600" letter-spacing="1" fill="#C83E2B">UNIFIED CONTRACT</text>
+        <text x="226" y="54" font-size="9" font-weight="600" letter-spacing="0.4" fill="#C83E2B">공통 입력 형식</text>
         <text x="226" y="78" font-size="12.5" font-weight="600" fill="#111110">공통 페이지 토큰</text>
         <line x1="226" y1="92" x2="392" y2="92" stroke="#B5B1A8" stroke-width="0.8"/>
         <text x="226" y="114" font-size="10" font-weight="600" fill="#111110">page · text · bbox</text>
-        <text x="226" y="134" font-size="9.5" fill="#4A4A46">입력 포맷 종속성 격리 경계</text>
+        <text x="226" y="134" font-size="9.5" fill="#4A4A46">파일 형식 차이를 흡수하는 경계</text>
         <line x1="406" y1="100" x2="438" y2="100" stroke="#111110" stroke-width="1.4" marker-end="url(#fc-ko-ink)"/>
 
         <rect x="442" y="28" width="198" height="144" fill="#141413"/>
-        <text x="456" y="54" font-size="8.5" font-weight="600" letter-spacing="1" fill="#E25845">LAYOUT GROUPING</text>
+        <text x="456" y="54" font-size="9" font-weight="600" letter-spacing="0.4" fill="#E25845">좌표 기반 블록 묶기</text>
         <text x="456" y="78" font-size="12.5" font-weight="600" fill="#F4F3EE">_tokens_to_blocks</text>
         <line x1="456" y1="92" x2="626" y2="92" stroke="#2E2D2A" stroke-width="0.8"/>
         <text x="456" y="114" font-size="9.8" fill="#C5C2B8">인접 좌표 기반 블록 병합</text>
@@ -180,23 +179,23 @@
           <marker id="fp-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
           <marker id="fp-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
         </defs>
-        <text x="0" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#7C7972">STEP 01 · SEQUENTIAL</text>
+        <text x="0" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#7C7972">1단계 · 순차 실행</text>
         <line x1="0" y1="24" x2="250" y2="24" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="314" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#C83E2B">STEP 02 · PARALLEL FAN-OUT (3 WORKER THREADS)</text>
+        <text x="314" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#C83E2B">2단계 · 3개 스레드 병렬 실행</text>
         <line x1="314" y1="24" x2="684" y2="24" stroke="#C83E2B" stroke-width="1.2"/>
-        <text x="748" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#111110">STEP 03 · MERGED CONTRACT</text>
+        <text x="748" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#111110">3단계 · 통합 응답</text>
         <line x1="748" y1="24" x2="980" y2="24" stroke="#111110" stroke-width="1.2"/>
 
         <rect x="0" y="76" width="112" height="108" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="14" y="104" font-size="8.5" font-weight="600" fill="#7C7972">INPUT</text>
+        <text x="14" y="104" font-size="8.5" font-weight="600" fill="#7C7972">입력</text>
         <text x="14" y="128" font-size="11.5" font-weight="600" fill="#111110">구조화</text>
         <text x="14" y="145" font-size="11.5" font-weight="600" fill="#111110">포트폴리오</text>
         <line x1="112" y1="130" x2="136" y2="130" stroke="#111110" stroke-width="1.2" marker-end="url(#fp-ko-ink)"/>
 
         <rect x="138" y="76" width="112" height="108" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
-        <text x="152" y="104" font-size="8.5" font-weight="600" fill="#C83E2B">CORE</text>
+        <text x="152" y="104" font-size="8.5" font-weight="600" fill="#C83E2B">핵심</text>
         <text x="152" y="128" font-size="11.5" font-weight="600" fill="#111110">핵심 분석</text>
-        <text x="152" y="146" font-size="9.2" fill="#4A4A46">Core Analysis</text>
+        <text x="152" y="146" font-size="9.2" fill="#4A4A46">기본 진단 요약</text>
 
         <path d="M 250 130 L 284 130 L 284 64 L 312 64" fill="none" stroke="#C83E2B" stroke-width="1.3" marker-end="url(#fp-ko-red)"/>
         <line x1="250" y1="130" x2="312" y2="130" stroke="#C83E2B" stroke-width="1.3" marker-end="url(#fp-ko-red)"/>
@@ -204,19 +203,19 @@
 
         <rect x="314" y="38" width="370" height="52" fill="none" stroke="#111110" stroke-width="1"/>
         <rect x="314" y="38" width="4" height="52" fill="#C83E2B"/>
-        <text x="330" y="61" font-size="11.5" font-weight="600" fill="#111110">Worker 01 · 회사 추천</text>
+        <text x="330" y="61" font-size="11.5" font-weight="600" fill="#111110">작업 01 · 회사 추천</text>
         <text x="670" y="61" text-anchor="end" font-size="9.5" fill="#7C7972">recommended_companies</text>
         <text x="330" y="78" font-size="9" fill="#4A4A46">공통 구조 + 핵심 분석 참조 (독립 실행)</text>
 
         <rect x="314" y="104" width="370" height="52" fill="none" stroke="#111110" stroke-width="1"/>
         <rect x="314" y="104" width="4" height="52" fill="#C83E2B"/>
-        <text x="330" y="127" font-size="11.5" font-weight="600" fill="#111110">Worker 02 · 포트폴리오 리뷰</text>
+        <text x="330" y="127" font-size="11.5" font-weight="600" fill="#111110">작업 02 · 포트폴리오 리뷰</text>
         <text x="670" y="127" text-anchor="end" font-size="9.5" fill="#7C7972">portfolio_review</text>
         <text x="330" y="144" font-size="9" fill="#4A4A46">공통 구조 + 핵심 분석 참조 (독립 실행)</text>
 
         <rect x="314" y="170" width="370" height="52" fill="none" stroke="#111110" stroke-width="1"/>
         <rect x="314" y="170" width="4" height="52" fill="#C83E2B"/>
-        <text x="330" y="193" font-size="11.5" font-weight="600" fill="#111110">Worker 03 · 성장 로드맵</text>
+        <text x="330" y="193" font-size="11.5" font-weight="600" fill="#111110">작업 03 · 성장 로드맵</text>
         <text x="670" y="193" text-anchor="end" font-size="9.5" fill="#7C7972">roadmap</text>
         <text x="330" y="210" font-size="9" fill="#4A4A46">공통 구조 + 핵심 분석 참조 (독립 실행)</text>
 
@@ -225,7 +224,7 @@
         <path d="M 684 196 L 716 196 L 716 130" fill="none" stroke="#111110" stroke-width="1.3"/>
 
         <rect x="748" y="68" width="232" height="124" fill="#141413"/>
-        <text x="766" y="94" font-size="8.5" font-weight="600" letter-spacing="1" fill="#E25845">ALL-WAIT JOIN</text>
+        <text x="766" y="94" font-size="8.8" font-weight="600" letter-spacing="0.4" fill="#E25845">전체 완료 후 병합</text>
         <text x="766" y="120" font-size="15" font-weight="600" fill="#F4F3EE">consulting</text>
         <line x1="766" y1="134" x2="962" y2="134" stroke="#2E2D2A" stroke-width="0.8"/>
         <text x="766" y="156" font-size="9.5" fill="#C5C2B8">핵심 분석 + 세부 결과 3건 병합</text>
@@ -238,7 +237,7 @@
           <marker id="cs-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
         </defs>
         <rect x="0" y="16" width="186" height="106" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="14" y="38" font-size="8.5" font-weight="600" letter-spacing="1" fill="#7C7972">01 / PREPROCESS</text>
+        <text x="14" y="38" font-size="9" font-weight="600" letter-spacing="0.4" fill="#7C7972">01 / 전처리</text>
         <text x="14" y="60" font-size="12" font-weight="600" fill="#111110">Silero VAD + Mel</text>
         <text x="14" y="82" font-size="9.5" fill="#4A4A46">음성 구간 탐지 후</text>
         <text x="14" y="98" font-size="9.5" fill="#4A4A46">Whisper Mel 특징 추출</text>
@@ -246,14 +245,14 @@
 
         <rect x="226" y="16" width="194" height="106" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
         <rect x="226" y="16" width="194" height="3" fill="#C83E2B"/>
-        <text x="240" y="38" font-size="8.5" font-weight="600" letter-spacing="1" fill="#C83E2B">02 / FIRST PASS</text>
+        <text x="240" y="38" font-size="9" font-weight="600" letter-spacing="0.4" fill="#C83E2B">02 / 1차 전사</text>
         <text x="240" y="60" font-size="12" font-weight="600" fill="#111110">Encoder → Decoder</text>
         <text x="240" y="82" font-size="9.5" fill="#3A3936">음향 표현 인코딩 후</text>
         <text x="240" y="98" font-size="9.5" fill="#3A3936">1차 한국어 전사 생성</text>
         <line x1="420" y1="69" x2="456" y2="69" stroke="#111110" stroke-width="1.3" marker-end="url(#cs-ko-ink)"/>
 
         <rect x="460" y="16" width="180" height="106" fill="none" stroke="#111110" stroke-width="1.2"/>
-        <text x="474" y="38" font-size="8.5" font-weight="600" letter-spacing="1" fill="#7C7972">CHECK</text>
+        <text x="474" y="38" font-size="9" font-weight="600" letter-spacing="0.4" fill="#7C7972">확인</text>
         <text x="474" y="60" font-size="12" font-weight="600" fill="#111110">명령·인자 검출?</text>
         <line x1="474" y1="74" x2="626" y2="74" stroke="#D6D3CB" stroke-width="0.8"/>
         <text x="474" y="96" font-size="9.5" fill="#4A4A46">미검출 시 조건부 재인식</text>
@@ -263,14 +262,14 @@
 
         <rect x="0" y="150" width="420" height="72" fill="none" stroke="#C83E2B" stroke-width="1.2"/>
         <rect x="0" y="150" width="4" height="72" fill="#C83E2B"/>
-        <text x="16" y="172" font-size="8.8" font-weight="600" letter-spacing="1" fill="#C83E2B">CONDITIONAL RETRY — 한국어 수사 문맥 프롬프트</text>
+        <text x="16" y="172" font-size="9" font-weight="600" letter-spacing="0.3" fill="#C83E2B">조건부 재인식 — 한국어 숫자 문맥 힌트</text>
         <text x="16" y="192" font-size="10.5" font-weight="600" fill="#111110">동일 요청 내 Encoder 출력 재사용 → Decoder만 재실행</text>
         <text x="16" y="209" font-size="9.2" fill="#4A4A46">중복 인코딩을 제거해 정확도 유지 + CPU 꼬리 지연(p95) 35.1% 단축</text>
 
         <line x1="320" y1="222" x2="320" y2="258" stroke="#111110" stroke-width="1.4" marker-end="url(#cs-ko-ink)"/>
 
         <rect x="0" y="262" width="640" height="98" fill="#141413"/>
-        <text x="18" y="286" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#E25845">03 / SAFETY BOUNDARY — CONFIRMATION HANDOFF</text>
+        <text x="18" y="286" font-size="9" font-weight="600" letter-spacing="0.4" fill="#E25845">03 / 안전 경계 — 사용자 확인 단계</text>
         <line x1="18" y1="296" x2="622" y2="296" stroke="#2E2D2A" stroke-width="0.8"/>
         <text x="18" y="320" font-size="10.8" font-weight="600" fill="#F4F3EE">허용 명령·인자 검증 + 보정 이력 보존</text>
         <text x="18" y="338" font-size="9.2" fill="#C5C2B8">발음 보정 시 원문 텍스트와 보정 방법 함께 기록</text>
@@ -286,55 +285,54 @@
           <marker id="gc-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
           <marker id="gc-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
         </defs>
-        <text x="0" y="18" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#7C7972">BEFORE — FIXED 8-TURN WINDOW</text>
+        <text x="0" y="18" font-size="9.5" font-weight="600" letter-spacing="1" fill="#7C7972">BEFORE — LAST 8 MESSAGES ONLY</text>
         <line x1="0" y1="26" x2="640" y2="26" stroke="#D6D3CB" stroke-width="0.8"/>
         <rect x="0" y="42" width="160" height="44" fill="none" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="12" y="61" font-size="10.5" font-weight="600" fill="#4A4A46">Session History</text>
-        <text x="12" y="76" font-size="9" fill="#7C7972">All turns + tool outputs</text>
+        <text x="12" y="61" font-size="10.5" font-weight="600" fill="#4A4A46">Chat History</text>
+        <text x="12" y="76" font-size="9" fill="#7C7972">All messages + tool results</text>
         <line x1="160" y1="64" x2="196" y2="64" stroke="#7C7972" stroke-width="1" marker-end="url(#gc-en-gray)"/>
         <rect x="200" y="42" width="212" height="44" fill="#ECEAE3" stroke="#B5B1A8" stroke-width="1" stroke-dasharray="3 3"/>
-        <text x="212" y="61" font-size="10.5" font-weight="600" fill="#4A4A46">Last 8 Turns × 1,000 Chars</text>
-        <text x="212" y="76" font-size="9" fill="#7C7972">Drops quiz result · loses constraints</text>
+        <text x="212" y="61" font-size="10.5" font-weight="600" fill="#4A4A46">Cut to Last 8 × 1,000 Chars</text>
+        <text x="212" y="76" font-size="9" fill="#7C7972">Drops quiz result · loses rules</text>
         <line x1="412" y1="64" x2="448" y2="64" stroke="#7C7972" stroke-width="1" marker-end="url(#gc-en-gray)"/>
         <rect x="452" y="42" width="188" height="44" fill="none" stroke="#B5B1A8" stroke-width="1"/>
         <text x="464" y="61" font-size="10.5" font-weight="600" fill="#7C7972">Pass 8 / 15</text>
         <text x="464" y="76" font-size="9" fill="#7C7972">53.3% · 17,577 input tok</text>
 
-        <text x="0" y="132" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#C83E2B">AFTER — CONTEXT MANAGER (3-STAGE BUDGETED ASSEMBLY)</text>
+        <text x="0" y="132" font-size="9.5" font-weight="600" letter-spacing="1" fill="#C83E2B">AFTER — CONTEXT MANAGER (3-STEP CONTEXT BUILDER)</text>
         <line x1="0" y1="140" x2="640" y2="140" stroke="#111110" stroke-width="1.2"/>
 
         <rect x="0" y="158" width="194" height="206" fill="none" stroke="#111110" stroke-width="1"/>
         <rect x="0" y="158" width="194" height="3" fill="#C83E2B"/>
-        <text x="14" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#C83E2B">01 / RETRIEVAL</text>
-        <text x="14" y="202" font-size="12" font-weight="600" fill="#111110">Query + History</text>
+        <text x="14" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#C83E2B">01 / PICK MESSAGES</text>
+        <text x="14" y="202" font-size="12" font-weight="600" fill="#111110">Question + History</text>
         <line x1="14" y1="214" x2="180" y2="214" stroke="#D6D3CB" stroke-width="0.8"/>
-        <text x="14" y="236" font-size="10" fill="#3A3936">— Prioritize recent turns</text>
-        <text x="14" y="258" font-size="10" fill="#3A3936">— Up to 200 candidates</text>
-        <text x="14" y="280" font-size="10" fill="#3A3936">— Query terms, chat &amp; quiz</text>
-        <text x="24" y="296" font-size="10" fill="#3A3936">reference-cue selection</text>
+        <text x="14" y="236" font-size="10" fill="#3A3936">— Keep latest turns first</text>
+        <text x="14" y="258" font-size="10" fill="#3A3936">— Scan up to 200 messages</text>
+        <text x="14" y="280" font-size="10" fill="#3A3936">— Match keywords, chat &amp; quiz</text>
+        <text x="24" y="296" font-size="10" fill="#3A3936">references with simple rules</text>
         <line x1="14" y1="322" x2="180" y2="322" stroke="#D6D3CB" stroke-width="0.8"/>
-        <text x="14" y="344" font-size="9.5" font-weight="600" fill="#111110">→ Quiz result recovered</text>
+        <text x="14" y="344" font-size="9.5" font-weight="600" fill="#111110">→ Quiz result kept</text>
         <line x1="194" y1="261" x2="220" y2="261" stroke="#C83E2B" stroke-width="1.4" marker-end="url(#gc-en-red)"/>
 
         <rect x="224" y="158" width="196" height="206" fill="none" stroke="#111110" stroke-width="1"/>
         <rect x="224" y="158" width="196" height="3" fill="#111110"/>
-        <text x="238" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#7C7972">02 / BUDGET SPLIT</text>
-        <text x="238" y="202" font-size="12" font-weight="600" fill="#111110">Typed Token Budgets</text>
+        <text x="238" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#7C7972">02 / SPLIT LIMITS</text>
+        <text x="238" y="202" font-size="12" font-weight="600" fill="#111110">Separate Token Limits</text>
         <line x1="238" y1="214" x2="406" y2="214" stroke="#D6D3CB" stroke-width="0.8"/>
         <rect x="238" y="228" width="168" height="46" fill="#ECEAE3"/>
         <line x1="238" y1="228" x2="238" y2="274" stroke="#C83E2B" stroke-width="2.5"/>
         <text x="248" y="247" font-size="10" font-weight="600" fill="#111110">Chat History · 2,000 tok</text>
-        <text x="248" y="263" font-size="9.2" fill="#4A4A46">Keep constraints &amp; quizzes</text>
+        <text x="248" y="263" font-size="9.2" fill="#4A4A46">Keep user rules &amp; quizzes</text>
         <rect x="238" y="284" width="168" height="46" fill="#ECEAE3"/>
         <line x1="238" y1="284" x2="238" y2="330" stroke="#111110" stroke-width="2.5"/>
         <text x="248" y="303" font-size="10" font-weight="600" fill="#111110">Tool Output · 1,600 tok</text>
-        <text x="248" y="319" font-size="9.2" fill="#4A4A46">Compress verbose search</text>
-        <text x="238" y="350" font-size="8.8" fill="#7C7972">Estimator: o200k_base</text>
+        <text x="248" y="319" font-size="9.2" fill="#4A4A46">Shorten long search results</text>
         <line x1="420" y1="261" x2="446" y2="261" stroke="#111110" stroke-width="1.4" marker-end="url(#gc-en-ink)"/>
 
         <rect x="450" y="158" width="190" height="206" fill="#141413"/>
         <text x="464" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#E25845">03 / SHARED CONTEXT</text>
-        <text x="464" y="202" font-size="12" font-weight="600" fill="#F4F3EE">Stage Alignment</text>
+        <text x="464" y="202" font-size="12" font-weight="600" fill="#F4F3EE">Same View for Both</text>
         <line x1="464" y1="214" x2="626" y2="214" stroke="#2E2D2A" stroke-width="0.8"/>
         <rect x="464" y="230" width="162" height="36" fill="none" stroke="#57554E" stroke-width="1"/>
         <text x="545" y="252" text-anchor="middle" font-size="10.5" font-weight="600" fill="#F4F3EE">Planner</text>
@@ -349,11 +347,11 @@
           <marker id="gr-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
           <marker id="gr-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
         </defs>
-        <text x="0" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#7C7972">STAGE 01 · SCOPE FILTERING</text>
+        <text x="0" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#7C7972">STEP 1 · LIMIT TOOLS FIRST</text>
         <line x1="0" y1="24" x2="310" y2="24" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="334" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#C83E2B">STAGE 02 · PLAN &amp; DUAL VERIFICATION GATE</text>
+        <text x="334" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#C83E2B">STEP 2 · PLAN &amp; 2-STEP CHECK</text>
         <line x1="334" y1="24" x2="736" y2="24" stroke="#C83E2B" stroke-width="1.2"/>
-        <text x="760" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#111110">STAGE 03 · EXECUTION</text>
+        <text x="760" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#111110">STEP 3 · RUN TOOLS</text>
         <line x1="760" y1="24" x2="980" y2="24" stroke="#111110" stroke-width="1.2"/>
 
         <rect x="0" y="44" width="90" height="148" fill="none" stroke="#111110" stroke-width="1"/>
@@ -432,15 +430,15 @@
 
         <rect x="212" y="28" width="194" height="144" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
         <rect x="212" y="28" width="194" height="3" fill="#C83E2B"/>
-        <text x="226" y="54" font-size="8.5" font-weight="600" letter-spacing="1" fill="#C83E2B">UNIFIED CONTRACT</text>
-        <text x="226" y="78" font-size="12.5" font-weight="600" fill="#111110">Shared Page Tokens</text>
+        <text x="226" y="54" font-size="8.5" font-weight="600" letter-spacing="1" fill="#C83E2B">SHARED FORMAT</text>
+        <text x="226" y="78" font-size="12.5" font-weight="600" fill="#111110">Common Page Tokens</text>
         <line x1="226" y1="92" x2="392" y2="92" stroke="#B5B1A8" stroke-width="0.8"/>
         <text x="226" y="114" font-size="10" font-weight="600" fill="#111110">page · text · bbox</text>
-        <text x="226" y="134" font-size="9.5" fill="#4A4A46">Format isolation boundary</text>
+        <text x="226" y="134" font-size="9.5" fill="#4A4A46">One format for all files</text>
         <line x1="406" y1="100" x2="438" y2="100" stroke="#111110" stroke-width="1.4" marker-end="url(#fc-en-ink)"/>
 
         <rect x="442" y="28" width="198" height="144" fill="#141413"/>
-        <text x="456" y="54" font-size="8.5" font-weight="600" letter-spacing="1" fill="#E25845">LAYOUT GROUPING</text>
+        <text x="456" y="54" font-size="8.5" font-weight="600" letter-spacing="1" fill="#E25845">GROUP BLOCKS</text>
         <text x="456" y="78" font-size="12.5" font-weight="600" fill="#F4F3EE">_tokens_to_blocks</text>
         <line x1="456" y1="92" x2="626" y2="92" stroke="#2E2D2A" stroke-width="0.8"/>
         <text x="456" y="114" font-size="9.8" fill="#C5C2B8">Merge adjacent bboxes</text>
@@ -452,11 +450,11 @@
           <marker id="fp-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
           <marker id="fp-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
         </defs>
-        <text x="0" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#7C7972">STEP 01 · SEQUENTIAL</text>
+        <text x="0" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#7C7972">STEP 1 · RUN IN ORDER</text>
         <line x1="0" y1="24" x2="250" y2="24" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="314" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#C83E2B">STEP 02 · PARALLEL FAN-OUT (3 WORKER THREADS)</text>
+        <text x="314" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#C83E2B">STEP 2 · RUN 3 TASKS IN PARALLEL</text>
         <line x1="314" y1="24" x2="684" y2="24" stroke="#C83E2B" stroke-width="1.2"/>
-        <text x="748" y="16" font-size="9" font-weight="600" letter-spacing="1.2" fill="#111110">STEP 03 · MERGED CONTRACT</text>
+        <text x="748" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#111110">STEP 3 · MERGE RESULTS</text>
         <line x1="748" y1="24" x2="980" y2="24" stroke="#111110" stroke-width="1.2"/>
 
         <rect x="0" y="76" width="112" height="108" fill="none" stroke="#111110" stroke-width="1"/>
@@ -497,7 +495,7 @@
         <path d="M 684 196 L 716 196 L 716 130" fill="none" stroke="#111110" stroke-width="1.3"/>
 
         <rect x="748" y="68" width="232" height="124" fill="#141413"/>
-        <text x="766" y="94" font-size="8.5" font-weight="600" letter-spacing="1" fill="#E25845">ALL-WAIT JOIN</text>
+        <text x="766" y="94" font-size="8.5" font-weight="600" letter-spacing="1" fill="#E25845">WAIT FOR ALL 3</text>
         <text x="766" y="120" font-size="15" font-weight="600" fill="#F4F3EE">consulting</text>
         <line x1="766" y1="134" x2="962" y2="134" stroke="#2E2D2A" stroke-width="0.8"/>
         <text x="766" y="156" font-size="9.5" fill="#C5C2B8">Merges core + 3 detail outputs</text>
@@ -542,7 +540,7 @@
         <line x1="320" y1="222" x2="320" y2="258" stroke="#111110" stroke-width="1.4" marker-end="url(#cs-en-ink)"/>
 
         <rect x="0" y="262" width="640" height="98" fill="#141413"/>
-        <text x="18" y="286" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#E25845">03 / SAFETY BOUNDARY — CONFIRMATION HANDOFF</text>
+        <text x="18" y="286" font-size="8.5" font-weight="600" letter-spacing="1" fill="#E25845">03 / SAFETY STEP — USER CONFIRMATION</text>
         <line x1="18" y1="296" x2="622" y2="296" stroke="#2E2D2A" stroke-width="0.8"/>
         <text x="18" y="320" font-size="10.8" font-weight="600" fill="#F4F3EE">Validate allowed commands + keep audit trail</text>
         <text x="18" y="338" font-size="9.2" fill="#C5C2B8">Preserve raw transcript &amp; pronunciation correction log</text>
@@ -557,21 +555,21 @@
   const content = {
     ko: {
       brand: 'PORTFOLIO 2026',
-      nav: { index: 'Index', stack: 'Stack', contact: 'Contact' },
-      back: '← Index',
+      nav: { index: '목록', stack: '기술 스택', contact: '연락처' },
+      back: '← 목록으로',
       pagerPrev: '이전 프로젝트',
       pagerNext: '다음 프로젝트',
-      pagerIndex: '전체 Index',
-      footerLeft: '장준민 · AI Engineering Portfolio (2026)',
-      footerRight: 'AI SYSTEMS · AGENT · SPEECH',
-      metaDescription: '장준민의 AI 엔지니어링 포트폴리오. Gotion Agent 문맥 제어, Folio 문서 정규화·병렬 파이프라인, chi-go 음성 추론 최적화 사례를 소개합니다.',
+      pagerIndex: '전체 목록',
+      footerLeft: '장준민 · AI 엔지니어링 포트폴리오 (2026)',
+      footerRight: 'AI 시스템 · 에이전트 · 음성',
+      metaDescription: '장준민의 AI 엔지니어링 포트폴리오. Gotion Agent 문맥 제어, Folio 문서 정규화·병렬 파이프라인, chi-go 음성 추론 최적화 사례를 담았습니다.',
       docTitleHome: '장준민 — AI 엔지니어링 포트폴리오',
       cover: {
-        reg: 'Selected Engineering Case Studies · 01—03',
+        reg: '주요 엔지니어링 사례 · 01—03',
         wordmark: 'portfolio',
-        statement: '긴 대화의 문맥을 설계하고, 비정형 문서와 음성 추론을<br>측정 가능한 API 경계로 연결합니다.',
+        statement: '문제를 정확히 정의하고, 안정적으로 운영되며<br>성능과 신뢰를 검증할 수 있는 실전형 AI 시스템을 만듭니다.',
         authorName: '장준민',
-        authorEn: 'AI Engineer · Backend & Inference',
+        authorEn: 'AI 엔지니어 · 백엔드 & 모델 추론',
         contacts: [
           { label: 'wkdwnsals0413@gmail.com', href: 'mailto:wkdwnsals0413@gmail.com', ext: false },
           { label: 'github.com/wkd09', href: 'https://github.com/wkd09', ext: true },
@@ -579,131 +577,130 @@
         ]
       },
       index: {
-        topLeft: '02 / Index', topCenter: 'Junmin Jang', topRight: 'Overview',
-        title: 'Index',
-        intro: '문제를 가설과 지표로 분해하고, 실험으로 검증된 구조만 서비스 경계에 남깁니다.<br>세 프로젝트 모두 <strong>입력 정규화 · 추론 효율 · 실행 전 검증</strong>이라는 동일한 엔지니어링 관점으로 설계했습니다.',
-        cta: '케이스 스터디 보기 ↗',
+        topLeft: '02 / 프로젝트 목록', topCenter: '장준민', topRight: '전체 요약',
+        title: '프로젝트 목록',
+        intro: '문제를 가설과 지표로 나눠 검증하고, 실험으로 근거가 확인된 구조만 서비스에 남깁니다.<br>세 프로젝트 모두 <strong>입력 정규화 · 추론 효율 · 실행 전 검증</strong>이라는 같은 기준으로 설계했습니다.',
+        cta: '자세히 보기 ↗',
         stackStrip: 'Python · FastAPI · Pydantic · LangGraph · Whisper · CTranslate2 · PostgreSQL / pgvector'
       },
       colophon: {
-        topLeft: '10 / Colophon', topCenter: 'Junmin Jang / 장준민', topRight: 'Stack & Links',
-        kicker: 'Engineering Principles',
+        topLeft: '03 / 원칙 · 스택 · 연락처', topCenter: '장준민', topRight: '기술 및 근거',
+        kicker: '엔지니어링 원칙',
         heading: '측정할 수 있는<br>AI 시스템을 만듭니다.',
-        lead: '모델 호출 자체보다 입력 정규화, 문맥 제어, 실행 전 검증, 추론 계측처럼 시스템이 흔들리는 경계를 다루는 데 집중합니다.',
+        lead: '모델 호출 자체보다 입력 정리, 문맥 제어, 실행 전 검사, 속도 측정처럼 시스템이 흔들리기 쉬운 경계에 집중합니다.',
         principles: [
-          ['01 — 가설과 변수 통제로 검증', '문맥 선택(Gotion)과 Encoder 캐시(chi-go) 모두 단일 변수를 고정해 정확도·토큰·지연의 트레이드오프를 수치로 확인했습니다.'],
-          ['02 — 경계 계약으로 복잡도 격리', 'PDF/이미지 공통 토큰(Folio), 허용 도구 필터링(Gotion), 확인 후보 반환(chi-go)처럼 책임을 명확한 스키마로 분리합니다.'],
-          ['03 — 안 되는 실험을 명확히 기각', 'Whisper 구조 축소처럼 정확도가 무너지는 최적화는 서비스에 넣지 않고 근거를 남겨 판단의 투명성을 지킵니다.']
+          ['01 — 한 가지 변수만 바꿔 비교하기', '문맥 선택(Gotion)과 Encoder 캐시(chi-go) 모두 변수를 하나로 고정해 정확도·토큰·지연의 변화를 수치로 확인했습니다. 표본과 실행 조건의 한계도 결과와 함께 적습니다.'],
+          ['02 — 입력과 출력을 명확한 형식으로 나누기', 'PDF/이미지 공통 토큰(Folio), 허용 도구 필터링(Gotion), 확인 후보 반환(chi-go)처럼 오류가 다음 단계로 번지지 않도록 책임을 분명한 형식으로 나눕니다.'],
+          ['03 — 실패한 실험과 기각 이유 남기기', 'Whisper 구조 축소처럼 정확도가 무너지는 최적화는 서비스에 넣지 않습니다. 실패한 실험과 기각 이유를 남겨 이후 판단이 흔들리지 않게 합니다.']
         ],
-        stackTitle: 'Technical Stack',
+        stackTitle: '기술 스택',
         stack: [
-          ['Languages', 'Python'],
-          ['Backend', 'FastAPI · Pydantic'],
-          ['LLM / Agent', 'LangGraph · Hugging Face Transformers · PEFT · TRL'],
-          ['Serving & Speech', 'vLLM · SGLang · TensorRT-LLM · Whisper · CTranslate2'],
-          ['Database', 'PostgreSQL · pgvector · Neo4j'],
-          ['Infra / Tools', 'Docker · GitHub · Weights & Biases']
+          ['언어', 'Python'],
+          ['백엔드', 'FastAPI · Pydantic'],
+          ['LLM / 에이전트', 'LangGraph · Hugging Face Transformers · PEFT · TRL'],
+          ['모델 서빙 · 음성', 'vLLM · SGLang · TensorRT-LLM · Whisper · CTranslate2'],
+          ['데이터베이스', 'PostgreSQL · pgvector · Neo4j'],
+          ['인프라 / 도구', 'Docker · GitHub · Weights & Biases']
         ],
-        linksTitle: 'Contact & Verification',
+        linksTitle: '연락처 및 근거 자료',
         links: [
-          ['Email', 'wkdwnsals0413@gmail.com ↗', 'mailto:wkdwnsals0413@gmail.com', false],
+          ['이메일', 'wkdwnsals0413@gmail.com ↗', 'mailto:wkdwnsals0413@gmail.com', false],
           ['GitHub', 'github.com/wkd09 ↗', 'https://github.com/wkd09', true],
           ['LinkedIn', 'linkedin.com/in/junmin09 ↗', 'https://www.linkedin.com/in/junmin09/', true],
-          ['Gotion Agent 평가 기록', 'evidence/gotion-context-eval.html ↗', './evidence/gotion-context-eval.html', false],
+          ['Gotion Agent 평가 요약', 'evidence/gotion-context-eval.html ↗', './evidence/gotion-context-eval.html', false],
           ['Folio 저장소', 'github.com/Folio-Ai-project/Folio ↗', 'https://github.com/Folio-Ai-project/Folio', true]
         ]
       },
       projects: {
         gotion: {
-          num: '01', cat: 'Agent & Context', name: 'Gotion Agent',
-          meta: '03—05 · 팀 프로젝트', tocMeta: '03—05',
-          desc: '긴 멀티턴 대화에서 이전 퀴즈와 사용자 조건이 유실되던 문제를 질문 기반 문맥 조립과 토큰 예산 분리, 실행 전 2단계 검증으로 해결했습니다.',
+          num: '01', cat: '에이전트 · 문맥 제어', name: 'Gotion Agent',
+          meta: '팀 프로젝트 · 에이전트 & 문맥', tocMeta: '문맥 제어 · 검증 · 평가',
+          desc: '긴 대화에서 이전 퀴즈와 사용자 조건이 빠지던 문제를 질문 기반 문맥 선별, 토큰 예산 분리, 실행 전 2단계 검증으로 해결했습니다.',
           metricVal: '8/15 → 13/15',
           metricSub: '답변 충족 +33.4%p<br>입력 토큰 -45.7% · 비용 -31.8%',
           tabs: [
-            { id: 'overview', label: '01 Context Manager' },
-            { id: 'routing', label: '02 Execution Gate' },
-            { id: 'evaluation', label: '03 Evaluation' }
+            { id: 'overview', label: '01 문맥 관리' },
+            { id: 'routing', label: '02 실행 전 검증' },
+            { id: 'evaluation', label: '03 평가 결과' }
           ],
           spreads: [
             {
               id: 'overview', dark: false, layout: 'asym',
-              folio: ['01 / Gotion Agent', 'Multi-turn Context Design', 'Agent & Context'],
-              kicker: '01 — Context Manager',
+              folio: ['01 / Gotion Agent', '긴 대화 문맥 설계', '에이전트 · 문맥 제어'],
+              kicker: '01 — 문맥 관리',
               title: 'Gotion Agent',
-              hed: '최근 8턴 절단으로 끊기던 퀴즈 문맥을, 질문 기반 예산 조립으로 복구하다',
-              specs: [['Type', '팀 프로젝트'], ['Stack', 'Python · LangGraph']],
+              hed: '최근 8턴만 남기다 끊기던 퀴즈 문맥을 질문 기반 예산 분리로 복구했습니다',
+              specs: [['유형', '팀 프로젝트'], ['기술', 'Python · LangGraph']],
               narratives: [
-                ['Problem', '자연어 요청을 노트 검색·답변, 퀴즈, 메모리 기능에 연결하는 Agent에서 이전 퀴즈의 2번 문제를 물으면 문항을 답변에 쓰지 못했습니다. 기존 서버는 최근 메시지 8개만 단순 절단해 보냈고, 문제·보기가 담긴 <code>result</code> 필드를 전달하지 않았습니다.'],
-                ['Decision', '단순히 대화 창을 늘리면 장문 검색 결과가 토큰을 잠식합니다. <strong>현재 질문을 기준으로 과거 발화를 재선별</strong>하고, <strong>대화(2,000 tok)와 도구 결과(1,600 tok)의 예산을 분리</strong>해 사용자 조건·퀴즈는 보존하고 검색 결과만 압축했습니다.']
+                ['문제 상황', '자연어 요청을 노트 검색·답변, 퀴즈, 메모리 기능에 연결하는 Agent에서 이전 퀴즈의 2번 문제를 물으면 문항을 답변에 쓰지 못했습니다. 기존 서버는 최근 메시지 8개만 각 1,000자로 잘라 보냈고, 문제·보기가 담긴 <code>result</code> 필드를 전달하지 않았기 때문입니다.'],
+                ['왜 대화 창만 늘리지 않았나', '단순히 대화 창을 늘리면 긴 검색 결과가 사용자 조건을 밀어내고 토큰 비용이 커집니다. 임베딩 검색 지연과 별도 인프라를 추가하기 전에, <strong>현재 질문 기준으로 최대 200건 후보에서 관련 발화를 고르고</strong> <strong>대화(2,000 tok)와 도구 결과(1,600 tok) 예산을 분리</strong>해 빠지는 원인을 코드 규칙으로 직접 막았습니다.']
               ],
               ledger: [
-                ['Candidate Pool', '동일 세션 최대 200건'],
-                ['Budget Split', '대화 2,000 · 도구 1,600 tok'],
-                ['Estimator', 'o200k_base 토크나이저']
+                ['후보 대화 수', '동일 세션 최대 200건'],
+                ['토큰 예산 분리', '대화 2,000 · 도구 1,600 tok']
               ],
-              roleLabel: 'My Scope',
-              roleText: 'Agent 파이프라인, 요청별 도구 노출 제어, Context Manager(발화 선별 · 예산 분리 · 검색 결과 압축) 구현.',
-              figTitle: 'Before vs After — 문맥 조립 파이프라인',
-              figLabel: 'Fig 01.1',
+              roleLabel: '담당 범위',
+              roleText: 'Agent 파이프라인, 요청별 도구 노출 제어, 문맥 관리자(발화 선별 · 예산 분리 · 검색 결과 압축) 구현. 전체 노트·퀴즈 서비스는 팀 결과물입니다.',
+              figTitle: '개선 전·후 비교 — 문맥 조립 파이프라인',
+              figLabel: '그림 01.1',
               svg: svgs.ko.gotionContext,
               stripsCols: 3,
               strips: [
-                { accent: true, kicker: '01 · Recall Recovery', title: '퀴즈 result 필드 복구', body: '기존 최근 8턴 절단에서 빠지던 문제·보기 데이터를 현재 질문 참조 규칙으로 다시 선택합니다.' },
-                { accent: false, kicker: '02 · Token Isolation', title: '검색 결과 압축 분리', body: '장문 검색 결과가 대화 이력을 밀어내지 않도록 도구 결과 예산을 1,600 tok으로 격리했습니다.' },
-                { accent: false, kicker: '03 · Alignment', title: 'Planner·Answer 공유', body: '계획 수립과 최종 답변이 같은 조립 문맥을 읽어 단계 간 문맥 불일치를 줄였습니다.' }
+                { accent: true, kicker: '01 · 누락 복구', title: '퀴즈 result 필드 복구', body: '기존 최근 8턴 절단에서 빠지던 문제·보기 데이터를 현재 질문 참조 규칙으로 다시 선택합니다.' },
+                { accent: false, kicker: '02 · 예산 분리', title: '검색 결과 압축 분리', body: '긴 검색 결과가 대화 이력을 밀어내지 않도록 도구 결과 예산을 1,600 tok으로 따로 제한했습니다.' },
+                { accent: false, kicker: '03 · 문맥 일치', title: '계획·답변 단계 공유', body: '계획 수립과 최종 답변이 같은 조립 문맥을 읽어 단계 간 내용이 어긋나는 문제를 줄였습니다.' }
               ],
-              footnote: '예산 추정에는 <code>o200k_base</code>를, 비용 계측은 모델 반환 입력·출력·캐시 토큰을 기준으로 산정했습니다.',
+              footnote: '비용 계측은 모델이 반환한 입력·출력·캐시 토큰을 기준으로 산정했습니다.',
               footnoteLink: { label: '평가 기록 ↗', href: './evidence/gotion-context-eval.html', ext: false }
             },
             {
               id: 'routing', dark: false, layout: 'stacked',
-              folio: ['01 / Gotion Agent', 'Tool Routing & Pre-execution Gate', 'Execution Safety'],
-              kicker: '01 — Execution Gate',
-              title: '도구 선택과<br>계획 검증의 분리',
+              folio: ['01 / Gotion Agent', '도구 선택 및 실행 전 검증', '실행 안전성'],
+              kicker: '01 — 실행 전 검증',
+              title: '도구 선택과<br>계획 검증을 분리했습니다',
               files: 'agent/core/graph.py · validator.py · critic.py',
               topCols: [
-                ['01 · 왜 후보를 먼저 좁혔는가', '노트 검색과 퀴즈 생성처럼 용도가 다른 도구를 매번 전부 노출하면 Planner가 도구의 용도와 실행 순서를 한꺼번에 추론해야 합니다. 요청 의도 분류와 허용 도구 범위 결정을 앞단(<code>Route → Policy</code>)으로 분리해 스키마 노이즈를 차단했습니다.'],
-                ['02 · 2단계 실행 전 검증', 'LLM이 만든 계획은 바로 실행하지 않습니다. <strong>Validator</strong>가 허용 목록·필수 인자·단계 참조를 코드로 검증하고, <strong>Critic</strong>이 형식상 맞더라도 현재 의도에 어긋나는 도구 순서를 한 번 더 걸러낸 뒤에만 Executor로 넘깁니다.']
+                ['01 · 왜 후보 도구를 먼저 좁혔는가', '노트 검색과 퀴즈 생성처럼 용도가 다른 도구를 매번 전부 넘기면 계획 단계에서 도구의 용도와 실행 순서를 동시에 고민해야 합니다. 요청 의도 분류와 허용 도구 범위 결정을 앞단(<code>Route → Policy</code>)으로 분리해 불필요한 도구 정보를 줄였습니다.'],
+                ['02 · 2단계 실행 전 검증', 'LLM이 만든 계획은 바로 실행하지 않습니다. 비용이 들지 않는 코드(<strong>Validator</strong>)로 허용 목록·필수 인자·단계 참조를 먼저 검사하고, 형식은 맞지만 의도에 어긋나는 호출 순서는 <strong>Critic</strong>이 한 번 더 걸러낸 뒤에만 실행 단계로 넘깁니다.']
               ],
-              figTitle: 'Full Control Flow — Request → Filtered Registry → Dual Verification → Execute',
-              figLabel: 'Fig 01.2',
+              figTitle: '전체 흐름 — 요청 → 허용 도구 필터링 → 2단계 검증 → 실행',
+              figLabel: '그림 01.2',
               svg: svgs.ko.gotionRouting,
               stripsCols: 3,
               strips: [
-                { accent: false, kicker: 'agent/core/graph.py', title: '상태 그래프 · 도구 노출 제어', body: 'Route와 Policy 결과에 따라 Registry가 현재 요청에서 허용된 도구 스키마만 Planner에 전달합니다.' },
-                { accent: true, kicker: 'agents/validator.py', title: '결정론적 코드 규칙 검증', body: '허용 도구 목록 일치 여부, 필수 인자 누락, 이전 단계 출력 참조의 정합성을 실행 전 코드로 차단합니다.' },
-                { accent: true, kicker: 'agents/critic.py', title: '의도 · 순서 정합성 검토', body: '스키마 형식은 맞더라도 현재 사용자 의도에 어긋나는 도구 호출 순서를 실행 전 한 번 더 거릅니다.' }
+                { accent: false, kicker: 'agent/core/graph.py', title: '상태 그래프 · 도구 노출 제어', body: '요청 의도와 정책 결과에 따라 현재 요청에서 허용된 도구 정보만 계획 단계에 전달합니다.' },
+                { accent: true, kicker: 'agents/validator.py', title: '코드 규칙으로 즉시 검사', body: '허용 도구 목록 일치 여부, 필수 인자 누락, 이전 단계 출력 참조 오류를 실행 전 코드로 차단합니다.' },
+                { accent: true, kicker: 'agents/critic.py', title: '의도 · 순서 맞는지 재확인', body: '형식은 맞더라도 현재 사용자 의도에 어긋나는 도구 호출 순서를 실행 전 한 번 더 거릅니다.' }
               ],
-              footnote: '도구 라우팅·검증 단계는 코드 구현으로 확인된 아키텍처이며, 별도 라우팅 단독 지표는 측정 범위에 포함하지 않았습니다.',
+              footnote: '도구 선택·검증 단계는 코드 구현으로 확인된 구조이며, 별도 분류 정확도 지표는 이번 측정 범위에 포함하지 않았습니다.',
               footnoteLink: { label: '관련 기록 ↗', href: './evidence/gotion-context-eval.html', ext: false }
             },
             {
               id: 'evaluation', dark: true, layout: 'asym-eval',
-              folio: ['01 / Gotion Agent', 'Quantitative Evaluation · 15 Multi-turn Cases', 'Benchmark'],
-              kicker: '01 — Evaluation',
-              title: 'Gotion Eval',
+              folio: ['01 / Gotion Agent', '정량 평가 · 긴 대화 15건', '벤치마크'],
+              kicker: '01 — 평가 결과',
+              title: 'Gotion 평가',
               hed: '답변 충족률은 86.7%로 끌어올리고, 입력 토큰은 45.7% 줄였습니다',
               heroStat: {
-                label: 'Answer Criteria Met',
+                label: '답변 기준 충족',
                 num: '8 → 13',
-                unit: '/ 15 cases (+33.4%p)',
+                unit: '/ 15건 (+33.4%p)',
                 subs: [
                   ['-45.7%', '입력 토큰 (17.5k → 9.5k)'],
                   ['-31.8%', '답변 호출 추정 비용']
                 ]
               },
               narratives: [
-                ['Controlled Variable', '규칙 기반 Planner·Critic·Executor와 답변 모델(<code>gpt-4o-mini-2024-07-18</code>, temp 0)을 고정하고, <strong>답변 Tool의 대화 문맥만 교체</strong>해 효과를 분리 비교했습니다.'],
-                ['Trade-off & Remaining Failures', 'p50 지연은 <code>-371 ms</code> 줄었으나 p95는 <code>+88 ms</code> 늘었습니다. 남은 실패 2건(영어 요청 한국어 응답, 저정보 반복 문맥 장황 출력)을 다음 과제로 특정했습니다.']
+                ['통제 조건', '규칙 기반 Planner·Critic·Executor와 답변 모델(<code>gpt-4o-mini-2024-07-18</code>, temperature 0)을 고정하고, <strong>답변 도구에 넘기는 대화 문맥만 교체</strong>해 문맥 변경 효과를 따로 비교했습니다.'],
+                ['트레이드오프와 다음 검증', '중앙값(p50) 지연은 <code>-371 ms</code> 줄었으나 꼬리(p95) 지연은 <code>+88 ms</code> 늘었습니다. 단일 15건 실행의 한계를 감안해, 사례 확대·반복 실행과 <code>2,000 / 1,600</code> 예산 비율 비교를 다음 검증 과제로 정리했습니다.']
               ],
               ledger: [
-                ['Model', 'gpt-4o-mini-2024-07-18'],
-                ['Decoding', 'temperature 0 · 단일 실행'],
-                ['Commits', 'be5324d → c1eb066']
+                ['평가 모델', 'gpt-4o-mini-2024-07-18'],
+                ['실행 조건', 'temperature 0 · 단일 실행'],
+                ['비교 커밋', 'be5324d → c1eb066']
               ],
-              figTitle: 'Baseline vs Context Manager — 정량 지표 비교',
-              figLabel: 'Fig 01.3',
+              figTitle: '개선 전 vs 개선 후 — 정량 지표 비교',
+              figLabel: '그림 01.3',
               bars: [
                 { label: '최종 답변 기준 충족률 (사례별 필수 사실·형식 검토)', delta: '+33.4%p (8/15 → 13/15)', before: ['개선 전', 53.3, '53.3%'], after: ['개선 후', 86.7, '86.7%'] },
                 { label: '모델 보고 입력 토큰 합계', delta: '-45.7% (-8,026 tok)', before: ['개선 전', 100, '17,577'], after: ['개선 후', 54.3, '9,551'] },
@@ -711,9 +708,9 @@
               ],
               tables: [
                 {
-                  headers: ['Metric', 'Before', 'After', 'Delta'],
+                  headers: ['지표', '개선 전', '개선 후', '변화'],
                   rows: [
-                    { cls: 'emph', cells: [['최종 답변 기준 충족', ''], ['8 / 15', 'num'], ['13 / 15', 'num acc'], ['+5 cases', 'num acc']] },
+                    { cls: 'emph', cells: [['최종 답변 기준 충족', ''], ['8 / 15', 'num'], ['13 / 15', 'num acc'], ['+5건', 'num acc']] },
                     { cls: '', cells: [['입력 토큰 합계', ''], ['17,577', 'num'], ['9,551', 'num'], ['-45.7%', 'num']] },
                     { cls: '', cells: [['입력 + 출력 토큰 합계', ''], ['20,469', 'num'], ['12,453', 'num'], ['-39.2%', 'num']] },
                     { cls: '', cells: [['답변 호출 추정 비용', ''], ['$0.003921', 'num'], ['$0.002675', 'num'], ['-31.8%', 'num']] },
@@ -723,133 +720,133 @@
               ],
               stripsCols: 2,
               strips: [
-                { accent: true, kicker: 'Remaining Failure 01', title: '언어 지시 불일치', body: '영어 답변을 요청한 멀티턴 사례에서 문맥은 복구됐으나 최종 응답을 한국어로 생성한 실패 1건이 남았습니다.' },
-                { accent: false, kicker: 'Remaining Failure 02', title: '저정보 반복 문맥의 장황 출력', body: '정보량이 낮은 반복 발화가 포함된 사례에서 불필요하게 긴 답변을 출력해 형식 기준을 벗어나며 p95에 영향을 줬습니다.' }
+                { accent: true, kicker: '남은 실패 01', title: '언어 지시 불일치', body: '영어 답변을 요청한 긴 대화 사례에서 문맥은 복구됐으나 최종 응답을 한국어로 생성한 실패 1건이 남았습니다.' },
+                { accent: false, kicker: '남은 실패 02', title: '반복 문맥에서의 장황한 답변', body: '정보가 적은 반복 대화가 포함된 사례에서 불필요하게 긴 답변을 출력해 형식 기준을 벗어나며 p95에 영향을 줬습니다.' }
               ],
-              footnote: '고정 15건 전후 각 1회 실행(기준 <code>be5324d</code> → 개선 <code>c1eb066</code>). 실제 DB 검색·LLM Planner 제외. 비용은 답변 호출 추정치이며 운영 성능·재현성은 별도 검증 필요.',
+              footnote: '고정 15건 전후 각 1회 실행(기준 <code>be5324d</code> → 개선 <code>c1eb066</code>). 실제 DB 검색·LLM Planner는 제외했습니다. 비용은 답변 호출 추정치이며 운영 성능·재현성은 별도 검증이 필요합니다.',
               footnoteLink: { label: '원본 요약 ↗', href: './evidence/gotion-context-eval.html', ext: false }
             }
           ]
         },
 
         folio: {
-          num: '02', cat: 'Document AI & Backend', name: 'Folio',
-          meta: '06—07 · 팀 프로젝트', tocMeta: '06—07',
-          desc: 'PDF(pdfplumber)와 이미지(EasyOCR)의 상이한 추출 결과를 단일 좌표 토큰 계약으로 통합하고, 독립적인 3종 세부 분석을 스레드 병렬 실행으로 분리했습니다.',
-          metricVal: '단일 토큰 계약',
+          num: '02', cat: '문서 AI · 백엔드', name: 'Folio',
+          meta: '팀 프로젝트 · 문서 AI', tocMeta: '공통 형식 · 병렬 처리',
+          desc: 'PDF(pdfplumber)와 이미지(EasyOCR)의 서로 다른 추출 결과를 하나의 좌표 토큰 형식으로 통합하고, 독립적인 3가지 세부 분석을 병렬 실행으로 분리했습니다.',
+          metricVal: '단일 토큰 형식',
           metricSub: 'PDF·이미지 공통 블록 변환<br>세부 분석 3종 병렬 취합',
           tabs: [
-            { id: 'overview', label: '01 Document Contract' },
-            { id: 'parallel', label: '02 Parallel Execution' }
+            { id: 'overview', label: '01 문서 형식 통합' },
+            { id: 'parallel', label: '02 병렬 실행' }
           ],
           spreads: [
             {
               id: 'overview', dark: false, layout: 'asym',
-              folio: ['02 / Folio', 'PDF & Image Input Normalization', 'Document AI'],
-              kicker: '02 — Document Contract',
+              folio: ['02 / Folio', 'PDF·이미지 입력 정리', '문서 AI'],
+              kicker: '02 — 문서 형식 통합',
               title: 'Folio',
-              hed: 'PDF와 이미지의 상이한 추출 결과를 단일 좌표 토큰 계약으로 통합하다',
-              specs: [['Type', '팀 프로젝트'], ['Stack', 'FastAPI · Pydantic · pdfplumber · EasyOCR']],
+              hed: 'PDF와 이미지의 다른 추출 결과를 하나의 좌표 토큰 형식으로 통합했습니다',
+              specs: [['유형', '팀 프로젝트'], ['기술', 'FastAPI · Pydantic · pdfplumber · EasyOCR']],
               narratives: [
-                ['Problem', '포트폴리오 문서를 분석할 때 PDF는 <code>pdfplumber</code>, 이미지는 <code>EasyOCR</code>로 텍스트를 추출합니다. 출력 형식이 달라 그대로 넘기면 후속 분석 프롬프트와 파이프라인이 파일 형식마다 분기됩니다.'],
-                ['Resolution', '입력 경계에서 두 추출 결과를 <strong>페이지 번호 + 텍스트 + bbox 좌표</strong>의 공통 토큰 목록으로 정규화했습니다. 이후 동일한 블록 변환기(<code>_tokens_to_blocks</code>)와 Pydantic 응답 모델로 연결해 포맷 종속성을 제거했습니다.']
+                ['문제 상황', '포트폴리오 문서를 분석할 때 PDF는 <code>pdfplumber</code>, 이미지는 <code>EasyOCR</code>로 텍스트를 추출합니다. 두 도구의 출력 구조가 달라 그대로 넘기면 레이아웃 묶기와 분석 프롬프트마다 파일 형식별 분기가 퍼집니다.'],
+                ['왜 공통 형식으로 묶었나', '입력 경계에서 두 결과를 <strong>페이지 번호 + 텍스트 + bbox 좌표</strong>의 공통 토큰 목록으로 정리했습니다. 덕분에 <code>_tokens_to_blocks</code>와 뒤쪽 분석 코드는 어떤 도구로 뽑았는지 몰라도 되고, Pydantic 응답 모델까지 일관된 형식으로 이어집니다.']
               ],
               ledger: [
-                ['PDF Extractor', 'pdfplumber (텍스트·좌표)'],
-                ['Image OCR', 'EasyOCR (텍스트·bbox)'],
-                ['Schema Layer', 'Pydantic 구조화 응답']
+                ['PDF 추출', 'pdfplumber (텍스트·좌표)'],
+                ['이미지 OCR', 'EasyOCR (텍스트·bbox)'],
+                ['응답 검증', 'Pydantic 구조화 응답']
               ],
-              roleLabel: 'My Scope',
-              roleText: 'AI Server / Backend 문서 입력 정규화, 분석 프롬프트, Pydantic 응답 스키마 및 API 연동 참여.',
-              figTitle: 'Normalization Boundary — Multi-format → Page Tokens → Layout Blocks',
-              figLabel: 'Fig 02.1',
+              roleLabel: '담당 범위',
+              roleText: 'AI 서버 / 백엔드 문서 입력 정리, 분석 프롬프트, Pydantic 응답 스키마 및 API 연동 담당.',
+              figTitle: '입력 정리 — 여러 파일 형식 → 페이지 토큰 → 레이아웃 블록',
+              figLabel: '그림 02.1',
               svg: svgs.ko.folioContract,
               rawCodes: [
-                ['Input — Synthetic Page Tokens', `{ "page": 1, "tokens": [\n  { "text": "API",    "bbox": [48, 24, 75, 40] },\n  { "text": "Design", "bbox": [82, 24, 132, 40] }\n]}`],
-                ['Output — Public Function Result', `[{\n  "block_id": 0,\n  "text": "API Design"\n}]`]
+                ['입력 예시 — 가상 페이지 토큰', `{ "page": 1, "tokens": [\n  { "text": "API",    "bbox": [48, 24, 75, 40] },\n  { "text": "Design", "bbox": [82, 24, 132, 40] }\n]}`],
+                ['출력 예시 — 블록 변환 결과', `[{\n  "block_id": 0,\n  "text": "API Design"\n}]`]
               ],
               stripsCols: 3,
               strips: [
-                { accent: true, kicker: '01 · Format Decoupling', title: '추출 엔진 분기 격리', body: 'PDF와 이미지의 차이를 전처리 경계에서 흡수해 후속 분석 프롬프트는 단일 입력만 읽습니다.' },
-                { accent: false, kicker: '02 · Spatial Grouping', title: '좌표 기반 블록 병합', body: '<code>_tokens_to_blocks</code>가 인접한 <code>bbox</code> 토큰을 문맥 단위의 레이아웃 블록으로 묶습니다.' },
-                { accent: false, kicker: '03 · Output Contract', title: 'Pydantic 형식 보장', body: 'LLM 응답을 Pydantic 모델로 검증해 API 소비자가 일관된 키 구조를 받도록 제한합니다.' }
+                { accent: true, kicker: '01 · 형식 분리', title: '추출 도구 차이 격리', body: 'PDF와 이미지의 차이를 입력 단계에서 흡수해 뒤쪽 분석 프롬프트는 한 가지 형식만 읽습니다.' },
+                { accent: false, kicker: '02 · 좌표 묶기', title: '좌표 기반 블록 병합', body: '<code>_tokens_to_blocks</code>가 가까운 <code>bbox</code> 토큰을 문맥 단위의 레이아웃 블록으로 묶습니다.' },
+                { accent: false, kicker: '03 · 출력 검사', title: 'Pydantic 형식 보장', body: 'LLM 응답을 Pydantic 모델로 검사해 API 사용자가 항상 같은 키 구조를 받도록 제한합니다.' }
               ],
-              footnote: '공개 함수 <code>_tokens_to_blocks</code>의 좌표 그룹화 동작을 가상 토큰으로 확인했습니다. OCR 정확도·LLM 사실성은 별도 검증 대상입니다.',
+              footnote: '공개 함수 <code>_tokens_to_blocks</code>의 좌표 묶기 동작을 가상 토큰으로 확인했습니다. OCR 정확도와 LLM 사실성은 별도 검증 대상입니다.',
               footnoteLink: { label: 'pipeline.py ↗', href: 'https://github.com/Folio-Ai-project/Folio/blob/main/ai_server/engines/pipeline.py', ext: true }
             },
             {
               id: 'parallel', dark: false, layout: 'stacked',
-              folio: ['02 / Folio', 'Dependency-aware Parallel Pipeline', 'Fan-out / Fan-in'],
-              kicker: '02 — Parallel Execution',
-              title: '핵심 분석은 순차로,<br>세부 분석은 병렬로',
+              folio: ['02 / Folio', '의존성 기준 병렬 파이프라인', '병렬 분기 · 취합'],
+              kicker: '02 — 병렬 실행',
+              title: '핵심 분석은 순차로,<br>세부 분석은 병렬로 분리했습니다',
               files: 'ai_server/engines/pipeline.py',
               topCols: [
-                ['01 · 의존성 기반 실행 분리', '<strong>회사 추천 · 포트폴리오 리뷰 · 성장 로드맵</strong>은 모두 구조화된 포트폴리오와 핵심 분석 결과를 읽지만, 서로의 출력은 요구하지 않습니다. 핵심 분석까지만 순차 실행한 뒤 3개 작업을 작업 스레드에 동시 제출해 하나의 <code>consulting</code> 응답으로 취합했습니다.'],
-                ['02 · 현재 경계와 후속 과제', '현재 구조는 세 작업이 모두 끝날 때까지 대기하며(All-Wait Join), 일부만 성공했을 때 부분 응답을 반환하는 경로는 없습니다. 동일 조건 순차 대비 지연 계측과 부분 실패 허용을 후속 과제로 정리했습니다.']
+                ['01 · 왜 일부만 병렬로 실행했나', '<strong>회사 추천 · 포트폴리오 리뷰 · 성장 로드맵</strong>은 모두 정리된 포트폴리오와 핵심 분석 결과를 읽지만, 서로의 결과는 필요로 하지 않습니다. 핵심 분석까지만 순서대로 실행하고 독립적인 3개 작업만 <code>ThreadPoolExecutor(max_workers=3)</code>로 동시에 돌려 불필요한 복잡도 없이 대기 시간을 줄였습니다.'],
+                ['02 · 현재 한계와 다음 과제', '초기 버전에서는 일관된 <code>consulting</code> 응답 형식을 우선해 세 작업이 모두 끝날 때까지 기다립니다(All-Wait Join). 따라서 전체 시간은 가장 느린 작업에 좌우되며, 일부 실패 허용과 같은 조건 순차 실행 대비 속도 비교가 다음 과제입니다.']
               ],
-              figTitle: 'Execution DAG — Sequential Core → 3-Lane Parallel Workers → Unified Consulting Response',
-              figLabel: 'Fig 02.2',
+              figTitle: '실행 흐름 — 순차 핵심 분석 → 3개 병렬 작업 → 통합 결과',
+              figLabel: '그림 02.2',
               svg: svgs.ko.folioParallel,
               stripsCols: 3,
               strips: [
-                { accent: true, kicker: 'Output Key 01', title: 'recommended_companies', body: '구조화된 포트폴리오와 핵심 분석 요약을 바탕으로 적합 기업 후보를 독립 스레드에서 생성합니다.' },
-                { accent: true, kicker: 'Output Key 02', title: 'portfolio_review', body: '동일한 핵심 분석 문맥을 읽어 항목별 강점과 보완 포인트를 병렬로 작성합니다.' },
-                { accent: false, kicker: 'Output Key 03 · Boundary', title: 'roadmap & All-Wait Join', body: '성장 로드맵까지 3건이 모두 완료되면 <code>consulting</code>으로 병합합니다. 부분 성공 반환은 후속 과제입니다.' }
+                { accent: true, kicker: '결과 키 01', title: 'recommended_companies', body: '정리된 포트폴리오와 핵심 분석 요약을 바탕으로 어울리는 기업 후보를 별도 스레드에서 생성합니다.' },
+                { accent: true, kicker: '결과 키 02', title: 'portfolio_review', body: '같은 핵심 분석 결과를 읽어 항목별 강점과 보완할 점을 동시에 작성합니다.' },
+                { accent: false, kicker: '결과 키 03 · 한계', title: 'roadmap · 전체 대기 취합', body: '성장 로드맵까지 3건이 모두 끝나면 <code>consulting</code>으로 합칩니다. 일부 성공만 먼저 반환하는 처리는 다음 과제입니다.' }
               ],
-              footnote: '공개 코드 구현에서 확인한 실행 구조입니다. 동일 조건의 순차 대비 지연시간 단축 폭은 별도 계측이 필요합니다.',
+              footnote: '공개 코드 구현에서 확인한 실행 구조입니다. 같은 조건의 순차 실행 대비 지연 단축 폭은 원본 로그가 없어 별도로 적지 않습니다.',
               footnoteLink: { label: 'Folio 저장소 ↗', href: 'https://github.com/Folio-Ai-project/Folio', ext: true }
             }
           ]
         },
 
         chigo: {
-          num: '03', cat: 'Speech AI & Optimization', name: 'chi-go',
-          meta: '08—09 · 팀 프로젝트', tocMeta: '08—09',
-          desc: '짧은 한국어 골프 음성 명령의 오인식을 줄이기 위해 조건부 재인식과 확인 경계를 설계하고, 요청 내 Encoder 캐시 및 구조 축소 실험을 계측했습니다.',
+          num: '03', cat: '음성 AI · 추론 최적화', name: 'chi-go',
+          meta: '팀 프로젝트 · 음성 AI', tocMeta: '음성 파이프라인 · CPU 벤치마크',
+          desc: '짧은 한국어 골프 음성 명령의 오인식을 막기 위해 조건부 재인식과 사용자 확인 단계를 설계하고, 요청 내 Encoder 캐시와 구조 축소 실험을 측정했습니다.',
           metricVal: 'p95 -35.1%',
-          metricSub: '정확도 31/37 유지 (CPU INT8)<br>구조 축소 3종 실험 후 기각 판단',
+          metricSub: '정확도 31/37 유지 (CPU INT8)<br>구조 축소 3종 실험 후 기각',
           tabs: [
-            { id: 'overview', label: '01 Speech Pipeline' },
-            { id: 'evaluation', label: '02 CPU Benchmark' }
+            { id: 'overview', label: '01 음성 파이프라인' },
+            { id: 'evaluation', label: '02 CPU 벤치마크' }
           ],
           spreads: [
             {
               id: 'overview', dark: false, layout: 'asym',
-              folio: ['03 / chi-go', 'Korean Voice Command & Safety Boundary', 'Speech AI'],
-              kicker: '03 — Speech Pipeline',
+              folio: ['03 / chi-go', '한국어 음성 명령 · 안전 경계', '음성 AI'],
+              kicker: '03 — 음성 파이프라인',
               title: 'chi-go',
-              hed: '짧은 골프 발화의 오인식을 막기 위해 조건부 재인식과 확인 경계를 설계하다',
-              pullQuote: { main: '“2타” <span class="pq-arrow">→</span> “있다”', sub: '짧은 한국어 발화 오인식이 그대로 저장되면 경기 기록이 오염됩니다.' },
+              hed: '짧은 골프 발화의 오인식을 막기 위해 조건부 재인식과 확인 단계를 설계했습니다',
+              pullQuote: { main: '“2타” <span class="pq-arrow">→</span> “있다”', sub: '짧은 한국어 발화 오인식이 그대로 저장되면 경기 기록이 잘못 남습니다.' },
               narratives: [
-                ['Conditional Retry & Boundary', '1차 전사에서 명령을 찾지 못할 때만 <strong>한국어 수사 문맥 프롬프트</strong>를 더해 1회 재인식합니다. 발음 보정 시 원문과 보정 이력을 남기고, 음성 API는 확정 저장이 아닌 <strong>사용자 확인 후보</strong>만 반환하도록 책임을 분리했습니다.']
+                ['왜 거르고, 한 번만 재시도하고, 확인받나', '야외 무음과 잡음이 Whisper로 그대로 들어가면 없는 말을 만들어내거나 느려지므로 <code>Silero VAD</code>로 실제 말소리만 넘깁니다. 숫자 힌트를 모든 발화에 강제로 넣으면 정상 발화까지 왜곡되고 느려지기 때문에 <strong>명령을 못 찾았을 때만 1회 재인식</strong>하고, 발음 보정 기록과 함께 <strong>사용자 확인 후보</strong>만 돌려줘 자동 오기입을 막았습니다.']
               ],
               ledger: [
-                ['Frontend VAD', 'Silero VAD + Mel 특징'],
-                ['Retry Policy', '미검출 시 수사 프롬프트 1회'],
-                ['Audit Trail', '원문 + 발음 보정 방법 기록']
+                ['음성 구간 탐지', 'Silero VAD + Mel 특징'],
+                ['재인식 조건', '미검출 시 숫자 힌트 1회'],
+                ['보정 기록', '원문 + 발음 보정 방법 기록']
               ],
-              roleLabel: 'My Scope',
-              roleText: 'FastAPI 음성 명령 API, Whisper 전사 파이프라인, 점수 명령 해석 · 조건부 재인식, CPU 추론 계측 구현.',
-              figTitle: 'Signal Flow — VAD → Whisper → Conditional Retry → Confirmation Boundary',
-              figLabel: 'Fig 03.1',
+              roleLabel: '담당 범위',
+              roleText: 'FastAPI 음성 명령 API, Whisper 변환 파이프라인, 점수 명령 해석 · 조건부 재인식, CPU 추론 속도 측정 구현.',
+              figTitle: '처리 흐름 — 구간 탐지 → Whisper → 조건부 재인식 → 사용자 확인',
+              figLabel: '그림 03.1',
               svg: svgs.ko.chigoSignal,
               stripsCols: 3,
               strips: [
-                { accent: false, kicker: '01 · Audio Gate', title: '유효 발화 구간만 전달', body: 'Silero VAD로 무음 구간을 잘라내고 Whisper 입력용 Mel 스펙트로그램 특징을 생성합니다.' },
-                { accent: true, kicker: '02 · Smart Retry', title: '필요할 때만 1회 재인식', body: '명령 미검출 시에만 한국어 수사 문맥을 붙여 재전사하고, Encoder 출력을 재사용해 지연을 줄입니다.' },
-                { accent: false, kicker: '03 · Human-in-the-loop', title: '오인식 기록 오염 차단', body: '허용 명령·인자 검증 후에도 바로 저장하지 않고 확인 후보만 반환해 최종 확정은 사용자가 결정합니다.' }
+                { accent: false, kicker: '01 · 소리 거르기', title: '실제 말소리 구간만 전달', body: 'Silero VAD로 무음을 잘라내고 Whisper 입력용 Mel 소리 특징을 만듭니다.' },
+                { accent: true, kicker: '02 · 조건부 재시도', title: '필요할 때만 1회 재인식', body: '명령을 못 찾았을 때만 한국어 숫자 힌트를 붙여 다시 인식하고, Encoder 결과를 재사용해 지연을 줄입니다.' },
+                { accent: false, kicker: '03 · 사용자 확인', title: '오인식 기록 오염 차단', body: '허용 명령과 인자를 검사한 뒤에도 바로 저장하지 않고 확인 후보만 돌려줘 최종 확정은 사용자가 결정합니다.' }
               ],
-              footnote: '음성 API는 확인 후보를 반환하는 책임까지만 담당하며, 경기 점수 확정은 별도 확인 단계에서 처리합니다.',
+              footnote: '음성 API는 확인 후보를 돌려주는 역할까지만 담당하며, 경기 점수 확정은 앱의 별도 확인 단계에서 처리합니다.',
               footnoteLink: { label: '최적화 실험 보기 →', href: '#project-chigo/evaluation', ext: false }
             },
             {
               id: 'evaluation', dark: true, layout: 'asym-eval',
-              folio: ['03 / chi-go', 'Whisper Encoder Cache & Pruning Experiments', 'CPU Benchmark'],
-              kicker: '03 — Inference Benchmark',
+              folio: ['03 / chi-go', 'Whisper Encoder 캐시 및 구조 축소 실험', 'CPU 벤치마크'],
+              kicker: '03 — 추론 벤치마크',
               title: 'chi-go',
-              hed: '요청 내 Encoder 캐시로 정확도 손실 없이 CPU p95 지연을 35.1% 단축하다',
+              hed: '요청 내 Encoder 캐시로 정확도 손실 없이 CPU p95 지연을 35.1% 단축했습니다',
               heroStat: {
-                label: 'CPU API Tail Latency (p95)',
+                label: 'CPU 꼬리 지연시간 (p95)',
                 num: '-35.1%',
                 unit: '4,069 → 2,640 ms',
                 subs: [
@@ -858,17 +855,17 @@
                 ]
               },
               narratives: [
-                ['Adopted — In-request Encoder Cache', '재인식은 프롬프트만 달라질 뿐 Mel 음향 입력이 동일합니다. 모델과 Mel이 일치할 때만 같은 요청의 Encoder 출력을 재사용해 <strong>정확도 손실 없이 p95를 1,429 ms 단축</strong>했습니다.'],
-                ['Rejected — Aggressive Structure Pruning', 'FFN 폭·채널·블록 축소는 명령 일치가 <code>11/37</code>, <code>0/37</code>로 붕괴해 서비스 미적용을 결정했고, 인접 시간 특징 평균(<code>1,500→750</code>)만 후속 후보로 보존했습니다.']
+                ['채택 — 요청 내 Encoder 재사용', '재인식은 Decoder 힌트만 달라질 뿐 Mel 소리 입력이 똑같습니다. 모델과 Mel이 같을 때만 같은 요청 안의 Encoder 출력을 재사용해 <strong>정확도 31/37을 지키며 p95를 1,429 ms 단축</strong>했습니다.'],
+                ['기각 — 5초 축소와 모델 구조 축소', '5초 입력 축소는 명령 일치가 <code>28/37</code>로 떨어졌고, 재학습 없는 FFN·채널·블록 축소는 <code>11/37</code>, <code>0/37</code>로 무너져 모두 기각했습니다. 인접 시간 특징 평균(<code>1,500→750</code>)만 다음 검증 후보로 남겼습니다.']
               ],
-              figTitle: 'Exp A — CPU 명령 API (CTranslate2 INT8 · 111 Local Requests)',
-              figLabel: 'Fig 03.2',
+              figTitle: '실험 A — CPU 명령 API (CTranslate2 INT8 · 로컬 요청 111건)',
+              figLabel: '그림 03.2',
               bars: [
                 { label: '꼬리 지연시간 (p95) — 정확도 31/37 유지하며 1,429 ms 단축', delta: '-35.1%', before: ['30초 기준선', 100, '4,069 ms'], after: ['+ Encoder 캐시', 64.9, '2,640 ms'] }
               ],
               tables: [
                 {
-                  headers: ['Condition', 'Match', 'p50', 'p95', 'Decision'],
+                  headers: ['실험 조건', '명령 일치', '중앙값(p50)', '꼬리(p95)', '판단'],
                   rows: [
                     { cls: '', cells: [['30초 기준선', ''], ['31 / 37', 'num'], ['1,700 ms', 'num'], ['4,069 ms', 'num'], ['기준선', 'num']] },
                     { cls: 'emph', cells: [['30초 + 요청 내 Encoder 캐시', ''], ['31 / 37', 'num acc'], ['1,585 ms', 'num'], ['2,640 ms', 'num acc'], ['채택', 'num acc']] },
@@ -876,9 +873,9 @@
                   ]
                 },
                 {
-                  captionTitle: 'Exp B — Whisper small 구조 축소 (PyTorch FP32 · 재학습 없음)',
-                  captionFig: 'Encoder Only',
-                  headers: ['Condition', 'Encoder p50', 'Match', 'Decision'],
+                  captionTitle: '실험 B — Whisper small 구조 축소 (PyTorch FP32 · 재학습 없음)',
+                  captionFig: 'Encoder만 측정',
+                  headers: ['실험 조건', 'Encoder p50', '명령 일치', '판단'],
                   rows: [
                     { cls: '', cells: [['원본 구조', ''], ['530.1 ms', 'num'], ['27 / 37', 'num'], ['기준선', 'num']] },
                     { cls: 'emph', cells: [['인접 시간 특징 평균 · 1,500 → 750', ''], ['282.1 ms', 'num acc'], ['29 / 37', 'num acc'], ['후속 후보', 'num acc']] },
@@ -889,10 +886,10 @@
               ],
               stripsCols: 2,
               strips: [
-                { accent: true, kicker: 'Service Adopted', title: '요청 내 Encoder 캐시 (p95 -35.1%)', body: '모델·Mel 일치 시 음향 표현만 재사용해 정확도 31/37을 그대로 지키며 꼬리 지연을 1,429 ms 줄였습니다.' },
-                { accent: false, kicker: 'Next Candidate', title: '시간축 인접 특징 평균 (1,500 → 750)', body: '재학습 없이 Encoder p50을 530.1 → 282.1 ms로 줄이며 29/37을 유지해 후속 검증 후보로 남겼습니다.' }
+                { accent: true, kicker: '서비스 채택', title: '요청 내 Encoder 캐시 (p95 -35.1%)', body: '모델·Mel이 같을 때 소리 특징만 재사용해 정확도 31/37을 그대로 지키며 꼬리 지연을 1,429 ms 줄였습니다.' },
+                { accent: false, kicker: '다음 후보', title: '시간축 인접 특징 평균 (1,500 → 750)', body: '재학습 없이 Encoder p50을 530.1 → 282.1 ms로 줄이며 29/37을 유지해 다음 검증 후보로 남겼습니다.' }
               ],
-              footnote: 'Exp A: 합성 명령 37개×3회(로컬 FastAPI 111건). Exp B: 명령 일치 37건, 지연 6발화×3회(같은 Decoder). 두 비교는 환경·범위가 다르며 실제 화자·야외 소음 검증은 별도 필요.'
+              footnote: '실험 A: 합성 명령 37개×3회(로컬 FastAPI 111건). 실험 B: 명령 일치 37건, 지연 6발화×3회(같은 Decoder). 두 비교는 실행 환경과 범위가 다르며 실제 화자·야외 소음 검증이 추가로 필요합니다.'
             }
           ]
         }
@@ -901,19 +898,19 @@
 
     en: {
       brand: 'PORTFOLIO 2026',
-      nav: { index: 'Index', stack: 'Stack', contact: 'Contact' },
-      back: '← Index',
+      nav: { index: 'Projects', stack: 'Stack', contact: 'Contact' },
+      back: '← Projects',
       pagerPrev: 'Previous project',
       pagerNext: 'Next project',
-      pagerIndex: 'Back to Index',
+      pagerIndex: 'All projects',
       footerLeft: 'Junmin Jang · AI Engineering Portfolio (2026)',
       footerRight: 'AI SYSTEMS · AGENT · SPEECH',
-      metaDescription: 'Junmin Jang’s AI engineering portfolio: Gotion Agent context control, Folio document normalization & parallel pipeline, and chi-go speech inference optimization.',
+      metaDescription: 'Junmin Jang’s AI engineering portfolio: Gotion Agent context control, Folio document parsing & parallel pipeline, and chi-go speech speed optimization.',
       docTitleHome: 'Junmin Jang — AI Engineering Portfolio',
       cover: {
         reg: 'Selected Engineering Case Studies · 01—03',
         wordmark: 'portfolio',
-        statement: 'I design multi-turn agent context and turn unstructured documents and speech inference into measurable API boundaries.',
+        statement: 'I define problems clearly and build practical AI systems that run reliably, with performance and trust I can measure and verify.',
         authorName: 'Junmin Jang',
         authorEn: 'AI Engineer · Backend & Inference',
         contacts: [
@@ -923,23 +920,23 @@
         ]
       },
       index: {
-        topLeft: '02 / Index', topCenter: 'Junmin Jang', topRight: 'Overview',
-        title: 'Index',
-        intro: 'I decompose problems into hypotheses and metrics, keeping only architectures backed by experiments.<br>All three projects apply the same lens: <strong>input normalization · inference efficiency · pre-execution verification</strong>.',
-        cta: 'Open case study ↗',
+        topLeft: '02 / Projects', topCenter: 'Junmin Jang', topRight: 'Overview',
+        title: 'Projects',
+        intro: 'I turn problems into clear tests and keep only the designs that prove their value in numbers.<br>All three projects focus on the same three things: <strong>clean inputs · faster inference · checks before execution</strong>.',
+        cta: 'Read case study ↗',
         stackStrip: 'Python · FastAPI · Pydantic · LangGraph · Whisper · CTranslate2 · PostgreSQL / pgvector'
       },
       colophon: {
-        topLeft: '10 / Colophon', topCenter: 'Junmin Jang / 장준민', topRight: 'Stack & Links',
+        topLeft: '03 / Principles & Stack', topCenter: 'Junmin Jang / 장준민', topRight: 'Stack & Links',
         kicker: 'Engineering Principles',
-        heading: 'Building measurable<br>AI systems.',
-        lead: 'Rather than treating model calls as black boxes, I focus on the boundaries where systems drift: input normalization, context control, pre-execution gates, and inference measurement.',
+        heading: 'Building AI systems<br>you can measure.',
+        lead: 'I focus less on the model call itself and more on the parts that usually break: clean inputs, context selection, checks before tools run, and speed measurement.',
         principles: [
-          ['01 — Controlled Single-Variable Evidence', 'Both context selection (Gotion) and Encoder caching (chi-go) isolated one variable to quantify accuracy, token, and latency trade-offs.'],
-          ['02 — Explicit Boundary Contracts', 'Unified page tokens (Folio), filtered tool registries (Gotion), and confirmation candidates (chi-go) isolate failures behind strict schemas.'],
-          ['03 — Documented Rejections', 'Accuracy-breaking cuts like aggressive Whisper pruning are rejected from production with recorded evidence so decisions stay reproducible.']
+          ['01 — Change One Thing at a Time', 'In both Gotion context selection and chi-go Encoder caching, I changed only one part at a time so I could measure accuracy, tokens, and speed fairly—and I always note sample limits.'],
+          ['02 — Clear Input & Output Rules', 'Shared page tokens (Folio), allowed-tool lists (Gotion), and confirmation candidates (chi-go) keep errors inside one step instead of spreading to the next.'],
+          ['03 — Write Down What Failed', 'Cuts that break accuracy—like shrinking Whisper layers without retraining—stay out of the app. Keeping failed results and reasons makes future choices clearer.']
         ],
-        stackTitle: 'Technical Stack',
+        stackTitle: 'Tech Stack',
         stack: [
           ['Languages', 'Python'],
           ['Backend', 'FastAPI · Pydantic'],
@@ -948,7 +945,7 @@
           ['Database', 'PostgreSQL · pgvector · Neo4j'],
           ['Infra / Tools', 'Docker · GitHub · Weights & Biases']
         ],
-        linksTitle: 'Contact & Verification',
+        linksTitle: 'Contact & Evidence',
         links: [
           ['Email', 'wkdwnsals0413@gmail.com ↗', 'mailto:wkdwnsals0413@gmail.com', false],
           ['GitHub', 'github.com/wkd09 ↗', 'https://github.com/wkd09', true],
@@ -960,74 +957,73 @@
       projects: {
         gotion: {
           num: '01', cat: 'Agent & Context', name: 'Gotion Agent',
-          meta: '03—05 · Team project', tocMeta: '03—05',
-          desc: 'Recovered dropped quiz context and user constraints in long multi-turn chats via query-based selection, split token budgets, and a two-stage pre-execution gate.',
+          meta: 'Team project · Agent & Context', tocMeta: 'Context · Checks · Eval',
+          desc: 'Fixed dropped quiz context and user rules in long chats by picking relevant history, splitting token budgets, and adding two checks before tools run.',
           metricVal: '8/15 → 13/15',
           metricSub: 'Pass rate +33.4%p<br>Input tokens -45.7% · Cost -31.8%',
           tabs: [
             { id: 'overview', label: '01 Context Manager' },
-            { id: 'routing', label: '02 Execution Gate' },
-            { id: 'evaluation', label: '03 Evaluation' }
+            { id: 'routing', label: '02 Pre-run Checks' },
+            { id: 'evaluation', label: '03 Results' }
           ],
           spreads: [
             {
               id: 'overview', dark: false, layout: 'asym',
-              folio: ['01 / Gotion Agent', 'Multi-turn Context Design', 'Agent & Context'],
+              folio: ['01 / Gotion Agent', 'Long-chat Context Design', 'Agent & Context'],
               kicker: '01 — Context Manager',
               title: 'Gotion Agent',
-              hed: 'Restoring dropped quiz context by replacing 8-turn truncation with split budgets',
+              hed: 'Bringing back lost quiz context by replacing an 8-turn cut with split token budgets',
               specs: [['Type', 'Team project'], ['Stack', 'Python · LangGraph']],
               narratives: [
-                ['Problem', 'In an agent connecting natural-language requests to notes, quizzes, and memory, asking about question #2 from a prior quiz failed. The legacy server kept only the last 8 messages trimmed to 1,000 characters and dropped the <code>result</code> field containing quiz items.'],
-                ['Decision', 'Widening the window lets verbose search outputs crowd out constraints. I <strong>re-selected prior turns using the current query</strong> and <strong>split budgets for chat (2,000 tok) and tool output (1,600 tok)</strong> to preserve constraints while compressing search results.']
+                ['Problem', 'In an agent for notes, quizzes, and memory, asking about question #2 from an earlier quiz failed. The old server kept only the last 8 messages cut to 1,000 characters each and dropped the <code>result</code> field holding the quiz items.'],
+                ['Why Not Just Keep More History?', 'A bigger chat window lets long search results push out user rules and costs more tokens. Before adding embedding search and extra latency, I <strong>picked relevant turns from up to 200 past messages</strong> and <strong>split chat (2,000 tok) and tool-output (1,600 tok) budgets</strong> to fix the missing data directly with simple rules.']
               ],
               ledger: [
                 ['Candidate Pool', 'Up to 200 turns / session'],
-                ['Budget Split', 'Chat 2,000 · Tool 1,600 tok'],
-                ['Estimator', 'o200k_base tokenizer']
+                ['Budget Split', 'Chat 2,000 · Tool 1,600 tok']
               ],
-              roleLabel: 'My Scope',
-              roleText: 'Agent pipeline, per-request tool exposure control, and Context Manager (turn selection, split budgets, tool-output compression).',
-              figTitle: 'Before vs After — Context Assembly Pipeline',
+              roleLabel: 'My Role',
+              roleText: 'Built the agent pipeline, per-request tool filtering, and Context Manager (turn picking, split budgets, tool-output trimming). The full note and quiz app was built by the team.',
+              figTitle: 'Before vs After — Context Builder',
               figLabel: 'Fig 01.1',
               svg: svgs.en.gotionContext,
               stripsCols: 3,
               strips: [
-                { accent: true, kicker: '01 · Recall Recovery', title: 'Quiz result recovery', body: 'Recovers quiz questions and choices dropped by 8-turn truncation using explicit reference cues.' },
-                { accent: false, kicker: '02 · Token Isolation', title: 'Isolated tool compression', body: 'Caps tool payloads at 1,600 tokens so long search results cannot evict prior conversation turns.' },
-                { accent: false, kicker: '03 · Alignment', title: 'Shared Planner & Answer', body: 'Both planning and final answering read the same assembled context, reducing cross-stage drift.' }
+                { accent: true, kicker: '01 · Fix Missing Data', title: 'Keep quiz result fields', body: 'Brings back quiz questions and choices dropped by the 8-turn cut using simple question references.' },
+                { accent: false, kicker: '02 · Separate Budgets', title: 'Trim tool outputs separately', body: 'Limits tool results to 1,600 tokens so long search outputs cannot push out earlier chat turns.' },
+                { accent: false, kicker: '03 · Same Context', title: 'Share across Planner & Answer', body: 'Both planning and final answering read the same context so the two steps stay aligned.' }
               ],
-              footnote: 'Token budgets are estimated with <code>o200k_base</code>. Cost uses model-reported input, output, and cached tokens.',
+              footnote: 'Cost is calculated from model-reported input, output, and cached tokens.',
               footnoteLink: { label: 'Eval record ↗', href: './evidence/gotion-context-eval.html', ext: false }
             },
             {
               id: 'routing', dark: false, layout: 'stacked',
-              folio: ['01 / Gotion Agent', 'Tool Routing & Pre-execution Gate', 'Execution Safety'],
-              kicker: '01 — Execution Gate',
-              title: 'Separating tool scope<br>from plan verification',
+              folio: ['01 / Gotion Agent', 'Tool Selection & Pre-run Checks', 'Safety'],
+              kicker: '01 — Pre-run Checks',
+              title: 'Separating tool choice<br>from plan checks',
               files: 'agent/core/graph.py · validator.py · critic.py',
               topCols: [
-                ['01 · Why narrow tools upfront?', 'Passing unrelated schemas such as note search and quiz generation forces the Planner to infer both tool purpose and sequencing at once. Separating intent routing and allow-listing (<code>Route → Policy</code>) cuts schema noise before planning.'],
-                ['02 · Two-stage pre-execution gate', 'LLM plans never execute directly. <strong>Validator</strong> checks allow-lists, required arguments, and step references in code; <strong>Critic</strong> adds an intent-alignment pass before anything reaches the Executor.']
+                ['01 · Why narrow tools first?', 'Sending every tool (like note search and quiz creation) at once forces the Planner to think about both which tools exist and what order to run them in. Picking allowed tools first (<code>Route → Policy</code>) keeps the prompt smaller and clearer.'],
+                ['02 · Two checks before running', 'Model plans never run right away. Fast code checks (<strong>Validator</strong>) first verify the allowed list, required inputs, and step links. Then <strong>Critic</strong> checks whether a valid-looking plan actually matches what the user asked before it reaches the Executor.']
               ],
-              figTitle: 'Full Control Flow — Request → Filtered Registry → Dual Verification → Execute',
+              figTitle: 'Full Flow — Request → Allowed Tools → Two Checks → Run',
               figLabel: 'Fig 01.2',
               svg: svgs.en.gotionRouting,
               stripsCols: 3,
               strips: [
-                { accent: false, kicker: 'agent/core/graph.py', title: 'State graph & tool filtering', body: 'Route and Policy restrict Registry so only permitted tool schemas are forwarded to the Planner.' },
-                { accent: true, kicker: 'agents/validator.py', title: 'Deterministic code checks', body: 'Blocks invalid allow-list entries, missing required arguments, and broken step references before execution.' },
-                { accent: true, kicker: 'agents/critic.py', title: 'Intent & ordering review', body: 'Catches schema-valid plans whose tool call order still contradicts the current user request.' }
+                { accent: false, kicker: 'agent/core/graph.py', title: 'State graph & tool filtering', body: 'Route and Policy filter the Registry so the Planner sees only allowed tools for that request.' },
+                { accent: true, kicker: 'agents/validator.py', title: 'Rule-based code checks', body: 'Blocks unallowed tools, missing required inputs, and broken step links before anything runs.' },
+                { accent: true, kicker: 'agents/critic.py', title: 'Intent & order review', body: 'Catches plans that pass format checks but call tools in an order that does not match the request.' }
               ],
-              footnote: 'Routing and dual-gate stages are verified in source code; standalone routing accuracy metrics were outside this evaluation scope.',
+              footnote: 'Tool filtering and the two checks are implemented in code; standalone routing accuracy was not measured in this test.',
               footnoteLink: { label: 'Related record ↗', href: './evidence/gotion-context-eval.html', ext: false }
             },
             {
               id: 'evaluation', dark: true, layout: 'asym-eval',
-              folio: ['01 / Gotion Agent', 'Quantitative Evaluation · 15 Multi-turn Cases', 'Benchmark'],
-              kicker: '01 — Evaluation',
+              folio: ['01 / Gotion Agent', 'Evaluation · 15 Multi-turn Cases', 'Benchmark'],
+              kicker: '01 — Results',
               title: 'Gotion Eval',
-              hed: 'Pass rate rose to 86.7% while cutting input tokens by 45.7%',
+              hed: 'Pass rate rose to 86.7% while input tokens dropped by 45.7%',
               heroStat: {
                 label: 'Answer Criteria Met',
                 num: '8 → 13',
@@ -1038,15 +1034,15 @@
                 ]
               },
               narratives: [
-                ['Controlled Variable', 'With the rule-based Planner, Critic, Executor, and answer model (<code>gpt-4o-mini-2024-07-18</code>, temp 0) held constant, <strong>only the context passed to the answer tool changed</strong>.'],
-                ['Trade-off & Remaining Failures', 'Median latency dropped <code>-371 ms</code> while p95 rose <code>+88 ms</code>. Two failures remained: replying in Korean to an English request, and verbose output on repetitive low-info text.']
+                ['What Stayed Fixed', 'The rule-based Planner, Critic, Executor, and answer model (<code>gpt-4o-mini-2024-07-18</code>, temperature 0) stayed identical. <strong>Only the chat context sent to the answer tool changed.</strong>'],
+                ['Trade-off & Next Steps', 'Median speed (p50) improved by <code>-371 ms</code>, while p95 rose by <code>+88 ms</code>. Since this was one run of 15 cases, next steps are adding more scenarios, repeating runs, and testing other <code>2,000 / 1,600</code> budget splits.']
               ],
               ledger: [
                 ['Model', 'gpt-4o-mini-2024-07-18'],
-                ['Decoding', 'temperature 0 · single run'],
+                ['Run Setting', 'temperature 0 · single run'],
                 ['Commits', 'be5324d → c1eb066']
               ],
-              figTitle: 'Baseline vs Context Manager — Controlled Metrics',
+              figTitle: 'Before vs After — Measured Metrics',
               figLabel: 'Fig 01.3',
               bars: [
                 { label: 'Answer criteria pass rate (required facts & format)', delta: '+33.4%p (8/15 → 13/15)', before: ['Before', 53.3, '53.3%'], after: ['After', 86.7, '86.7%'] },
@@ -1055,7 +1051,7 @@
               ],
               tables: [
                 {
-                  headers: ['Metric', 'Before', 'After', 'Delta'],
+                  headers: ['Metric', 'Before', 'After', 'Change'],
                   rows: [
                     { cls: 'emph', cells: [['Final answers meeting criteria', ''], ['8 / 15', 'num'], ['13 / 15', 'num acc'], ['+5 cases', 'num acc']] },
                     { cls: '', cells: [['Input tokens total', ''], ['17,577', 'num'], ['9,551', 'num'], ['-45.7%', 'num']] },
@@ -1067,10 +1063,10 @@
               ],
               stripsCols: 2,
               strips: [
-                { accent: true, kicker: 'Remaining Failure 01', title: 'Language directive mismatch', body: 'Context was recovered for an English multi-turn query, yet the final answer was still generated in Korean.' },
-                { accent: false, kicker: 'Remaining Failure 02', title: 'Verbose repetitive-text reply', body: 'A low-information repetitive transcript triggered an overly long reply, failing format checks and nudging p95 upward.' }
+                { accent: true, kicker: 'Remaining Failure 01', title: 'Wrong answer language', body: 'Context was recovered for an English follow-up question, but the final answer still came back in Korean.' },
+                { accent: false, kicker: 'Remaining Failure 02', title: 'Overly long reply on repeated text', body: 'A repeated, low-value chat caused an overly long answer that broke format checks and pushed p95 slightly higher.' }
               ],
-              footnote: 'Single run of 15 fixed cases (<code>be5324d</code> → <code>c1eb066</code>). Excludes live DB retrieval and LLM Planner. Estimated cost reflects answer calls only.',
+              footnote: 'Single run of 15 fixed cases (<code>be5324d</code> → <code>c1eb066</code>). Does not include live DB search or LLM Planner. Cost reflects answer calls only; production reliability needs more testing.',
               footnoteLink: { label: 'Summary ↗', href: './evidence/gotion-context-eval.html', ext: false }
             }
           ]
@@ -1078,80 +1074,80 @@
 
         folio: {
           num: '02', cat: 'Document AI & Backend', name: 'Folio',
-          meta: '06—07 · Team project', tocMeta: '06—07',
-          desc: 'Normalized divergent PDF (pdfplumber) and image (EasyOCR) outputs into a single coordinate-token contract and overlapped 3 independent detail analyses with worker threads.',
-          metricVal: 'Unified Contract',
-          metricSub: 'PDF/image shared layout blocks<br>3 parallel detail workers',
+          meta: 'Team project · Document AI', tocMeta: 'Shared Format · Parallel Run',
+          desc: 'Turned different PDF (pdfplumber) and image (EasyOCR) outputs into one shared page-token format and ran 3 independent review steps in parallel.',
+          metricVal: 'One Token Format',
+          metricSub: 'Shared PDF/image blocks<br>3 parallel review tasks',
           tabs: [
-            { id: 'overview', label: '01 Document Contract' },
-            { id: 'parallel', label: '02 Parallel Execution' }
+            { id: 'overview', label: '01 Shared Format' },
+            { id: 'parallel', label: '02 Parallel Run' }
           ],
           spreads: [
             {
               id: 'overview', dark: false, layout: 'asym',
-              folio: ['02 / Folio', 'PDF & Image Input Normalization', 'Document AI'],
-              kicker: '02 — Document Contract',
+              folio: ['02 / Folio', 'PDF & Image Input Cleanup', 'Document AI'],
+              kicker: '02 — Shared Format',
               title: 'Folio',
-              hed: 'Unifying divergent PDF and image extractors under one coordinate-token contract',
+              hed: 'Turning different PDF and image outputs into one shared token format',
               specs: [['Type', 'Team project'], ['Stack', 'FastAPI · Pydantic · pdfplumber · EasyOCR']],
               narratives: [
-                ['Problem', 'Portfolio uploads run through <code>pdfplumber</code> for PDFs and <code>EasyOCR</code> for images. Forwarding incompatible raw outputs leaks file-format branches into downstream prompts and analysis pipelines.'],
-                ['Resolution', 'At ingestion, both extractors normalize into shared <strong>page + text + bbox</strong> tokens, feeding the same <code>_tokens_to_blocks</code> grouper and Pydantic response models.']
+                ['Problem', 'Uploaded portfolios use <code>pdfplumber</code> for PDFs and <code>EasyOCR</code> for images. Sending their raw, different outputs directly forces file-type checks into layout grouping and every prompt after that.'],
+                ['Why One Shared Format?', 'Right at the start, both tools convert into the same <strong>page + text + bbox</strong> tokens. That way <code>_tokens_to_blocks</code> and later analysis steps do not need to care where the text came from, and outputs fit straight into Pydantic models.']
               ],
               ledger: [
-                ['PDF Extractor', 'pdfplumber (text & coords)'],
+                ['PDF Tool', 'pdfplumber (text & coords)'],
                 ['Image OCR', 'EasyOCR (text & bbox)'],
-                ['Schema Layer', 'Pydantic structured output']
+                ['Output Check', 'Pydantic models']
               ],
-              roleLabel: 'My Scope',
-              roleText: 'AI Server / Backend document normalization, analysis prompts, Pydantic response schemas, and API integration.',
-              figTitle: 'Normalization Boundary — Multi-format → Page Tokens → Layout Blocks',
+              roleLabel: 'My Role',
+              roleText: 'AI Server / Backend document input cleanup, analysis prompts, Pydantic response models, and API integration.',
+              figTitle: 'Input Cleanup — Different Files → Page Tokens → Layout Blocks',
               figLabel: 'Fig 02.1',
               svg: svgs.en.folioContract,
               rawCodes: [
-                ['Input — Synthetic Page Tokens', `{ "page": 1, "tokens": [\n  { "text": "API",    "bbox": [48, 24, 75, 40] },\n  { "text": "Design", "bbox": [82, 24, 132, 40] }\n]}`],
-                ['Output — Public Function Result', `[{\n  "block_id": 0,\n  "text": "API Design"\n}]`]
+                ['Input Example — Sample Page Tokens', `{ "page": 1, "tokens": [\n  { "text": "API",    "bbox": [48, 24, 75, 40] },\n  { "text": "Design", "bbox": [82, 24, 132, 40] }\n]}`],
+                ['Output Example — Grouped Block', `[{\n  "block_id": 0,\n  "text": "API Design"\n}]`]
               ],
               stripsCols: 3,
               strips: [
-                { accent: true, kicker: '01 · Format Decoupling', title: 'Isolate extractor quirks', body: 'PDF and image differences stay at the parsing boundary so downstream prompts read one format.' },
-                { accent: false, kicker: '02 · Spatial Grouping', title: 'Coordinate block merge', body: '<code>_tokens_to_blocks</code> merges adjacent <code>bbox</code> tokens into contextual layout blocks.' },
-                { accent: false, kicker: '03 · Output Contract', title: 'Pydantic schema guard', body: 'Validates LLM responses against strict keys and types for consistent API consumers.' }
+                { accent: true, kicker: '01 · Hide Differences', title: 'Isolate tool differences', body: 'PDF and image quirks stay at the input step so later prompts read just one format.' },
+                { accent: false, kicker: '02 · Group by Position', title: 'Merge nearby boxes', body: '<code>_tokens_to_blocks</code> groups nearby <code>bbox</code> tokens into readable layout blocks.' },
+                { accent: false, kicker: '03 · Check Output', title: 'Pydantic format guard', body: 'Checks every LLM answer against fixed keys and types so API clients get reliable data.' }
               ],
-              footnote: 'Coordinate grouping in <code>_tokens_to_blocks</code> was verified with synthetic tokens. OCR accuracy and LLM factuality require separate evaluation.',
+              footnote: 'Box grouping in <code>_tokens_to_blocks</code> was checked with sample tokens. OCR accuracy and LLM truthfulness need separate testing.',
               footnoteLink: { label: 'pipeline.py ↗', href: 'https://github.com/Folio-Ai-project/Folio/blob/main/ai_server/engines/pipeline.py', ext: true }
             },
             {
               id: 'parallel', dark: false, layout: 'stacked',
-              folio: ['02 / Folio', 'Dependency-aware Parallel Pipeline', 'Fan-out / Fan-in'],
-              kicker: '02 — Parallel Execution',
-              title: 'Sequential core,<br>parallel detail passes',
+              folio: ['02 / Folio', 'Core First, Then Parallel Tasks', 'Fan-out / Fan-in'],
+              kicker: '02 — Parallel Run',
+              title: 'Core analysis first,<br>then 3 tasks in parallel',
               files: 'ai_server/engines/pipeline.py',
               topCols: [
-                ['01 · Dependency-aware split', '<strong>Company fit, portfolio review, and growth roadmap</strong> all depend on the structured portfolio and core analysis, not on each other. Running the core sequentially and overlapping those 3 calls via worker threads merges cleanly into one <code>consulting</code> response.'],
-                ['02 · Boundary & next steps', 'The current pipeline uses an All-Wait Join without a partial-success fallback path. Controlled sequential-vs.-parallel latency benchmarks and partial-failure handling remain future work.']
+                ['01 · Why run only part in parallel?', '<strong>Company fit, portfolio review, and growth roadmap</strong> all read the structured portfolio and core analysis, not each other. Running the core step first and launching only those 3 calls via <code>ThreadPoolExecutor(max_workers=3)</code> cuts wait time without extra orchestration tools.'],
+                ['02 · Current limit & next steps', 'This version waits for all 3 tasks (All-Wait Join) to return one consistent <code>consulting</code> response, so total time follows the slowest task. Partial-success replies and matched sequential-vs.-parallel timing tests are next.']
               ],
-              figTitle: 'Execution DAG — Sequential Core → 3-Lane Parallel Workers → Unified Consulting Response',
+              figTitle: 'Execution Flow — Sequential Core → 3 Parallel Tasks → Combined Response',
               figLabel: 'Fig 02.2',
               svg: svgs.en.folioParallel,
               stripsCols: 3,
               strips: [
-                { accent: true, kicker: 'Output Key 01', title: 'recommended_companies', body: 'Generates matching company suggestions in an independent thread using the core analysis.' },
-                { accent: true, kicker: 'Output Key 02', title: 'portfolio_review', body: 'Reads the same core context to produce section-level strengths and gaps concurrently.' },
-                { accent: false, kicker: 'Output Key 03 · Boundary', title: 'roadmap & All-Wait Join', body: 'Merges all 3 outputs into <code>consulting</code> once complete; partial success is not yet supported.' }
+                { accent: true, kicker: 'Output Key 01', title: 'recommended_companies', body: 'Creates matching company ideas in its own thread from the core analysis.' },
+                { accent: true, kicker: 'Output Key 02', title: 'portfolio_review', body: 'Reads the same core summary to write strengths and weak points at the same time.' },
+                { accent: false, kicker: 'Output Key 03 · Limit', title: 'roadmap & All-Wait Join', body: 'Joins all 3 outputs into <code>consulting</code> once done; partial results are not supported yet.' }
               ],
-              footnote: 'Execution graph verified in public source code; matched sequential-vs.-parallel latency deltas are unpublished without baseline logs.',
+              footnote: 'Flow verified in public source code; exact speedup numbers are left out because matched sequential baseline logs are not available.',
               footnoteLink: { label: 'Folio Repo ↗', href: 'https://github.com/Folio-Ai-project/Folio', ext: true }
             }
           ]
         },
 
         chigo: {
-          num: '03', cat: 'Speech AI & Optimization', name: 'chi-go',
-          meta: '08—09 · Team project', tocMeta: '08—09',
-          desc: 'Mitigated short Korean golf command misrecognitions with conditional retry and confirmation boundaries, then measured in-request Encoder caching and pruning trade-offs.',
+          num: '03', cat: 'Speech AI & Speed', name: 'chi-go',
+          meta: 'Team project · Speech AI', tocMeta: 'Speech · CPU Benchmark',
+          desc: 'Reduced errors in short Korean golf voice commands with one smart retry and a user check step, then tested Encoder caching and model cuts on CPU.',
           metricVal: 'p95 -35.1%',
-          metricSub: '31/37 accuracy intact (CPU INT8)<br>3 pruned variants rejected',
+          metricSub: '31/37 accuracy kept (CPU INT8)<br>3 shrunk variants rejected',
           tabs: [
             { id: 'overview', label: '01 Speech Pipeline' },
             { id: 'evaluation', label: '02 CPU Benchmark' }
@@ -1159,84 +1155,84 @@
           spreads: [
             {
               id: 'overview', dark: false, layout: 'asym',
-              folio: ['03 / chi-go', 'Korean Voice Command & Safety Boundary', 'Speech AI'],
+              folio: ['03 / chi-go', 'Korean Voice Commands & Safety', 'Speech AI'],
               kicker: '03 — Speech Pipeline',
               title: 'chi-go',
-              hed: 'Stopping short Korean golf misrecognitions with conditional retry and confirmation boundaries',
-              pullQuote: { main: '“2타” <span class="pq-arrow">→</span> “있다”', sub: 'If a misrecognized short Korean numeral commits automatically, the match scorecard becomes corrupted.' },
+              hed: 'Preventing short golf command errors with one smart retry and a user check step',
+              pullQuote: { main: '“2타” <span style="font-weight:400;font-size:0.74em;color:var(--muted)">(i-ta, 2 strokes)</span> <span class="pq-arrow">→</span> “있다” <span style="font-weight:400;font-size:0.74em;color:var(--muted)">(it-da, “exists”)</span>', sub: 'If a misheard short Korean number is saved right away, the golf scorecard gets corrupted.' },
               narratives: [
-                ['Conditional Retry & Boundary', 'Only when pass-1 misses a valid command does the pipeline append a <strong>Korean numeral context prompt</strong> and retry once. Pronunciation fixes keep raw transcripts and audit logs, and the API returns <strong>confirmation candidates</strong> rather than committing scores directly.']
+                ['Why Filter, Retry Once & Ask?', 'Outdoor silence and noise make Whisper invent text and run slower, so <code>Silero VAD</code> passes only real speech. Adding number hints to every clip skews normal speech and adds delay, so retry runs <strong>only once when no command is found</strong>, and the API returns <strong>confirmation choices</strong> plus the correction log instead of saving scores directly.']
               ],
               ledger: [
-                ['Frontend VAD', 'Silero VAD + Mel features'],
-                ['Retry Policy', '1× numeral prompt on miss'],
-                ['Audit Trail', 'Raw text + correction method']
+                ['Voice Detection', 'Silero VAD + Mel audio features'],
+                ['Retry Rule', '1× number hint when missed'],
+                ['Correction Log', 'Raw text + how it was fixed']
               ],
-              roleLabel: 'My Scope',
-              roleText: 'FastAPI voice command API, Whisper transcription pipeline, score parsing, conditional retry, and CPU inference benchmarking.',
-              figTitle: 'Signal Flow — VAD → Whisper → Conditional Retry → Confirmation Boundary',
+              roleLabel: 'My Role',
+              roleText: 'Built the FastAPI voice command API, Whisper pipeline, score parsing, conditional retry, and CPU speed tests.',
+              figTitle: 'Flow — Voice Check → Whisper → Retry on Miss → User Check',
               figLabel: 'Fig 03.1',
               svg: svgs.en.chigoSignal,
               stripsCols: 3,
               strips: [
-                { accent: false, kicker: '01 · Audio Gate', title: 'Forward active speech only', body: 'Silero VAD strips silence and noise before extracting Whisper Mel spectrogram features.' },
-                { accent: true, kicker: '02 · Smart Retry', title: 'Retry once only on miss', body: 'Appends Korean numeral context on command miss and reuses the Encoder output to save latency.' },
-                { accent: false, kicker: '03 · Human-in-the-loop', title: 'Prevent corrupted scorecards', body: 'Returns validated candidates for explicit user confirmation instead of silently committing scores.' }
+                { accent: false, kicker: '01 · Audio Filter', title: 'Send real speech only', body: 'Silero VAD cuts silence and noise before creating Whisper Mel audio features.' },
+                { accent: true, kicker: '02 · Smart Retry', title: 'Retry once only on miss', body: 'Adds Korean number hints when no command is found and reuses the Encoder output to save time.' },
+                { accent: false, kicker: '03 · User Check', title: 'Protect the scorecard', body: 'Returns checked choices so the user confirms the score instead of saving errors silently.' }
               ],
-              footnote: 'The voice API stops at returning confirmation candidates; final score commits live in a separate app step.',
+              footnote: 'The voice API stops at returning choices; final score saving happens in a separate confirmation step in the app.',
               footnoteLink: { label: 'View CPU benchmark →', href: '#project-chigo/evaluation', ext: false }
             },
             {
               id: 'evaluation', dark: true, layout: 'asym-eval',
-              folio: ['03 / chi-go', 'Whisper Encoder Cache & Pruning Experiments', 'CPU Benchmark'],
-              kicker: '03 — Inference Benchmark',
+              folio: ['03 / chi-go', 'Whisper Encoder Cache & Model-Cut Tests', 'CPU Benchmark'],
+              kicker: '03 — Speed Benchmark',
               title: 'chi-go',
-              hed: 'Cutting CPU p95 latency by 35.1% with zero accuracy loss via Encoder caching',
+              hed: 'Cutting CPU p95 latency by 35.1% with zero accuracy loss using Encoder caching',
               heroStat: {
                 label: 'CPU API Tail Latency (p95)',
                 num: '-35.1%',
                 unit: '4,069 → 2,640 ms',
                 subs: [
-                  ['31 / 37', 'Command match intact'],
+                  ['31 / 37', 'Command match kept'],
                   ['3 Rejected', 'FFN · channel · block cuts']
                 ]
               },
               narratives: [
-                ['Adopted — In-request Encoder Cache', 'Retries alter only the Decoder prompt while the Mel spectrogram stays identical. Reusing the in-request Encoder output when model and Mel match <strong>cut p95 by 1,429 ms with zero accuracy loss</strong>.'],
-                ['Rejected — Aggressive Structure Pruning', 'FFN, channel, and block cuts collapsed match accuracy to <code>11/37</code> and <code>0/37</code> without retraining and were rejected; only time-frame averaging (<code>1,500→750</code>) stayed a future candidate.']
+                ['Kept — Same-request Encoder Cache', 'A retry changes only the Decoder hint while the Mel audio input stays the same. Reusing the Encoder output inside the same request when model and Mel match <strong>kept 31/37 accuracy and cut p95 by 1,429 ms</strong>.'],
+                ['Rejected — 5s Crop & Model Cuts', 'A 5s input crop dropped accuracy to <code>28/37</code>, and cutting FFN, channels, or blocks without retraining collapsed accuracy to <code>11/37</code> and <code>0/37</code>. All were rejected; only averaging nearby time frames (<code>1,500→750</code>) stayed a future idea.']
               ],
               figTitle: 'Exp A — CPU Command API (CTranslate2 INT8 · 111 Local Requests)',
               figLabel: 'Fig 03.2',
               bars: [
-                { label: 'Tail latency (p95) — 1,429 ms saved at identical 31/37 match', delta: '-35.1%', before: ['30s Baseline', 100, '4,069 ms'], after: ['+ Encoder Cache', 64.9, '2,640 ms'] }
+                { label: 'Tail latency (p95) — 1,429 ms faster with the same 31/37 match', delta: '-35.1%', before: ['30s Baseline', 100, '4,069 ms'], after: ['+ Encoder Cache', 64.9, '2,640 ms'] }
               ],
               tables: [
                 {
-                  headers: ['Condition', 'Match', 'p50', 'p95', 'Decision'],
+                  headers: ['Setting', 'Match', 'p50', 'p95', 'Result'],
                   rows: [
                     { cls: '', cells: [['30s baseline', ''], ['31 / 37', 'num'], ['1,700 ms', 'num'], ['4,069 ms', 'num'], ['Baseline', 'num']] },
-                    { cls: 'emph', cells: [['30s + in-request Encoder cache', ''], ['31 / 37', 'num acc'], ['1,585 ms', 'num'], ['2,640 ms', 'num acc'], ['Adopted', 'num acc']] },
-                    { cls: 'dim', cells: [['5s input + 30s retry on miss', ''], ['28 / 37', 'num'], ['459 ms', 'num'], ['2,111 ms', 'num'], ['Accuracy drop', 'num']] }
+                    { cls: 'emph', cells: [['30s + same-request Encoder cache', ''], ['31 / 37', 'num acc'], ['1,585 ms', 'num'], ['2,640 ms', 'num acc'], ['Kept', 'num acc']] },
+                    { cls: 'dim', cells: [['5s input + 30s retry on miss', ''], ['28 / 37', 'num'], ['459 ms', 'num'], ['2,111 ms', 'num'], ['Lower match', 'num']] }
                   ]
                 },
                 {
-                  captionTitle: 'Exp B — Whisper small Reduction (PyTorch FP32 · No Retraining)',
+                  captionTitle: 'Exp B — Whisper small Cuts (PyTorch FP32 · No Retraining)',
                   captionFig: 'Encoder Only',
-                  headers: ['Condition', 'Encoder p50', 'Match', 'Decision'],
+                  headers: ['Setting', 'Encoder p50', 'Match', 'Result'],
                   rows: [
-                    { cls: '', cells: [['Original architecture', ''], ['530.1 ms', 'num'], ['27 / 37', 'num'], ['Baseline', 'num']] },
-                    { cls: 'emph', cells: [['Adjacent time-frame avg · 1,500 → 750', ''], ['282.1 ms', 'num acc'], ['29 / 37', 'num acc'], ['Candidate', 'num acc']] },
-                    { cls: 'dim', cells: [['FFN width cut · 3,072 → 2,048', ''], ['439.8 ms', 'num'], ['11 / 37', 'num'], ['Rejected', 'num']] },
+                    { cls: '', cells: [['Original model', ''], ['530.1 ms', 'num'], ['27 / 37', 'num'], ['Baseline', 'num']] },
+                    { cls: 'emph', cells: [['Average nearby time frames · 1,500 → 750', ''], ['282.1 ms', 'num acc'], ['29 / 37', 'num acc'], ['Candidate', 'num acc']] },
+                    { cls: 'dim', cells: [['Smaller FFN · 3,072 → 2,048', ''], ['439.8 ms', 'num'], ['11 / 37', 'num'], ['Rejected', 'num']] },
                     { cls: 'dim', cells: [['512 channels / 8 blocks (separate)', ''], ['351.6 / 358.4 ms', 'num'], ['0 / 37 each', 'num'], ['Rejected', 'num']] }
                   ]
                 }
               ],
               stripsCols: 2,
               strips: [
-                { accent: true, kicker: 'Service Adopted', title: 'In-request Encoder cache (p95 -35.1%)', body: 'Reuses acoustic encodings when model & Mel match, cutting tail latency by 1,429 ms at 31/37 accuracy.' },
-                { accent: false, kicker: 'Next Candidate', title: 'Time-frame averaging (1,500 → 750)', body: 'Lowers Encoder p50 from 530.1 to 282.1 ms with 29/37 match without retraining.' }
+                { accent: true, kicker: 'Used in App', title: 'Same-request Encoder cache (p95 -35.1%)', body: 'Reuses audio features when model & Mel match, cutting tail latency by 1,429 ms at 31/37 match.' },
+                { accent: false, kicker: 'Next Idea', title: 'Time-frame averaging (1,500 → 750)', body: 'Cuts Encoder p50 from 530.1 to 282.1 ms with 29/37 match without retraining.' }
               ],
-              footnote: 'Exp A: 37 synthetic commands × 3 (111 local FastAPI requests). Exp B: 37 match cases, 6 utterances × 3 latency. Different runtimes/scopes; real-speaker outdoor validation remains pending.'
+              footnote: 'Exp A: 37 synthetic commands × 3 (111 local FastAPI requests). Exp B: 37 match cases, 6 clips × 3 speed runs. Different runtimes and scopes; real outdoor speech still needs testing.'
             }
           ]
         }
@@ -1305,7 +1301,7 @@
     return `<main id="main" tabindex="-1">
       <section class="cover-section" aria-label="${en ? 'Cover' : '표지'}">
         <div class="shell">
-          ${renderFolioTop([t.brand, 'JUNMIN JANG / 장준민', 'AI SYSTEMS · AGENT · SPEECH'])}
+          ${renderFolioTop(en ? ['01 / COVER', 'JUNMIN JANG', 'AI SYSTEMS · AGENT · SPEECH'] : ['01 / 표지', '장준민 · AI 엔지니어', 'AI 시스템 · 에이전트 · 음성'])}
           <div class="cover-grid">
             <div class="cover-left">
               <div class="cover-reg"><span class="accent-dot" aria-hidden="true"></span><span>${c.reg}</span></div>

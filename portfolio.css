@@ -280,6 +280,7 @@ main:focus {
 .body-copy {
   margin: 0;
   font-size: 0.94rem;
+  font-weight: 400;
   line-height: 1.72;
   color: var(--body);
 }
@@ -352,9 +353,10 @@ main:focus {
 .cover-statement {
   margin: 24px 0 0;
   font-size: clamp(1rem, 1.35vw, 1.18rem);
+  font-weight: 400;
   line-height: 1.68;
   color: var(--body);
-  max-width: 560px;
+  max-width: 640px;
 }
 
 .cover-right {
