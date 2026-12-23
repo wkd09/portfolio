@@ -559,8 +559,7 @@
       nav: {
         opensource: '오픈소스',
         projects: '프로젝트',
-        strengths: '강점',
-        activities: '수상 · 활동',
+        activities: '활동',
         education: '학력',
         skills: '기술',
         contact: '연락처'
@@ -581,27 +580,10 @@
         focus: 'LLM 에이전트 · 음성 추론 · 백엔드 시스템 · 오픈소스',
         bio: '문제를 정확히 정의하고, 안정적으로 운영되며 성능과 신뢰를 검증할 수 있는 실전형 AI 시스템을 만듭니다.<br>문제가 생기면 원인을 끝까지 추적하고, 다른 사람이 검증할 수 있도록 회귀 테스트와 측정 기록을 남깁니다.',
         chips: [
-          { label: 'junminn.j@gmail.com', href: 'mailto:junminn.j@gmail.com', ext: false, primary: true },
-          { label: 'GitHub ↗', href: 'https://github.com/wkd09', ext: true, primary: false },
-          { label: 'LinkedIn ↗', href: 'https://www.linkedin.com/in/junmin09/', ext: true, primary: false },
-          { label: 'Gotion 평가 기록 ↗', href: './evidence/gotion-context-eval.html', ext: false, primary: false }
-        ],
-        ledgerHead: '주요 성과',
-        ledgerMore: '오픈소스 PR 전체 보기 →',
-        ledgerMoreHref: '#opensource',
-        highlights: [
-          { val: '-62%', lbl: 'MLX', title: 'Apple MLX PR #5045 병합', meta: 'BatchNorm 평가 경로 불필요 그래프 생략 · M4 측정', href: 'https://github.com/ml-explore/mlx/pull/5045', ext: true },
-          { val: '13/15', lbl: 'Gotion', title: 'Gotion Agent 문맥 관리 개선', meta: '답변 충족 53.3% → 86.7% · 입력 토큰 -45.7%', href: './generated-page.html#project-gotion', ext: false },
-          { val: '-35.1%', lbl: 'chi-go', title: 'chi-go Whisper CPU 추론 최적화', meta: 'Encoder 캐시로 p95 4,069 → 2,640 ms · 31/37 유지', href: './generated-page.html#project-chigo', ext: false }
-        ]
-      },
-      strengths: {
-        title: '일하는 방식',
-        items: [
-          ['근본 원인 추적과 회귀 테스트', '겉으로 보이는 증상을 임시로 가리기보다 버그가 난 정확한 지점을 코드에서 찾고, 다시 깨지지 않도록 회귀 테스트를 남깁니다.'],
-          ['한 번에 하나씩 바꿔 측정하기', '문맥 선택(Gotion)과 Encoder 캐시(chi-go)처럼 비교 변수를 하나로 고정해 정확도·토큰·지연시간의 변화를 근거로 판단합니다.'],
-          ['입출력 경계와 실행 전 안전장치', '공통 페이지 토큰(Folio), 허용 도구 필터링·2단계 검증(Gotion), 사용자 확인 단계(chi-go)로 오류가 다음 단계로 번지지 않게 막습니다.'],
-          ['안 되는 최적화는 과감히 기각', '재학습 없는 Whisper 구조 축소처럼 정확도가 무너지는 시도는 서비스에서 빼고, 실패 수치와 기각 이유를 함께 기록합니다.']
+          { label: 'junminn.j@gmail.com', href: 'mailto:junminn.j@gmail.com', ext: false },
+          { label: 'GitHub', href: 'https://github.com/wkd09', ext: true },
+          { label: 'LinkedIn', href: 'https://www.linkedin.com/in/junmin09/', ext: true },
+          { label: 'Gotion 평가 기록', href: './evidence/gotion-context-eval.html', ext: false }
         ]
       },
       opensource: {
@@ -1059,7 +1041,6 @@
       nav: {
         opensource: 'Open Source',
         projects: 'Projects',
-        strengths: 'Strengths',
         activities: 'Activities',
         education: 'Education',
         skills: 'Skills',
@@ -1081,27 +1062,10 @@
         focus: 'LLM Agents · Speech Inference · Backend Systems · Open Source',
         bio: 'I define problems clearly and build practical AI systems that run reliably, with performance and trust I can measure and verify.<br>When something breaks, I trace the root cause and leave regression tests and benchmark notes so others can verify every fix.',
         chips: [
-          { label: 'junminn.j@gmail.com', href: 'mailto:junminn.j@gmail.com', ext: false, primary: true },
-          { label: 'GitHub ↗', href: 'https://github.com/wkd09', ext: true, primary: false },
-          { label: 'LinkedIn ↗', href: 'https://www.linkedin.com/in/junmin09/', ext: true, primary: false },
-          { label: 'Gotion Eval Notes ↗', href: './evidence/gotion-context-eval.html', ext: false, primary: false }
-        ],
-        ledgerHead: 'Selected highlights',
-        ledgerMore: 'All open-source PRs →',
-        ledgerMoreHref: '#opensource',
-        highlights: [
-          { val: '-62%', lbl: 'MLX', title: 'Apple MLX PR #5045 merged', meta: 'Skip unused graph build in BatchNorm eval · Apple M4', href: 'https://github.com/ml-explore/mlx/pull/5045', ext: true },
-          { val: '13/15', lbl: 'Gotion', title: 'Gotion Agent context manager', meta: 'Pass rate 53.3% → 86.7% · Input tokens -45.7%', href: './en.html#project-gotion', ext: false },
-          { val: '-35.1%', lbl: 'chi-go', title: 'chi-go Whisper CPU optimization', meta: 'Encoder cache cut p95 4,069 → 2,640 ms · 31/37 kept', href: './en.html#project-chigo', ext: false }
-        ]
-      },
-      strengths: {
-        title: 'How I work',
-        items: [
-          ['Find root causes & leave tests', 'Instead of patching symptoms, I trace the exact source line where something fails and add regression tests so it stays fixed.'],
-          ['Change one thing at a time', 'In both Gotion context selection and chi-go Encoder caching, I kept other variables fixed so accuracy, tokens, and speed stayed fair to compare.'],
-          ['Clear contracts & safety checks', 'Shared page tokens (Folio), allowed-tool lists and pre-run checks (Gotion), and user confirmation steps (chi-go) stop errors from spreading.'],
-          ['Reject optimizations that hurt accuracy', 'When un-retrained Whisper layer cuts broke accuracy, I kept them out of the app and wrote down the failed numbers and reasons.']
+          { label: 'junminn.j@gmail.com', href: 'mailto:junminn.j@gmail.com', ext: false },
+          { label: 'GitHub', href: 'https://github.com/wkd09', ext: true },
+          { label: 'LinkedIn', href: 'https://www.linkedin.com/in/junmin09/', ext: true },
+          { label: 'Gotion Eval Notes', href: './evidence/gotion-context-eval.html', ext: false }
         ]
       },
       opensource: {
@@ -1571,9 +1535,9 @@
     return `<div class="lang-switch" aria-label="${en ? 'Language' : '언어'}"><a href="./generated-page.html${hash}" lang="ko" ${!en ? 'aria-current="page"' : ''}>KO</a><a href="./en.html${hash}" lang="en" ${en ? 'aria-current="page"' : ''}>EN</a></div>`;
   };
 
-  const renderHeader = () => `<header class="site-header"><div class="shell header-inner"><a class="brand" href="./${page}#main" aria-label="${en ? 'Junmin Jang home' : '장준민 홈'}">${t.brandMain} <span>${t.brandSub}</span></a><div class="header-actions"><nav class="primary-nav" aria-label="${en ? 'Main navigation' : '주요 메뉴'}"><a href="./${page}#opensource">${t.nav.opensource}</a><a href="./${page}#projects">${t.nav.projects}</a><a href="./${page}#strengths">${t.nav.strengths}</a><a href="./${page}#activities">${t.nav.activities}</a><a href="./${page}#education">${t.nav.education}</a><a href="./${page}#skills">${t.nav.skills}</a><a href="./${page}#contact">${t.nav.contact}</a></nav>${languageSwitch()}</div></div></header>`;
+  const renderHeader = (isCase) => `<header class="site-header"><div class="${isCase ? 'shell' : 'doc-shell'} header-inner"><a class="brand" href="./${page}#main" aria-label="${en ? 'Junmin Jang home' : '장준민 홈'}">${t.brandMain} <span>${t.brandSub}</span></a><div class="header-actions"><nav class="primary-nav" aria-label="${en ? 'Main navigation' : '주요 메뉴'}"><a href="./${page}#opensource">${t.nav.opensource}</a><a href="./${page}#projects">${t.nav.projects}</a><a href="./${page}#activities">${t.nav.activities}</a><a href="./${page}#education">${t.nav.education}</a><a href="./${page}#skills">${t.nav.skills}</a><a href="./${page}#contact">${t.nav.contact}</a></nav>${languageSwitch()}</div></div></header>`;
 
-  const renderFooter = () => `<footer class="site-footer"><div class="shell footer-inner"><span>${t.footerLeft}</span><span>${t.footerRight}</span></div></footer>`;
+  const renderFooter = (isCase) => `<footer class="site-footer"><div class="${isCase ? 'shell' : 'doc-shell'} footer-inner"><span>${t.footerLeft}</span><span>${t.footerRight}</span></div></footer>`;
 
   const renderFolioTop = ([left, center, right]) => `<div class="folio-top"><span class="left">${left}</span><span class="center">${center}</span><span class="right">${right}</span></div>`;
 
@@ -1591,10 +1555,9 @@
 
   const renderNarratives = (items) => (items || []).map(([h, p]) => `<div class="narrative-sec"><h3>${h}</h3><p class="body-copy">${p}</p></div>`).join('');
 
-  /* ==================== HOME VIEW ==================== */
+  /* ==================== HOME VIEW (MINIMAL ENGINEER DOCUMENT) ==================== */
   const renderHome = () => {
     const h = t.hero;
-    const st = t.strengths;
     const oss = t.opensource;
     const ps = t.projectsSection;
     const act = t.activities;
@@ -1602,139 +1565,116 @@
     const sk = t.skills;
     const ct = t.contact;
 
-    const heroLedgerItems = h.highlights.map(item => `<a class="ledger-item" href="${item.href}"${extAttrs(item.ext)}>
-      <div class="pub-tile"><span class="pub-tile-val">${item.val}</span><span class="pub-tile-lbl">${item.lbl}</span></div>
-      <div><div class="ledger-item-title">${item.title}</div><div class="ledger-item-meta">${item.meta}</div></div>
-    </a>`).join('');
+    const renderInlineLinks = (links) => `<div class="inline-links">${links.map(l => `<a href="${l.href}"${extAttrs(l.ext)}>${l.label.replace(/\s*↗$/, '')}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}</div>`;
 
-    const strengthCards = st.items.map(([title, desc]) => `<div class="strength-item"><h3>${title}</h3><p>${desc}</p></div>`).join('');
-
-    const ossRows = oss.items.map(item => `<article class="pub-row">
-      <div class="oss-plate"><span class="oss-repo">${item.repo}</span><span class="oss-pr">${item.pr}</span><span class="meta-pill">${item.status}</span></div>
-      <div>
-        <h3 class="pub-main-title"><a href="${item.href}" target="_blank" rel="noopener noreferrer">${item.title}</a></h3>
-        <p class="pub-desc">${item.desc}</p>
-        <p class="pub-metrics">${item.metrics}</p>
-        <details class="inline-detail">
-          <summary>${oss.detailLabel}</summary>
-          <div class="inline-detail-body"><ul>${item.bullets.map(b => `<li>${b}</li>`).join('')}</ul></div>
-        </details>
+    const ossRows = oss.items.map(item => `<article class="entry">
+      <div class="entry-top">
+        <h3 class="entry-title"><a href="${item.href}" target="_blank" rel="noopener noreferrer">${item.title}</a><span class="entry-tag">${item.repo} ${item.pr}</span></h3>
+        <div class="entry-actions"><span class="entry-status">${item.status}</span><a href="${item.href}" target="_blank" rel="noopener noreferrer">${oss.cta}</a></div>
       </div>
-      <div class="row-actions"><a href="${item.href}" target="_blank" rel="noopener noreferrer">${oss.cta}</a></div>
+      <p class="entry-desc">${item.desc}</p>
+      <p class="entry-metrics">${item.metrics}</p>
+      <details class="note-toggle">
+        <summary>${oss.detailLabel}</summary>
+        <div class="note-body"><ul>${item.bullets.map(b => `<li>${b}</li>`).join('')}</ul></div>
+      </details>
     </article>`).join('');
 
-    const projectCards = projectOrder.map(id => {
+    const projectRows = projectOrder.map(id => {
       const p = t.projects[id];
       const extraLinks = (p.cardLinks || []).map(l => `<a href="${l.href}"${extAttrs(l.ext)}>${l.label}</a>`).join('');
-      return `<article class="project-card">
-        <a class="card-fig" href="./${page}#project-${id}">
-          <div class="card-fig-top"><span class="fig-num">${p.num}</span><span>${p.cat}</span></div>
-          <div><div class="card-fig-val">${p.figVal}</div><div class="card-fig-sub">${p.figSub}</div></div>
-          <div class="card-fig-cta">${ps.openCaseStudy}</div>
-        </a>
-        <div>
-          <div class="card-meta-row">
-            <span class="card-meta">${p.meta}</span>
-            <div class="card-links"><a href="./${page}#project-${id}">${ps.openCaseStudy}</a>${extraLinks}</div>
-          </div>
-          <h3 class="card-title"><a href="./${page}#project-${id}">${p.name}</a></h3>
-          <p class="card-desc">${p.desc}</p>
-          <div class="metrics-line">${p.cardMetrics}</div>
-          <details class="inline-detail">
-            <summary>${ps.detailLabel}</summary>
-            <div class="inline-detail-body">
-              <ul>${p.cardDetails.map(b => `<li>${b}</li>`).join('')}</ul>
-              <div class="inline-detail-actions"><a class="accent-link" href="./${page}#project-${id}">${en ? 'View diagrams & benchmarks →' : '전체 도식 · 벤치마크 보기 →'}</a></div>
-            </div>
-          </details>
+      return `<article class="entry">
+        <div class="entry-top">
+          <h3 class="entry-title"><a href="./${page}#project-${id}">${p.name}</a><span class="entry-tag">${p.meta}</span></h3>
+          <div class="entry-actions">${extraLinks}<a href="./${page}#project-${id}">${ps.openCaseStudy}</a></div>
         </div>
+        <p class="entry-desc">${p.desc}</p>
+        <p class="entry-metrics">${p.cardMetrics.replace(/<\/span><span>/g, ' · ').replace(/<\/?span>/g, '')}</p>
+        <details class="note-toggle">
+          <summary>${ps.detailLabel}</summary>
+          <div class="note-body">
+            <ul>${p.cardDetails.map(b => `<li>${b}</li>`).join('')}</ul>
+            <a class="quiet-link note-link" href="./${page}#project-${id}">${en ? 'View diagrams & benchmarks →' : '전체 도식 · 벤치마크 보기 →'}</a>
+          </div>
+        </details>
       </article>`;
     }).join('');
 
-    const activityRows = act.highlights.map(item => `<div class="role-row">
-      <div class="role-meta"><div class="role-org">${item.org}</div><div>${item.date}</div></div>
-      <div class="role-body"><h3>${item.title}</h3><p class="role-sub">${item.sub}</p><ul class="role-bullets">${item.bullets.map(b => `<li>${b}</li>`).join('')}</ul></div>
+    const activityRows = act.highlights.map(item => `<div class="kv-row">
+      <div class="kv-key">${item.date}</div>
+      <div class="kv-val"><strong>${item.title}</strong><span class="kv-sub">${item.org} · ${item.sub}</span>${item.bullets.map(b => `<span class="kv-sub">${b}</span>`).join('')}</div>
     </div>`).join('');
 
-    const awardRows = act.awards.map(([name, meta]) => `<li class="award-item"><strong>${name}</strong><span class="award-meta">${meta}</span></li>`).join('');
-    const intlRows = act.intl.map(([name, meta]) => `<li class="award-item"><strong>${name}</strong><span class="award-meta">${meta}</span></li>`).join('');
+    const awardRows = act.awards.map(([name, meta]) => `<li><strong>${name}</strong><span>${meta}</span></li>`).join('');
+    const intlRows = act.intl.map(([name, meta]) => `<li><strong>${name}</strong><span>${meta}</span></li>`).join('');
 
-    const eduRows = edu.items.map(item => `<div class="role-row">
-      <div class="role-meta"><div class="role-org">${item.org}</div><div>${item.date}</div></div>
-      <div class="role-body"><h3>${item.title}</h3><p class="role-sub">${item.sub}</p><ul class="role-bullets">${item.bullets.map(b => `<li>${b}</li>`).join('')}</ul></div>
+    const eduRows = edu.items.map(item => `<div class="kv-row">
+      <div class="kv-key">${item.date}</div>
+      <div class="kv-val"><strong>${item.org}</strong> — ${item.title}<span class="kv-sub">${item.bullets[0]}</span></div>
     </div>`).join('');
 
-    const skillGroups = sk.groups.map(([label, tags]) => `<div class="tool-group"><h3>${label}</h3><div class="tag-list">${tags.map(tag => `<span class="tag">${tag}</span>`).join('')}</div></div>`).join('');
+    const skillRows = sk.groups.map(([label, tags]) => `<div class="kv-row">
+      <div class="kv-key sans">${label}</div>
+      <div class="kv-val">${tags.join(', ')}</div>
+    </div>`).join('');
 
-    const renderChips = (chips) => `<div class="chips">${chips.map(c => `<a class="chip${c.primary ? ' primary' : ''}" href="${c.href}"${extAttrs(c.ext)}>${c.label}</a>`).join('')}</div>`;
+    return `<main class="doc-shell" id="main" tabindex="-1">
+      <section class="doc-intro" aria-label="${en ? 'Introduction' : '소개'}">
+        <h1 class="doc-name">${h.name}<span class="doc-subname">${h.subname}</span></h1>
+        <p class="doc-affiliation">${h.role} · ${h.focus}</p>
+        <p class="doc-bio">${h.bio}</p>
+        ${renderInlineLinks(h.chips)}
+      </section>
 
-    return `<main id="main" tabindex="-1">
-      <section class="shell hero" aria-label="${en ? 'Introduction' : '소개'}">
-        <div>
-          <p class="hero-eyebrow">${h.eyebrow}</p>
-          <h1 class="hero-name">${h.name}<span class="hero-subname">${h.subname}</span></h1>
-          <p class="hero-role">${h.role}</p>
-          <p class="hero-focus">${h.focus}</p>
-          <p class="hero-bio">${h.bio}</p>
-          ${renderChips(h.chips)}
+      <section class="doc-section" id="opensource" aria-labelledby="opensource-heading">
+        <div class="doc-section-head">
+          <h2 id="opensource-heading">${oss.title}</h2>
+          <a class="doc-section-link" href="${oss.linkHref}" target="_blank" rel="noopener noreferrer">${oss.linkText}</a>
         </div>
-        <aside class="ledger" aria-label="${h.ledgerHead}">
-          <p class="ledger-head">${h.ledgerHead}</p>
-          ${heroLedgerItems}
-          <a class="ledger-more" href="${h.ledgerMoreHref}">${h.ledgerMore}</a>
-        </aside>
+        <p class="section-note">${oss.sub}</p>
+        <div class="entry-list">${ossRows}</div>
       </section>
 
-      <section class="shell block" id="strengths" aria-labelledby="strengths-heading">
-        <div class="section-head"><h2 id="strengths-heading">${st.title}</h2></div>
-        <div class="strength-grid">${strengthCards}</div>
-      </section>
-
-      <section class="shell block" id="opensource" aria-labelledby="opensource-heading">
-        <div class="section-head">
-          <div><h2 id="opensource-heading">${oss.title}</h2><p class="section-sub">${oss.sub}</p></div>
-          <a class="section-link" href="${oss.linkHref}" target="_blank" rel="noopener noreferrer">${oss.linkText}</a>
+      <section class="doc-section" id="projects" aria-labelledby="projects-heading">
+        <div class="doc-section-head">
+          <h2 id="projects-heading">${ps.title}</h2>
         </div>
-        <div class="pub-list">${ossRows}</div>
+        <p class="section-note">${ps.sub}</p>
+        <div class="entry-list">${projectRows}</div>
       </section>
 
-      <section class="shell block" id="projects" aria-labelledby="projects-heading">
-        <div class="section-head">
-          <div><h2 id="projects-heading">${ps.title}</h2><p class="section-sub">${ps.sub}</p></div>
+      <section class="doc-section" id="activities" aria-labelledby="activities-heading">
+        <div class="doc-section-head">
+          <h2 id="activities-heading">${act.title}</h2>
         </div>
-        <div class="card-list">${projectCards}</div>
-      </section>
-
-      <section class="shell block" id="activities" aria-labelledby="activities-heading">
-        <div class="section-head">
-          <div><h2 id="activities-heading">${act.title}</h2><p class="section-sub">${act.sub}</p></div>
+        <div class="kv-list">${activityRows}</div>
+        <div class="fold-wrap">
+          <details class="note-toggle">
+            <summary>${act.foldLabel}</summary>
+            <div class="note-body">
+              <div class="sub-heading">${act.awardsLabel}</div>
+              <ul class="plain-list">${awardRows}</ul>
+              <div class="sub-heading">${act.intlLabel}</div>
+              <ul class="plain-list">${intlRows}</ul>
+            </div>
+          </details>
         </div>
-        <div class="role-list">${activityRows}</div>
-        <details class="fold">
-          <summary>${act.foldLabel}</summary>
-          <div class="fold-body">
-            <div class="sub-group-label">${act.awardsLabel}</div>
-            <ul class="award-list">${awardRows}</ul>
-            <div class="sub-group-label">${act.intlLabel}</div>
-            <ul class="award-list">${intlRows}</ul>
-          </div>
-        </details>
       </section>
 
-      <section class="shell block" id="education" aria-labelledby="education-heading">
-        <div class="section-head"><h2 id="education-heading">${edu.title}</h2></div>
-        <div class="role-list">${eduRows}</div>
+      <section class="doc-section" id="education" aria-labelledby="education-heading">
+        <div class="doc-section-head"><h2 id="education-heading">${edu.title}</h2></div>
+        <div class="kv-list">${eduRows}</div>
       </section>
 
-      <section class="shell block" id="skills" aria-labelledby="skills-heading">
-        <div class="section-head"><h2 id="skills-heading">${sk.title}</h2></div>
-        <div class="tools-grid">${skillGroups}</div>
+      <section class="doc-section" id="skills" aria-labelledby="skills-heading">
+        <div class="doc-section-head"><h2 id="skills-heading">${sk.title}</h2></div>
+        <div class="kv-list">${skillRows}</div>
       </section>
 
-      <section class="shell block" id="contact" aria-labelledby="contact-heading">
-        <div class="section-head"><h2 id="contact-heading">${ct.title}</h2></div>
-        <p class="contact-lead">${ct.lead}</p>
-        ${renderChips(ct.chips)}
+      <section class="doc-section" id="contact" aria-labelledby="contact-heading">
+        <div class="doc-section-head"><h2 id="contact-heading">${ct.title}</h2></div>
+        <p class="contact-note">${ct.lead}</p>
+        ${renderInlineLinks(ct.chips)}
       </section>
     </main>`;
   };
@@ -1901,7 +1841,8 @@
     }
 
     currentView = view;
-    app.innerHTML = renderHeader() + (project ? renderProject(project) : renderHome()) + renderFooter();
+    const isCase = Boolean(project);
+    app.innerHTML = renderHeader(isCase) + (isCase ? renderProject(project) : renderHome()) + renderFooter(isCase);
 
     document.title = project
       ? `${t.projects[project].name} — ${en ? 'Junmin Jang' : '장준민'}`
