@@ -1,552 +1,552 @@
-/* Swiss Editorial Portfolio — Single source driving KO and EN entry points with hash routing. */
+/* Academic-Engineering Portfolio — Single source driving KO and EN entry points with hash routing. */
 (() => {
   const lang = document.body.dataset.lang === 'en' ? 'en' : 'ko';
   const en = lang === 'en';
   const page = en ? 'en.html' : 'generated-page.html';
-  const projectOrder = ['gotion', 'folio', 'chigo'];
+  const projectOrder = ['gotion', 'chigo', 'folio'];
 
   /* ==================== INLINE TECHNICAL SVG SCHEMATICS (UNIQUE MARKER IDS) ==================== */
   const svgs = {
     ko: {
       gotionContext: `<svg class="schematic" viewBox="0 0 640 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gotion Agent 문맥 조립 전후 비교 다이어그램">
         <defs>
-          <marker id="gc-ko-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#7C7972"/></marker>
-          <marker id="gc-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
-          <marker id="gc-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
+          <marker id="gc-ko-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#66707B"/></marker>
+          <marker id="gc-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#20242A"/></marker>
+          <marker id="gc-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#365D7B"/></marker>
         </defs>
-        <text x="0" y="18" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#7C7972">개선 전 — 최근 8턴 단순 절단</text>
-        <line x1="0" y1="26" x2="640" y2="26" stroke="#D6D3CB" stroke-width="0.8"/>
-        <rect x="0" y="42" width="160" height="44" fill="none" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="12" y="61" font-size="10.5" font-weight="600" fill="#4A4A46">세션 대화 이력</text>
-        <text x="12" y="76" font-size="9" fill="#7C7972">전체 발화 + 도구 결과</text>
-        <line x1="160" y1="64" x2="196" y2="64" stroke="#7C7972" stroke-width="1" marker-end="url(#gc-ko-gray)"/>
-        <rect x="200" y="42" width="212" height="44" fill="#ECEAE3" stroke="#B5B1A8" stroke-width="1" stroke-dasharray="3 3"/>
-        <text x="212" y="61" font-size="10.5" font-weight="600" fill="#4A4A46">최근 8개 단순 절단</text>
-        <text x="212" y="76" font-size="9" fill="#7C7972">퀴즈 result 필드 누락 · 문항 유실</text>
-        <line x1="412" y1="64" x2="448" y2="64" stroke="#7C7972" stroke-width="1" marker-end="url(#gc-ko-gray)"/>
-        <rect x="452" y="42" width="188" height="44" fill="none" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="464" y="61" font-size="10.5" font-weight="600" fill="#7C7972">기준 충족 8 / 15</text>
-        <text x="464" y="76" font-size="9" fill="#7C7972">53.3% · 입력 17,577 tok</text>
+        <text x="0" y="18" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#66707B">개선 전 — 최근 8턴 단순 절단</text>
+        <line x1="0" y1="26" x2="640" y2="26" stroke="#E1E4E8" stroke-width="0.8"/>
+        <rect x="0" y="42" width="160" height="44" fill="none" stroke="#C8CED6" stroke-width="1"/>
+        <text x="12" y="61" font-size="10.5" font-weight="600" fill="#414A54">세션 대화 이력</text>
+        <text x="12" y="76" font-size="9" fill="#66707B">전체 발화 + 도구 결과</text>
+        <line x1="160" y1="64" x2="196" y2="64" stroke="#66707B" stroke-width="1" marker-end="url(#gc-ko-gray)"/>
+        <rect x="200" y="42" width="212" height="44" fill="#F7F8FA" stroke="#C8CED6" stroke-width="1" stroke-dasharray="3 3"/>
+        <text x="212" y="61" font-size="10.5" font-weight="600" fill="#414A54">최근 8개 단순 절단</text>
+        <text x="212" y="76" font-size="9" fill="#66707B">퀴즈 result 필드 누락 · 문항 유실</text>
+        <line x1="412" y1="64" x2="448" y2="64" stroke="#66707B" stroke-width="1" marker-end="url(#gc-ko-gray)"/>
+        <rect x="452" y="42" width="188" height="44" fill="none" stroke="#C8CED6" stroke-width="1"/>
+        <text x="464" y="61" font-size="10.5" font-weight="600" fill="#66707B">기준 충족 8 / 15</text>
+        <text x="464" y="76" font-size="9" fill="#66707B">53.3% · 입력 17,577 tok</text>
 
-        <text x="0" y="132" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#C83E2B">개선 후 — 문맥 관리 (3단계 예산 조립)</text>
-        <line x1="0" y1="140" x2="640" y2="140" stroke="#111110" stroke-width="1.2"/>
+        <text x="0" y="132" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#365D7B">개선 후 — 문맥 관리 (3단계 예산 조립)</text>
+        <line x1="0" y1="140" x2="640" y2="140" stroke="#20242A" stroke-width="1.2"/>
 
-        <rect x="0" y="158" width="194" height="206" fill="none" stroke="#111110" stroke-width="1"/>
-        <rect x="0" y="158" width="194" height="3" fill="#C83E2B"/>
-        <text x="14" y="182" font-size="9" font-weight="600" letter-spacing="0.4" fill="#C83E2B">01 / 발화 선별</text>
-        <text x="14" y="202" font-size="12" font-weight="600" fill="#111110">현재 질문 + 세션 이력</text>
-        <line x1="14" y1="214" x2="180" y2="214" stroke="#D6D3CB" stroke-width="0.8"/>
-        <text x="14" y="236" font-size="10" fill="#3A3936">— 최신 발화 우선 확보</text>
-        <text x="14" y="258" font-size="10" fill="#3A3936">— 동일 세션 최대 200건 후보</text>
-        <text x="14" y="280" font-size="10" fill="#3A3936">— 질문 단어 · 대화·퀴즈 참조</text>
-        <text x="24" y="296" font-size="10" fill="#3A3936">규칙으로 관련 발화 선별</text>
-        <line x1="14" y1="322" x2="180" y2="322" stroke="#D6D3CB" stroke-width="0.8"/>
-        <text x="14" y="344" font-size="9.5" font-weight="600" fill="#111110">→ 퀴즈 result 필드 복구</text>
-        <line x1="194" y1="261" x2="220" y2="261" stroke="#C83E2B" stroke-width="1.4" marker-end="url(#gc-ko-red)"/>
+        <rect x="0" y="158" width="194" height="206" fill="none" stroke="#20242A" stroke-width="1"/>
+        <rect x="0" y="158" width="194" height="3" fill="#365D7B"/>
+        <text x="14" y="182" font-size="9" font-weight="600" letter-spacing="0.4" fill="#365D7B">01 / 발화 선별</text>
+        <text x="14" y="202" font-size="12" font-weight="600" fill="#20242A">현재 질문 + 세션 이력</text>
+        <line x1="14" y1="214" x2="180" y2="214" stroke="#E1E4E8" stroke-width="0.8"/>
+        <text x="14" y="236" font-size="10" fill="#414A54">— 최신 발화 우선 확보</text>
+        <text x="14" y="258" font-size="10" fill="#414A54">— 동일 세션 최대 200건 후보</text>
+        <text x="14" y="280" font-size="10" fill="#414A54">— 질문 단어 · 대화·퀴즈 참조</text>
+        <text x="24" y="296" font-size="10" fill="#414A54">규칙으로 관련 발화 선별</text>
+        <line x1="14" y1="322" x2="180" y2="322" stroke="#E1E4E8" stroke-width="0.8"/>
+        <text x="14" y="344" font-size="9.5" font-weight="600" fill="#20242A">→ 퀴즈 result 필드 복구</text>
+        <line x1="194" y1="261" x2="220" y2="261" stroke="#365D7B" stroke-width="1.4" marker-end="url(#gc-ko-red)"/>
 
-        <rect x="224" y="158" width="196" height="206" fill="none" stroke="#111110" stroke-width="1"/>
-        <rect x="224" y="158" width="196" height="3" fill="#111110"/>
-        <text x="238" y="182" font-size="9" font-weight="600" letter-spacing="0.4" fill="#7C7972">02 / 예산 분리</text>
-        <text x="238" y="202" font-size="12" font-weight="600" fill="#111110">정보 유형별 예산 분리</text>
-        <line x1="238" y1="214" x2="406" y2="214" stroke="#D6D3CB" stroke-width="0.8"/>
-        <rect x="238" y="228" width="168" height="46" fill="#ECEAE3"/>
-        <line x1="238" y1="228" x2="238" y2="274" stroke="#C83E2B" stroke-width="2.5"/>
-        <text x="248" y="247" font-size="10" font-weight="600" fill="#111110">대화 이력 · 2,000 tok</text>
-        <text x="248" y="263" font-size="9.2" fill="#4A4A46">사용자 조건 · 퀴즈 문항 보존</text>
-        <rect x="238" y="284" width="168" height="46" fill="#ECEAE3"/>
-        <line x1="238" y1="284" x2="238" y2="330" stroke="#111110" stroke-width="2.5"/>
-        <text x="248" y="303" font-size="10" font-weight="600" fill="#111110">도구 결과 · 1,600 tok</text>
-        <text x="248" y="319" font-size="9.2" fill="#4A4A46">장문 검색 결과 핵심 압축</text>
-        <line x1="420" y1="261" x2="446" y2="261" stroke="#111110" stroke-width="1.4" marker-end="url(#gc-ko-ink)"/>
+        <rect x="224" y="158" width="196" height="206" fill="none" stroke="#20242A" stroke-width="1"/>
+        <rect x="224" y="158" width="196" height="3" fill="#20242A"/>
+        <text x="238" y="182" font-size="9" font-weight="600" letter-spacing="0.4" fill="#66707B">02 / 예산 분리</text>
+        <text x="238" y="202" font-size="12" font-weight="600" fill="#20242A">정보 유형별 예산 분리</text>
+        <line x1="238" y1="214" x2="406" y2="214" stroke="#E1E4E8" stroke-width="0.8"/>
+        <rect x="238" y="228" width="168" height="46" fill="#F7F8FA"/>
+        <line x1="238" y1="228" x2="238" y2="274" stroke="#365D7B" stroke-width="2.5"/>
+        <text x="248" y="247" font-size="10" font-weight="600" fill="#20242A">대화 이력 · 2,000 tok</text>
+        <text x="248" y="263" font-size="9.2" fill="#414A54">사용자 조건 · 퀴즈 문항 보존</text>
+        <rect x="238" y="284" width="168" height="46" fill="#F7F8FA"/>
+        <line x1="238" y1="284" x2="238" y2="330" stroke="#20242A" stroke-width="2.5"/>
+        <text x="248" y="303" font-size="10" font-weight="600" fill="#20242A">도구 결과 · 1,600 tok</text>
+        <text x="248" y="319" font-size="9.2" fill="#414A54">장문 검색 결과 핵심 압축</text>
+        <line x1="420" y1="261" x2="446" y2="261" stroke="#20242A" stroke-width="1.4" marker-end="url(#gc-ko-ink)"/>
 
-        <rect x="450" y="158" width="190" height="206" fill="#141413"/>
-        <text x="464" y="182" font-size="9" font-weight="600" letter-spacing="0.4" fill="#E25845">03 / 문맥 공유</text>
-        <text x="464" y="202" font-size="12" font-weight="600" fill="#F4F3EE">판단·답변 일관성</text>
-        <line x1="464" y1="214" x2="626" y2="214" stroke="#2E2D2A" stroke-width="0.8"/>
-        <rect x="464" y="230" width="162" height="36" fill="none" stroke="#57554E" stroke-width="1"/>
-        <text x="545" y="252" text-anchor="middle" font-size="10.5" font-weight="600" fill="#F4F3EE">계획 수립 (Planner)</text>
-        <rect x="464" y="276" width="162" height="36" fill="#C83E2B"/>
-        <text x="545" y="298" text-anchor="middle" font-size="10.5" font-weight="600" fill="#F4F3EE">답변 생성 (Answer)</text>
-        <text x="464" y="340" font-size="10.5" font-weight="600" fill="#F4F3EE">충족 13 / 15 (86.7%)</text>
-        <text x="464" y="355" font-size="9" fill="#C5C2B8">입력 토큰 -45.7% 절감</text>
+        <rect x="450" y="158" width="190" height="206" fill="#20242A"/>
+        <text x="464" y="182" font-size="9" font-weight="600" letter-spacing="0.4" fill="#7BA3C2">03 / 문맥 공유</text>
+        <text x="464" y="202" font-size="12" font-weight="600" fill="#FFFFFF">판단·답변 일관성</text>
+        <line x1="464" y1="214" x2="626" y2="214" stroke="#37404B" stroke-width="0.8"/>
+        <rect x="464" y="230" width="162" height="36" fill="none" stroke="#4A5563" stroke-width="1"/>
+        <text x="545" y="252" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">계획 수립 (Planner)</text>
+        <rect x="464" y="276" width="162" height="36" fill="#365D7B"/>
+        <text x="545" y="298" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">답변 생성 (Answer)</text>
+        <text x="464" y="340" font-size="10.5" font-weight="600" fill="#FFFFFF">충족 13 / 15 (86.7%)</text>
+        <text x="464" y="355" font-size="9" fill="#CFD6DE">입력 토큰 -45.7% 절감</text>
       </svg>`,
 
       gotionRouting: `<svg class="schematic" viewBox="0 0 980 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="도구 라우팅 및 2단계 실행 전 검증 흐름도">
         <defs>
-          <marker id="gr-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
-          <marker id="gr-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
+          <marker id="gr-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#20242A"/></marker>
+          <marker id="gr-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#365D7B"/></marker>
         </defs>
-        <text x="0" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#7C7972">1단계 · 허용 도구 제한</text>
-        <line x1="0" y1="24" x2="310" y2="24" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="334" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#C83E2B">2단계 · 계획 및 실행 전 2중 검증</text>
-        <line x1="334" y1="24" x2="736" y2="24" stroke="#C83E2B" stroke-width="1.2"/>
-        <text x="760" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#111110">3단계 · 검증 후 실행</text>
-        <line x1="760" y1="24" x2="980" y2="24" stroke="#111110" stroke-width="1.2"/>
+        <text x="0" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#66707B">1단계 · 허용 도구 제한</text>
+        <line x1="0" y1="24" x2="310" y2="24" stroke="#C8CED6" stroke-width="1"/>
+        <text x="334" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#365D7B">2단계 · 계획 및 실행 전 2중 검증</text>
+        <line x1="334" y1="24" x2="736" y2="24" stroke="#365D7B" stroke-width="1.2"/>
+        <text x="760" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#20242A">3단계 · 검증 후 실행</text>
+        <line x1="760" y1="24" x2="980" y2="24" stroke="#20242A" stroke-width="1.2"/>
 
-        <rect x="0" y="44" width="90" height="148" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="12" y="68" font-size="8.5" font-weight="600" fill="#7C7972">01</text>
-        <text x="12" y="90" font-size="12" font-weight="600" fill="#111110">Route</text>
-        <text x="12" y="114" font-size="9.5" fill="#4A4A46">요청 의도</text>
-        <text x="12" y="129" font-size="9.5" fill="#4A4A46">분류</text>
-        <line x1="90" y1="118" x2="108" y2="118" stroke="#111110" stroke-width="1.2" marker-end="url(#gr-ko-ink)"/>
+        <rect x="0" y="44" width="90" height="148" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="12" y="68" font-size="8.5" font-weight="600" fill="#66707B">01</text>
+        <text x="12" y="90" font-size="12" font-weight="600" fill="#20242A">Route</text>
+        <text x="12" y="114" font-size="9.5" fill="#414A54">요청 의도</text>
+        <text x="12" y="129" font-size="9.5" fill="#414A54">분류</text>
+        <line x1="90" y1="118" x2="108" y2="118" stroke="#20242A" stroke-width="1.2" marker-end="url(#gr-ko-ink)"/>
 
-        <rect x="110" y="44" width="94" height="148" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="122" y="68" font-size="8.5" font-weight="600" fill="#7C7972">02</text>
-        <text x="122" y="90" font-size="12" font-weight="600" fill="#111110">Policy</text>
-        <text x="122" y="114" font-size="9.5" fill="#4A4A46">허용 도구</text>
-        <text x="122" y="129" font-size="9.5" fill="#4A4A46">범위 결정</text>
-        <line x1="204" y1="118" x2="220" y2="118" stroke="#111110" stroke-width="1.2" marker-end="url(#gr-ko-ink)"/>
+        <rect x="110" y="44" width="94" height="148" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="122" y="68" font-size="8.5" font-weight="600" fill="#66707B">02</text>
+        <text x="122" y="90" font-size="12" font-weight="600" fill="#20242A">Policy</text>
+        <text x="122" y="114" font-size="9.5" fill="#414A54">허용 도구</text>
+        <text x="122" y="129" font-size="9.5" fill="#414A54">범위 결정</text>
+        <line x1="204" y1="118" x2="220" y2="118" stroke="#20242A" stroke-width="1.2" marker-end="url(#gr-ko-ink)"/>
 
-        <rect x="222" y="44" width="88" height="148" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
-        <text x="234" y="68" font-size="8.5" font-weight="600" fill="#7C7972">03</text>
-        <text x="234" y="90" font-size="11.5" font-weight="600" fill="#111110">Registry</text>
-        <text x="234" y="114" font-size="9.5" fill="#4A4A46">선별된</text>
-        <text x="234" y="129" font-size="9.5" fill="#4A4A46">스키마만</text>
-        <text x="234" y="144" font-size="9.5" fill="#4A4A46">노출</text>
-        <line x1="310" y1="118" x2="332" y2="118" stroke="#C83E2B" stroke-width="1.4" marker-end="url(#gr-ko-red)"/>
+        <rect x="222" y="44" width="88" height="148" fill="#F7F8FA" stroke="#20242A" stroke-width="1"/>
+        <text x="234" y="68" font-size="8.5" font-weight="600" fill="#66707B">03</text>
+        <text x="234" y="90" font-size="11.5" font-weight="600" fill="#20242A">Registry</text>
+        <text x="234" y="114" font-size="9.5" fill="#414A54">선별된</text>
+        <text x="234" y="129" font-size="9.5" fill="#414A54">스키마만</text>
+        <text x="234" y="144" font-size="9.5" fill="#414A54">노출</text>
+        <line x1="310" y1="118" x2="332" y2="118" stroke="#365D7B" stroke-width="1.4" marker-end="url(#gr-ko-red)"/>
 
-        <rect x="334" y="44" width="118" height="148" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="346" y="68" font-size="8.5" font-weight="600" fill="#7C7972">04</text>
-        <text x="346" y="90" font-size="12" font-weight="600" fill="#111110">Planner</text>
-        <text x="346" y="114" font-size="9.5" fill="#4A4A46">허용 도구와</text>
-        <text x="346" y="129" font-size="9.5" fill="#4A4A46">조립 문맥으로</text>
-        <text x="346" y="144" font-size="9.5" fill="#4A4A46">실행 순서 생성</text>
-        <line x1="452" y1="118" x2="472" y2="118" stroke="#C83E2B" stroke-width="1.4" marker-end="url(#gr-ko-red)"/>
+        <rect x="334" y="44" width="118" height="148" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="346" y="68" font-size="8.5" font-weight="600" fill="#66707B">04</text>
+        <text x="346" y="90" font-size="12" font-weight="600" fill="#20242A">Planner</text>
+        <text x="346" y="114" font-size="9.5" fill="#414A54">허용 도구와</text>
+        <text x="346" y="129" font-size="9.5" fill="#414A54">조립 문맥으로</text>
+        <text x="346" y="144" font-size="9.5" fill="#414A54">실행 순서 생성</text>
+        <line x1="452" y1="118" x2="472" y2="118" stroke="#365D7B" stroke-width="1.4" marker-end="url(#gr-ko-red)"/>
 
-        <rect x="474" y="44" width="124" height="148" fill="none" stroke="#C83E2B" stroke-width="1.2"/>
-        <rect x="474" y="44" width="124" height="3" fill="#C83E2B"/>
-        <text x="486" y="68" font-size="8.5" font-weight="600" fill="#C83E2B">05 · 코드 검사</text>
-        <text x="486" y="90" font-size="12" font-weight="600" fill="#111110">Validator</text>
-        <text x="486" y="114" font-size="9.5" fill="#3A3936">허용 목록</text>
-        <text x="486" y="129" font-size="9.5" fill="#3A3936">필수 인자</text>
-        <text x="486" y="144" font-size="9.5" fill="#3A3936">단계 참조 검사</text>
-        <line x1="598" y1="118" x2="616" y2="118" stroke="#C83E2B" stroke-width="1.4" marker-end="url(#gr-ko-red)"/>
+        <rect x="474" y="44" width="124" height="148" fill="none" stroke="#365D7B" stroke-width="1.2"/>
+        <rect x="474" y="44" width="124" height="3" fill="#365D7B"/>
+        <text x="486" y="68" font-size="8.5" font-weight="600" fill="#365D7B">05 · 코드 검사</text>
+        <text x="486" y="90" font-size="12" font-weight="600" fill="#20242A">Validator</text>
+        <text x="486" y="114" font-size="9.5" fill="#414A54">허용 목록</text>
+        <text x="486" y="129" font-size="9.5" fill="#414A54">필수 인자</text>
+        <text x="486" y="144" font-size="9.5" fill="#414A54">단계 참조 검사</text>
+        <line x1="598" y1="118" x2="616" y2="118" stroke="#365D7B" stroke-width="1.4" marker-end="url(#gr-ko-red)"/>
 
-        <rect x="618" y="44" width="118" height="148" fill="none" stroke="#C83E2B" stroke-width="1.2"/>
-        <rect x="618" y="44" width="118" height="3" fill="#C83E2B"/>
-        <text x="630" y="68" font-size="8.5" font-weight="600" fill="#C83E2B">06 · 의도 검토</text>
-        <text x="630" y="90" font-size="12" font-weight="600" fill="#111110">Critic</text>
-        <text x="630" y="114" font-size="9.5" fill="#3A3936">현재 의도와</text>
-        <text x="630" y="129" font-size="9.5" fill="#3A3936">도구 순서의</text>
-        <text x="630" y="144" font-size="9.5" fill="#3A3936">정합성 검토</text>
-        <line x1="736" y1="118" x2="758" y2="118" stroke="#111110" stroke-width="1.4" marker-end="url(#gr-ko-ink)"/>
+        <rect x="618" y="44" width="118" height="148" fill="none" stroke="#365D7B" stroke-width="1.2"/>
+        <rect x="618" y="44" width="118" height="3" fill="#365D7B"/>
+        <text x="630" y="68" font-size="8.5" font-weight="600" fill="#365D7B">06 · 의도 검토</text>
+        <text x="630" y="90" font-size="12" font-weight="600" fill="#20242A">Critic</text>
+        <text x="630" y="114" font-size="9.5" fill="#414A54">현재 의도와</text>
+        <text x="630" y="129" font-size="9.5" fill="#414A54">도구 순서의</text>
+        <text x="630" y="144" font-size="9.5" fill="#414A54">정합성 검토</text>
+        <line x1="736" y1="118" x2="758" y2="118" stroke="#20242A" stroke-width="1.4" marker-end="url(#gr-ko-ink)"/>
 
-        <rect x="760" y="44" width="220" height="148" fill="#141413"/>
-        <text x="776" y="68" font-size="8.5" font-weight="600" fill="#E25845">07 · 검증 통과 실행</text>
-        <text x="776" y="92" font-size="13" font-weight="600" fill="#F4F3EE">Executor → Result Validator</text>
-        <line x1="776" y1="106" x2="964" y2="106" stroke="#2E2D2A" stroke-width="0.8"/>
-        <text x="776" y="128" font-size="10" fill="#C5C2B8">• 검증 통과 계획만 실제 도구 호출</text>
-        <text x="776" y="148" font-size="10" fill="#C5C2B8">• 실행 결과 확인 후 최종 응답 반환</text>
+        <rect x="760" y="44" width="220" height="148" fill="#20242A"/>
+        <text x="776" y="68" font-size="8.5" font-weight="600" fill="#7BA3C2">07 · 검증 통과 실행</text>
+        <text x="776" y="92" font-size="13" font-weight="600" fill="#FFFFFF">Executor → Result Validator</text>
+        <line x1="776" y1="106" x2="964" y2="106" stroke="#37404B" stroke-width="0.8"/>
+        <text x="776" y="128" font-size="10" fill="#CFD6DE">• 검증 통과 계획만 실제 도구 호출</text>
+        <text x="776" y="148" font-size="10" fill="#CFD6DE">• 실행 결과 확인 후 최종 응답 반환</text>
 
-        <line x1="474" y1="214" x2="736" y2="214" stroke="#C83E2B" stroke-width="0.9"/>
-        <text x="605" y="232" text-anchor="middle" font-size="9.5" font-weight="600" fill="#C83E2B">검증 게이트 미통과 시 도구 실행 차단</text>
+        <line x1="474" y1="214" x2="736" y2="214" stroke="#365D7B" stroke-width="0.9"/>
+        <text x="605" y="232" text-anchor="middle" font-size="9.5" font-weight="600" fill="#365D7B">검증 게이트 미통과 시 도구 실행 차단</text>
       </svg>`,
 
       folioContract: `<svg class="schematic" viewBox="0 0 640 206" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PDF와 이미지 공통 페이지 토큰 정규화 다이어그램">
         <defs>
-          <marker id="fc-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
-          <marker id="fc-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
+          <marker id="fc-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#20242A"/></marker>
+          <marker id="fc-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#365D7B"/></marker>
         </defs>
-        <rect x="0" y="18" width="148" height="68" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="14" y="42" font-size="11.5" font-weight="600" fill="#111110">PDF 문서</text>
-        <text x="14" y="61" font-size="9.5" fill="#7C7972">pdfplumber 텍스트·좌표</text>
-        <rect x="0" y="114" width="148" height="68" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="14" y="138" font-size="11.5" font-weight="600" fill="#111110">이미지 문서</text>
-        <text x="14" y="157" font-size="9.5" fill="#7C7972">EasyOCR 텍스트·bbox</text>
+        <rect x="0" y="18" width="148" height="68" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="14" y="42" font-size="11.5" font-weight="600" fill="#20242A">PDF 문서</text>
+        <text x="14" y="61" font-size="9.5" fill="#66707B">pdfplumber 텍스트·좌표</text>
+        <rect x="0" y="114" width="148" height="68" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="14" y="138" font-size="11.5" font-weight="600" fill="#20242A">이미지 문서</text>
+        <text x="14" y="157" font-size="9.5" fill="#66707B">EasyOCR 텍스트·bbox</text>
 
-        <path d="M 148 52 L 178 52 L 178 100 L 208 100" fill="none" stroke="#C83E2B" stroke-width="1.3" marker-end="url(#fc-ko-red)"/>
-        <path d="M 148 148 L 178 148 L 178 100" fill="none" stroke="#C83E2B" stroke-width="1.3"/>
+        <path d="M 148 52 L 178 52 L 178 100 L 208 100" fill="none" stroke="#365D7B" stroke-width="1.3" marker-end="url(#fc-ko-red)"/>
+        <path d="M 148 148 L 178 148 L 178 100" fill="none" stroke="#365D7B" stroke-width="1.3"/>
 
-        <rect x="212" y="28" width="194" height="144" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
-        <rect x="212" y="28" width="194" height="3" fill="#C83E2B"/>
-        <text x="226" y="54" font-size="9" font-weight="600" letter-spacing="0.4" fill="#C83E2B">공통 입력 형식</text>
-        <text x="226" y="78" font-size="12.5" font-weight="600" fill="#111110">공통 페이지 토큰</text>
-        <line x1="226" y1="92" x2="392" y2="92" stroke="#B5B1A8" stroke-width="0.8"/>
-        <text x="226" y="114" font-size="10" font-weight="600" fill="#111110">page · text · bbox</text>
-        <text x="226" y="134" font-size="9.5" fill="#4A4A46">파일 형식 차이를 흡수하는 경계</text>
-        <line x1="406" y1="100" x2="438" y2="100" stroke="#111110" stroke-width="1.4" marker-end="url(#fc-ko-ink)"/>
+        <rect x="212" y="28" width="194" height="144" fill="#F7F8FA" stroke="#20242A" stroke-width="1"/>
+        <rect x="212" y="28" width="194" height="3" fill="#365D7B"/>
+        <text x="226" y="54" font-size="9" font-weight="600" letter-spacing="0.4" fill="#365D7B">공통 입력 형식</text>
+        <text x="226" y="78" font-size="12.5" font-weight="600" fill="#20242A">공통 페이지 토큰</text>
+        <line x1="226" y1="92" x2="392" y2="92" stroke="#C8CED6" stroke-width="0.8"/>
+        <text x="226" y="114" font-size="10" font-weight="600" fill="#20242A">page · text · bbox</text>
+        <text x="226" y="134" font-size="9.5" fill="#414A54">파일 형식 차이를 흡수하는 경계</text>
+        <line x1="406" y1="100" x2="438" y2="100" stroke="#20242A" stroke-width="1.4" marker-end="url(#fc-ko-ink)"/>
 
-        <rect x="442" y="28" width="198" height="144" fill="#141413"/>
-        <text x="456" y="54" font-size="9" font-weight="600" letter-spacing="0.4" fill="#E25845">좌표 기반 블록 묶기</text>
-        <text x="456" y="78" font-size="12.5" font-weight="600" fill="#F4F3EE">_tokens_to_blocks</text>
-        <line x1="456" y1="92" x2="626" y2="92" stroke="#2E2D2A" stroke-width="0.8"/>
-        <text x="456" y="114" font-size="9.8" fill="#C5C2B8">인접 좌표 기반 블록 병합</text>
-        <text x="456" y="134" font-size="9.8" font-weight="600" fill="#F4F3EE">→ Pydantic 분석 파이프라인</text>
+        <rect x="442" y="28" width="198" height="144" fill="#20242A"/>
+        <text x="456" y="54" font-size="9" font-weight="600" letter-spacing="0.4" fill="#7BA3C2">좌표 기반 블록 묶기</text>
+        <text x="456" y="78" font-size="12.5" font-weight="600" fill="#FFFFFF">_tokens_to_blocks</text>
+        <line x1="456" y1="92" x2="626" y2="92" stroke="#37404B" stroke-width="0.8"/>
+        <text x="456" y="114" font-size="9.8" fill="#CFD6DE">인접 좌표 기반 블록 병합</text>
+        <text x="456" y="134" font-size="9.8" font-weight="600" fill="#FFFFFF">→ Pydantic 분석 파이프라인</text>
       </svg>`,
 
       folioParallel: `<svg class="schematic" viewBox="0 0 980 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="순차 핵심 분석 후 3개 작업 스레드 병렬 실행 DAG">
         <defs>
-          <marker id="fp-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
-          <marker id="fp-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
+          <marker id="fp-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#365D7B"/></marker>
+          <marker id="fp-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#20242A"/></marker>
         </defs>
-        <text x="0" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#7C7972">1단계 · 순차 실행</text>
-        <line x1="0" y1="24" x2="250" y2="24" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="314" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#C83E2B">2단계 · 3개 스레드 병렬 실행</text>
-        <line x1="314" y1="24" x2="684" y2="24" stroke="#C83E2B" stroke-width="1.2"/>
-        <text x="748" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#111110">3단계 · 통합 응답</text>
-        <line x1="748" y1="24" x2="980" y2="24" stroke="#111110" stroke-width="1.2"/>
+        <text x="0" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#66707B">1단계 · 순차 실행</text>
+        <line x1="0" y1="24" x2="250" y2="24" stroke="#C8CED6" stroke-width="1"/>
+        <text x="314" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#365D7B">2단계 · 3개 스레드 병렬 실행</text>
+        <line x1="314" y1="24" x2="684" y2="24" stroke="#365D7B" stroke-width="1.2"/>
+        <text x="748" y="16" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#20242A">3단계 · 통합 응답</text>
+        <line x1="748" y1="24" x2="980" y2="24" stroke="#20242A" stroke-width="1.2"/>
 
-        <rect x="0" y="76" width="112" height="108" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="14" y="104" font-size="8.5" font-weight="600" fill="#7C7972">입력</text>
-        <text x="14" y="128" font-size="11.5" font-weight="600" fill="#111110">구조화</text>
-        <text x="14" y="145" font-size="11.5" font-weight="600" fill="#111110">포트폴리오</text>
-        <line x1="112" y1="130" x2="136" y2="130" stroke="#111110" stroke-width="1.2" marker-end="url(#fp-ko-ink)"/>
+        <rect x="0" y="76" width="112" height="108" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="14" y="104" font-size="8.5" font-weight="600" fill="#66707B">입력</text>
+        <text x="14" y="128" font-size="11.5" font-weight="600" fill="#20242A">구조화</text>
+        <text x="14" y="145" font-size="11.5" font-weight="600" fill="#20242A">포트폴리오</text>
+        <line x1="112" y1="130" x2="136" y2="130" stroke="#20242A" stroke-width="1.2" marker-end="url(#fp-ko-ink)"/>
 
-        <rect x="138" y="76" width="112" height="108" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
-        <text x="152" y="104" font-size="8.5" font-weight="600" fill="#C83E2B">핵심</text>
-        <text x="152" y="128" font-size="11.5" font-weight="600" fill="#111110">핵심 분석</text>
-        <text x="152" y="146" font-size="9.2" fill="#4A4A46">기본 진단 요약</text>
+        <rect x="138" y="76" width="112" height="108" fill="#F7F8FA" stroke="#20242A" stroke-width="1"/>
+        <text x="152" y="104" font-size="8.5" font-weight="600" fill="#365D7B">핵심</text>
+        <text x="152" y="128" font-size="11.5" font-weight="600" fill="#20242A">핵심 분석</text>
+        <text x="152" y="146" font-size="9.2" fill="#414A54">기본 진단 요약</text>
 
-        <path d="M 250 130 L 284 130 L 284 64 L 312 64" fill="none" stroke="#C83E2B" stroke-width="1.3" marker-end="url(#fp-ko-red)"/>
-        <line x1="250" y1="130" x2="312" y2="130" stroke="#C83E2B" stroke-width="1.3" marker-end="url(#fp-ko-red)"/>
-        <path d="M 250 130 L 284 130 L 284 196 L 312 196" fill="none" stroke="#C83E2B" stroke-width="1.3" marker-end="url(#fp-ko-red)"/>
+        <path d="M 250 130 L 284 130 L 284 64 L 312 64" fill="none" stroke="#365D7B" stroke-width="1.3" marker-end="url(#fp-ko-red)"/>
+        <line x1="250" y1="130" x2="312" y2="130" stroke="#365D7B" stroke-width="1.3" marker-end="url(#fp-ko-red)"/>
+        <path d="M 250 130 L 284 130 L 284 196 L 312 196" fill="none" stroke="#365D7B" stroke-width="1.3" marker-end="url(#fp-ko-red)"/>
 
-        <rect x="314" y="38" width="370" height="52" fill="none" stroke="#111110" stroke-width="1"/>
-        <rect x="314" y="38" width="4" height="52" fill="#C83E2B"/>
-        <text x="330" y="61" font-size="11.5" font-weight="600" fill="#111110">작업 01 · 회사 추천</text>
-        <text x="670" y="61" text-anchor="end" font-size="9.5" fill="#7C7972">recommended_companies</text>
-        <text x="330" y="78" font-size="9" fill="#4A4A46">공통 구조 + 핵심 분석 참조 (독립 실행)</text>
+        <rect x="314" y="38" width="370" height="52" fill="none" stroke="#20242A" stroke-width="1"/>
+        <rect x="314" y="38" width="4" height="52" fill="#365D7B"/>
+        <text x="330" y="61" font-size="11.5" font-weight="600" fill="#20242A">작업 01 · 회사 추천</text>
+        <text x="670" y="61" text-anchor="end" font-size="9.5" fill="#66707B">recommended_companies</text>
+        <text x="330" y="78" font-size="9" fill="#414A54">공통 구조 + 핵심 분석 참조 (독립 실행)</text>
 
-        <rect x="314" y="104" width="370" height="52" fill="none" stroke="#111110" stroke-width="1"/>
-        <rect x="314" y="104" width="4" height="52" fill="#C83E2B"/>
-        <text x="330" y="127" font-size="11.5" font-weight="600" fill="#111110">작업 02 · 포트폴리오 리뷰</text>
-        <text x="670" y="127" text-anchor="end" font-size="9.5" fill="#7C7972">portfolio_review</text>
-        <text x="330" y="144" font-size="9" fill="#4A4A46">공통 구조 + 핵심 분석 참조 (독립 실행)</text>
+        <rect x="314" y="104" width="370" height="52" fill="none" stroke="#20242A" stroke-width="1"/>
+        <rect x="314" y="104" width="4" height="52" fill="#365D7B"/>
+        <text x="330" y="127" font-size="11.5" font-weight="600" fill="#20242A">작업 02 · 포트폴리오 리뷰</text>
+        <text x="670" y="127" text-anchor="end" font-size="9.5" fill="#66707B">portfolio_review</text>
+        <text x="330" y="144" font-size="9" fill="#414A54">공통 구조 + 핵심 분석 참조 (독립 실행)</text>
 
-        <rect x="314" y="170" width="370" height="52" fill="none" stroke="#111110" stroke-width="1"/>
-        <rect x="314" y="170" width="4" height="52" fill="#C83E2B"/>
-        <text x="330" y="193" font-size="11.5" font-weight="600" fill="#111110">작업 03 · 성장 로드맵</text>
-        <text x="670" y="193" text-anchor="end" font-size="9.5" fill="#7C7972">roadmap</text>
-        <text x="330" y="210" font-size="9" fill="#4A4A46">공통 구조 + 핵심 분석 참조 (독립 실행)</text>
+        <rect x="314" y="170" width="370" height="52" fill="none" stroke="#20242A" stroke-width="1"/>
+        <rect x="314" y="170" width="4" height="52" fill="#365D7B"/>
+        <text x="330" y="193" font-size="11.5" font-weight="600" fill="#20242A">작업 03 · 성장 로드맵</text>
+        <text x="670" y="193" text-anchor="end" font-size="9.5" fill="#66707B">roadmap</text>
+        <text x="330" y="210" font-size="9" fill="#414A54">공통 구조 + 핵심 분석 참조 (독립 실행)</text>
 
-        <path d="M 684 64 L 716 64 L 716 130 L 746 130" fill="none" stroke="#111110" stroke-width="1.3" marker-end="url(#fp-ko-ink)"/>
-        <line x1="684" y1="130" x2="746" y2="130" stroke="#111110" stroke-width="1.3" marker-end="url(#fp-ko-ink)"/>
-        <path d="M 684 196 L 716 196 L 716 130" fill="none" stroke="#111110" stroke-width="1.3"/>
+        <path d="M 684 64 L 716 64 L 716 130 L 746 130" fill="none" stroke="#20242A" stroke-width="1.3" marker-end="url(#fp-ko-ink)"/>
+        <line x1="684" y1="130" x2="746" y2="130" stroke="#20242A" stroke-width="1.3" marker-end="url(#fp-ko-ink)"/>
+        <path d="M 684 196 L 716 196 L 716 130" fill="none" stroke="#20242A" stroke-width="1.3"/>
 
-        <rect x="748" y="68" width="232" height="124" fill="#141413"/>
-        <text x="766" y="94" font-size="8.8" font-weight="600" letter-spacing="0.4" fill="#E25845">전체 완료 후 병합</text>
-        <text x="766" y="120" font-size="15" font-weight="600" fill="#F4F3EE">consulting</text>
-        <line x1="766" y1="134" x2="962" y2="134" stroke="#2E2D2A" stroke-width="0.8"/>
-        <text x="766" y="156" font-size="9.5" fill="#C5C2B8">핵심 분석 + 세부 결과 3건 병합</text>
-        <text x="766" y="174" font-size="9.5" fill="#827F77">단일 API 응답 계약 반환</text>
+        <rect x="748" y="68" width="232" height="124" fill="#20242A"/>
+        <text x="766" y="94" font-size="8.8" font-weight="600" letter-spacing="0.4" fill="#7BA3C2">전체 완료 후 병합</text>
+        <text x="766" y="120" font-size="15" font-weight="600" fill="#FFFFFF">consulting</text>
+        <line x1="766" y1="134" x2="962" y2="134" stroke="#37404B" stroke-width="0.8"/>
+        <text x="766" y="156" font-size="9.5" fill="#CFD6DE">핵심 분석 + 세부 결과 3건 병합</text>
+        <text x="766" y="174" font-size="9.5" fill="#9AA5B1">단일 API 응답 계약 반환</text>
       </svg>`,
 
       chigoSignal: `<svg class="schematic" viewBox="0 0 640 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="chi-go 음성 전사, 조건부 재인식 및 사용자 확인 경계 다이어그램">
         <defs>
-          <marker id="cs-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
-          <marker id="cs-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
+          <marker id="cs-ko-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#20242A"/></marker>
+          <marker id="cs-ko-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#365D7B"/></marker>
         </defs>
-        <rect x="0" y="16" width="186" height="106" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="14" y="38" font-size="9" font-weight="600" letter-spacing="0.4" fill="#7C7972">01 / 전처리</text>
-        <text x="14" y="60" font-size="12" font-weight="600" fill="#111110">Silero VAD + Mel</text>
-        <text x="14" y="82" font-size="9.5" fill="#4A4A46">음성 구간 탐지 후</text>
-        <text x="14" y="98" font-size="9.5" fill="#4A4A46">Whisper Mel 특징 추출</text>
-        <line x1="186" y1="69" x2="222" y2="69" stroke="#111110" stroke-width="1.3" marker-end="url(#cs-ko-ink)"/>
+        <rect x="0" y="16" width="186" height="106" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="14" y="38" font-size="9" font-weight="600" letter-spacing="0.4" fill="#66707B">01 / 전처리</text>
+        <text x="14" y="60" font-size="12" font-weight="600" fill="#20242A">Silero VAD + Mel</text>
+        <text x="14" y="82" font-size="9.5" fill="#414A54">음성 구간 탐지 후</text>
+        <text x="14" y="98" font-size="9.5" fill="#414A54">Whisper Mel 특징 추출</text>
+        <line x1="186" y1="69" x2="222" y2="69" stroke="#20242A" stroke-width="1.3" marker-end="url(#cs-ko-ink)"/>
 
-        <rect x="226" y="16" width="194" height="106" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
-        <rect x="226" y="16" width="194" height="3" fill="#C83E2B"/>
-        <text x="240" y="38" font-size="9" font-weight="600" letter-spacing="0.4" fill="#C83E2B">02 / 1차 전사</text>
-        <text x="240" y="60" font-size="12" font-weight="600" fill="#111110">Encoder → Decoder</text>
-        <text x="240" y="82" font-size="9.5" fill="#3A3936">음향 표현 인코딩 후</text>
-        <text x="240" y="98" font-size="9.5" fill="#3A3936">1차 한국어 전사 생성</text>
-        <line x1="420" y1="69" x2="456" y2="69" stroke="#111110" stroke-width="1.3" marker-end="url(#cs-ko-ink)"/>
+        <rect x="226" y="16" width="194" height="106" fill="#F7F8FA" stroke="#20242A" stroke-width="1"/>
+        <rect x="226" y="16" width="194" height="3" fill="#365D7B"/>
+        <text x="240" y="38" font-size="9" font-weight="600" letter-spacing="0.4" fill="#365D7B">02 / 1차 전사</text>
+        <text x="240" y="60" font-size="12" font-weight="600" fill="#20242A">Encoder → Decoder</text>
+        <text x="240" y="82" font-size="9.5" fill="#414A54">음향 표현 인코딩 후</text>
+        <text x="240" y="98" font-size="9.5" fill="#414A54">1차 한국어 전사 생성</text>
+        <line x1="420" y1="69" x2="456" y2="69" stroke="#20242A" stroke-width="1.3" marker-end="url(#cs-ko-ink)"/>
 
-        <rect x="460" y="16" width="180" height="106" fill="none" stroke="#111110" stroke-width="1.2"/>
-        <text x="474" y="38" font-size="9" font-weight="600" letter-spacing="0.4" fill="#7C7972">확인</text>
-        <text x="474" y="60" font-size="12" font-weight="600" fill="#111110">명령·인자 검출?</text>
-        <line x1="474" y1="74" x2="626" y2="74" stroke="#D6D3CB" stroke-width="0.8"/>
-        <text x="474" y="96" font-size="9.5" fill="#4A4A46">미검출 시 조건부 재인식</text>
+        <rect x="460" y="16" width="180" height="106" fill="none" stroke="#20242A" stroke-width="1.2"/>
+        <text x="474" y="38" font-size="9" font-weight="600" letter-spacing="0.4" fill="#66707B">확인</text>
+        <text x="474" y="60" font-size="12" font-weight="600" fill="#20242A">명령·인자 검출?</text>
+        <line x1="474" y1="74" x2="626" y2="74" stroke="#E1E4E8" stroke-width="0.8"/>
+        <text x="474" y="96" font-size="9.5" fill="#414A54">미검출 시 조건부 재인식</text>
 
-        <path d="M 550 122 L 550 182 L 424 182" fill="none" stroke="#C83E2B" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#cs-ko-red)"/>
-        <text x="540" y="156" text-anchor="end" font-size="9" font-weight="600" fill="#C83E2B">미검출 시 1회 분기</text>
+        <path d="M 550 122 L 550 182 L 424 182" fill="none" stroke="#365D7B" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#cs-ko-red)"/>
+        <text x="540" y="156" text-anchor="end" font-size="9" font-weight="600" fill="#365D7B">미검출 시 1회 분기</text>
 
-        <rect x="0" y="150" width="420" height="72" fill="none" stroke="#C83E2B" stroke-width="1.2"/>
-        <rect x="0" y="150" width="4" height="72" fill="#C83E2B"/>
-        <text x="16" y="172" font-size="9" font-weight="600" letter-spacing="0.3" fill="#C83E2B">조건부 재인식 — 한국어 숫자 문맥 힌트</text>
-        <text x="16" y="192" font-size="10.5" font-weight="600" fill="#111110">동일 요청 내 Encoder 출력 재사용 → Decoder만 재실행</text>
-        <text x="16" y="209" font-size="9.2" fill="#4A4A46">중복 인코딩을 제거해 정확도 유지 + CPU 꼬리 지연(p95) 35.1% 단축</text>
+        <rect x="0" y="150" width="420" height="72" fill="none" stroke="#365D7B" stroke-width="1.2"/>
+        <rect x="0" y="150" width="4" height="72" fill="#365D7B"/>
+        <text x="16" y="172" font-size="9" font-weight="600" letter-spacing="0.3" fill="#365D7B">조건부 재인식 — 한국어 숫자 문맥 힌트</text>
+        <text x="16" y="192" font-size="10.5" font-weight="600" fill="#20242A">동일 요청 내 Encoder 출력 재사용 → Decoder만 재실행</text>
+        <text x="16" y="209" font-size="9.2" fill="#414A54">중복 인코딩을 제거해 정확도 유지 + CPU 꼬리 지연(p95) 35.1% 단축</text>
 
-        <line x1="320" y1="222" x2="320" y2="258" stroke="#111110" stroke-width="1.4" marker-end="url(#cs-ko-ink)"/>
+        <line x1="320" y1="222" x2="320" y2="258" stroke="#20242A" stroke-width="1.4" marker-end="url(#cs-ko-ink)"/>
 
-        <rect x="0" y="262" width="640" height="98" fill="#141413"/>
-        <text x="18" y="286" font-size="9" font-weight="600" letter-spacing="0.4" fill="#E25845">03 / 안전 경계 — 사용자 확인 단계</text>
-        <line x1="18" y1="296" x2="622" y2="296" stroke="#2E2D2A" stroke-width="0.8"/>
-        <text x="18" y="320" font-size="10.8" font-weight="600" fill="#F4F3EE">허용 명령·인자 검증 + 보정 이력 보존</text>
-        <text x="18" y="338" font-size="9.2" fill="#C5C2B8">발음 보정 시 원문 텍스트와 보정 방법 함께 기록</text>
-        <line x1="316" y1="306" x2="316" y2="346" stroke="#2E2D2A" stroke-width="1"/>
-        <text x="336" y="320" font-size="10.8" font-weight="600" fill="#E25845">타수 후보 반환 → 사용자 확인 단계</text>
-        <text x="336" y="338" font-size="9.2" fill="#C5C2B8">실제 경기 점수 확정은 앱의 별도 단계로 분리</text>
+        <rect x="0" y="262" width="640" height="98" fill="#20242A"/>
+        <text x="18" y="286" font-size="9" font-weight="600" letter-spacing="0.4" fill="#7BA3C2">03 / 안전 경계 — 사용자 확인 단계</text>
+        <line x1="18" y1="296" x2="622" y2="296" stroke="#37404B" stroke-width="0.8"/>
+        <text x="18" y="320" font-size="10.8" font-weight="600" fill="#FFFFFF">허용 명령·인자 검증 + 보정 이력 보존</text>
+        <text x="18" y="338" font-size="9.2" fill="#CFD6DE">발음 보정 시 원문 텍스트와 보정 방법 함께 기록</text>
+        <line x1="316" y1="306" x2="316" y2="346" stroke="#37404B" stroke-width="1"/>
+        <text x="336" y="320" font-size="10.8" font-weight="600" fill="#7BA3C2">타수 후보 반환 → 사용자 확인 단계</text>
+        <text x="336" y="338" font-size="9.2" fill="#CFD6DE">실제 경기 점수 확정은 앱의 별도 단계로 분리</text>
       </svg>`
     },
     en: {
       gotionContext: `<svg class="schematic" viewBox="0 0 640 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gotion Agent before and after context assembly diagram">
         <defs>
-          <marker id="gc-en-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#7C7972"/></marker>
-          <marker id="gc-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
-          <marker id="gc-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
+          <marker id="gc-en-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#66707B"/></marker>
+          <marker id="gc-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#20242A"/></marker>
+          <marker id="gc-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#365D7B"/></marker>
         </defs>
-        <text x="0" y="18" font-size="9.5" font-weight="600" letter-spacing="1" fill="#7C7972">BEFORE — LAST 8 MESSAGES ONLY</text>
-        <line x1="0" y1="26" x2="640" y2="26" stroke="#D6D3CB" stroke-width="0.8"/>
-        <rect x="0" y="42" width="160" height="44" fill="none" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="12" y="61" font-size="10.5" font-weight="600" fill="#4A4A46">Chat History</text>
-        <text x="12" y="76" font-size="9" fill="#7C7972">All messages + tool results</text>
-        <line x1="160" y1="64" x2="196" y2="64" stroke="#7C7972" stroke-width="1" marker-end="url(#gc-en-gray)"/>
-        <rect x="200" y="42" width="212" height="44" fill="#ECEAE3" stroke="#B5B1A8" stroke-width="1" stroke-dasharray="3 3"/>
-        <text x="212" y="61" font-size="10.5" font-weight="600" fill="#4A4A46">Cut to Last 8 × 1,000 Chars</text>
-        <text x="212" y="76" font-size="9" fill="#7C7972">Drops quiz result · loses rules</text>
-        <line x1="412" y1="64" x2="448" y2="64" stroke="#7C7972" stroke-width="1" marker-end="url(#gc-en-gray)"/>
-        <rect x="452" y="42" width="188" height="44" fill="none" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="464" y="61" font-size="10.5" font-weight="600" fill="#7C7972">Pass 8 / 15</text>
-        <text x="464" y="76" font-size="9" fill="#7C7972">53.3% · 17,577 input tok</text>
+        <text x="0" y="18" font-size="9.5" font-weight="600" letter-spacing="1" fill="#66707B">BEFORE — LAST 8 MESSAGES ONLY</text>
+        <line x1="0" y1="26" x2="640" y2="26" stroke="#E1E4E8" stroke-width="0.8"/>
+        <rect x="0" y="42" width="160" height="44" fill="none" stroke="#C8CED6" stroke-width="1"/>
+        <text x="12" y="61" font-size="10.5" font-weight="600" fill="#414A54">Chat History</text>
+        <text x="12" y="76" font-size="9" fill="#66707B">All messages + tool results</text>
+        <line x1="160" y1="64" x2="196" y2="64" stroke="#66707B" stroke-width="1" marker-end="url(#gc-en-gray)"/>
+        <rect x="200" y="42" width="212" height="44" fill="#F7F8FA" stroke="#C8CED6" stroke-width="1" stroke-dasharray="3 3"/>
+        <text x="212" y="61" font-size="10.5" font-weight="600" fill="#414A54">Cut to Last 8 × 1,000 Chars</text>
+        <text x="212" y="76" font-size="9" fill="#66707B">Drops quiz result · loses rules</text>
+        <line x1="412" y1="64" x2="448" y2="64" stroke="#66707B" stroke-width="1" marker-end="url(#gc-en-gray)"/>
+        <rect x="452" y="42" width="188" height="44" fill="none" stroke="#C8CED6" stroke-width="1"/>
+        <text x="464" y="61" font-size="10.5" font-weight="600" fill="#66707B">Pass 8 / 15</text>
+        <text x="464" y="76" font-size="9" fill="#66707B">53.3% · 17,577 input tok</text>
 
-        <text x="0" y="132" font-size="9.5" font-weight="600" letter-spacing="1" fill="#C83E2B">AFTER — CONTEXT MANAGER (3-STEP CONTEXT BUILDER)</text>
-        <line x1="0" y1="140" x2="640" y2="140" stroke="#111110" stroke-width="1.2"/>
+        <text x="0" y="132" font-size="9.5" font-weight="600" letter-spacing="1" fill="#365D7B">AFTER — CONTEXT MANAGER (3-STEP CONTEXT BUILDER)</text>
+        <line x1="0" y1="140" x2="640" y2="140" stroke="#20242A" stroke-width="1.2"/>
 
-        <rect x="0" y="158" width="194" height="206" fill="none" stroke="#111110" stroke-width="1"/>
-        <rect x="0" y="158" width="194" height="3" fill="#C83E2B"/>
-        <text x="14" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#C83E2B">01 / PICK MESSAGES</text>
-        <text x="14" y="202" font-size="12" font-weight="600" fill="#111110">Question + History</text>
-        <line x1="14" y1="214" x2="180" y2="214" stroke="#D6D3CB" stroke-width="0.8"/>
-        <text x="14" y="236" font-size="10" fill="#3A3936">— Keep latest turns first</text>
-        <text x="14" y="258" font-size="10" fill="#3A3936">— Scan up to 200 messages</text>
-        <text x="14" y="280" font-size="10" fill="#3A3936">— Match keywords, chat &amp; quiz</text>
-        <text x="24" y="296" font-size="10" fill="#3A3936">references with simple rules</text>
-        <line x1="14" y1="322" x2="180" y2="322" stroke="#D6D3CB" stroke-width="0.8"/>
-        <text x="14" y="344" font-size="9.5" font-weight="600" fill="#111110">→ Quiz result kept</text>
-        <line x1="194" y1="261" x2="220" y2="261" stroke="#C83E2B" stroke-width="1.4" marker-end="url(#gc-en-red)"/>
+        <rect x="0" y="158" width="194" height="206" fill="none" stroke="#20242A" stroke-width="1"/>
+        <rect x="0" y="158" width="194" height="3" fill="#365D7B"/>
+        <text x="14" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#365D7B">01 / PICK MESSAGES</text>
+        <text x="14" y="202" font-size="12" font-weight="600" fill="#20242A">Question + History</text>
+        <line x1="14" y1="214" x2="180" y2="214" stroke="#E1E4E8" stroke-width="0.8"/>
+        <text x="14" y="236" font-size="10" fill="#414A54">— Keep latest turns first</text>
+        <text x="14" y="258" font-size="10" fill="#414A54">— Scan up to 200 messages</text>
+        <text x="14" y="280" font-size="10" fill="#414A54">— Match keywords, chat &amp; quiz</text>
+        <text x="24" y="296" font-size="10" fill="#414A54">references with simple rules</text>
+        <line x1="14" y1="322" x2="180" y2="322" stroke="#E1E4E8" stroke-width="0.8"/>
+        <text x="14" y="344" font-size="9.5" font-weight="600" fill="#20242A">→ Quiz result kept</text>
+        <line x1="194" y1="261" x2="220" y2="261" stroke="#365D7B" stroke-width="1.4" marker-end="url(#gc-en-red)"/>
 
-        <rect x="224" y="158" width="196" height="206" fill="none" stroke="#111110" stroke-width="1"/>
-        <rect x="224" y="158" width="196" height="3" fill="#111110"/>
-        <text x="238" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#7C7972">02 / SPLIT LIMITS</text>
-        <text x="238" y="202" font-size="12" font-weight="600" fill="#111110">Separate Token Limits</text>
-        <line x1="238" y1="214" x2="406" y2="214" stroke="#D6D3CB" stroke-width="0.8"/>
-        <rect x="238" y="228" width="168" height="46" fill="#ECEAE3"/>
-        <line x1="238" y1="228" x2="238" y2="274" stroke="#C83E2B" stroke-width="2.5"/>
-        <text x="248" y="247" font-size="10" font-weight="600" fill="#111110">Chat History · 2,000 tok</text>
-        <text x="248" y="263" font-size="9.2" fill="#4A4A46">Keep user rules &amp; quizzes</text>
-        <rect x="238" y="284" width="168" height="46" fill="#ECEAE3"/>
-        <line x1="238" y1="284" x2="238" y2="330" stroke="#111110" stroke-width="2.5"/>
-        <text x="248" y="303" font-size="10" font-weight="600" fill="#111110">Tool Output · 1,600 tok</text>
-        <text x="248" y="319" font-size="9.2" fill="#4A4A46">Shorten long search results</text>
-        <line x1="420" y1="261" x2="446" y2="261" stroke="#111110" stroke-width="1.4" marker-end="url(#gc-en-ink)"/>
+        <rect x="224" y="158" width="196" height="206" fill="none" stroke="#20242A" stroke-width="1"/>
+        <rect x="224" y="158" width="196" height="3" fill="#20242A"/>
+        <text x="238" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#66707B">02 / SPLIT LIMITS</text>
+        <text x="238" y="202" font-size="12" font-weight="600" fill="#20242A">Separate Token Limits</text>
+        <line x1="238" y1="214" x2="406" y2="214" stroke="#E1E4E8" stroke-width="0.8"/>
+        <rect x="238" y="228" width="168" height="46" fill="#F7F8FA"/>
+        <line x1="238" y1="228" x2="238" y2="274" stroke="#365D7B" stroke-width="2.5"/>
+        <text x="248" y="247" font-size="10" font-weight="600" fill="#20242A">Chat History · 2,000 tok</text>
+        <text x="248" y="263" font-size="9.2" fill="#414A54">Keep user rules &amp; quizzes</text>
+        <rect x="238" y="284" width="168" height="46" fill="#F7F8FA"/>
+        <line x1="238" y1="284" x2="238" y2="330" stroke="#20242A" stroke-width="2.5"/>
+        <text x="248" y="303" font-size="10" font-weight="600" fill="#20242A">Tool Output · 1,600 tok</text>
+        <text x="248" y="319" font-size="9.2" fill="#414A54">Shorten long search results</text>
+        <line x1="420" y1="261" x2="446" y2="261" stroke="#20242A" stroke-width="1.4" marker-end="url(#gc-en-ink)"/>
 
-        <rect x="450" y="158" width="190" height="206" fill="#141413"/>
-        <text x="464" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#E25845">03 / SHARED CONTEXT</text>
-        <text x="464" y="202" font-size="12" font-weight="600" fill="#F4F3EE">Same View for Both</text>
-        <line x1="464" y1="214" x2="626" y2="214" stroke="#2E2D2A" stroke-width="0.8"/>
-        <rect x="464" y="230" width="162" height="36" fill="none" stroke="#57554E" stroke-width="1"/>
-        <text x="545" y="252" text-anchor="middle" font-size="10.5" font-weight="600" fill="#F4F3EE">Planner</text>
-        <rect x="464" y="276" width="162" height="36" fill="#C83E2B"/>
-        <text x="545" y="298" text-anchor="middle" font-size="10.5" font-weight="600" fill="#F4F3EE">Answer Tool</text>
-        <text x="464" y="340" font-size="10.5" font-weight="600" fill="#F4F3EE">Pass 13 / 15 (86.7%)</text>
-        <text x="464" y="355" font-size="9" fill="#C5C2B8">Input tokens -45.7%</text>
+        <rect x="450" y="158" width="190" height="206" fill="#20242A"/>
+        <text x="464" y="182" font-size="9" font-weight="600" letter-spacing="1" fill="#7BA3C2">03 / SHARED CONTEXT</text>
+        <text x="464" y="202" font-size="12" font-weight="600" fill="#FFFFFF">Same View for Both</text>
+        <line x1="464" y1="214" x2="626" y2="214" stroke="#37404B" stroke-width="0.8"/>
+        <rect x="464" y="230" width="162" height="36" fill="none" stroke="#4A5563" stroke-width="1"/>
+        <text x="545" y="252" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">Planner</text>
+        <rect x="464" y="276" width="162" height="36" fill="#365D7B"/>
+        <text x="545" y="298" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">Answer Tool</text>
+        <text x="464" y="340" font-size="10.5" font-weight="600" fill="#FFFFFF">Pass 13 / 15 (86.7%)</text>
+        <text x="464" y="355" font-size="9" fill="#CFD6DE">Input tokens -45.7%</text>
       </svg>`,
 
       gotionRouting: `<svg class="schematic" viewBox="0 0 980 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tool routing and dual pre-execution verification gate">
         <defs>
-          <marker id="gr-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
-          <marker id="gr-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
+          <marker id="gr-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#20242A"/></marker>
+          <marker id="gr-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#365D7B"/></marker>
         </defs>
-        <text x="0" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#7C7972">STEP 1 · LIMIT TOOLS FIRST</text>
-        <line x1="0" y1="24" x2="310" y2="24" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="334" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#C83E2B">STEP 2 · PLAN &amp; 2-STEP CHECK</text>
-        <line x1="334" y1="24" x2="736" y2="24" stroke="#C83E2B" stroke-width="1.2"/>
-        <text x="760" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#111110">STEP 3 · RUN TOOLS</text>
-        <line x1="760" y1="24" x2="980" y2="24" stroke="#111110" stroke-width="1.2"/>
+        <text x="0" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#66707B">STEP 1 · LIMIT TOOLS FIRST</text>
+        <line x1="0" y1="24" x2="310" y2="24" stroke="#C8CED6" stroke-width="1"/>
+        <text x="334" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#365D7B">STEP 2 · PLAN &amp; 2-STEP CHECK</text>
+        <line x1="334" y1="24" x2="736" y2="24" stroke="#365D7B" stroke-width="1.2"/>
+        <text x="760" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#20242A">STEP 3 · RUN TOOLS</text>
+        <line x1="760" y1="24" x2="980" y2="24" stroke="#20242A" stroke-width="1.2"/>
 
-        <rect x="0" y="44" width="90" height="148" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="12" y="68" font-size="8.5" font-weight="600" fill="#7C7972">01</text>
-        <text x="12" y="90" font-size="12" font-weight="600" fill="#111110">Route</text>
-        <text x="12" y="114" font-size="9.5" fill="#4A4A46">Classify</text>
-        <text x="12" y="129" font-size="9.5" fill="#4A4A46">intent</text>
-        <line x1="90" y1="118" x2="108" y2="118" stroke="#111110" stroke-width="1.2" marker-end="url(#gr-en-ink)"/>
+        <rect x="0" y="44" width="90" height="148" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="12" y="68" font-size="8.5" font-weight="600" fill="#66707B">01</text>
+        <text x="12" y="90" font-size="12" font-weight="600" fill="#20242A">Route</text>
+        <text x="12" y="114" font-size="9.5" fill="#414A54">Classify</text>
+        <text x="12" y="129" font-size="9.5" fill="#414A54">intent</text>
+        <line x1="90" y1="118" x2="108" y2="118" stroke="#20242A" stroke-width="1.2" marker-end="url(#gr-en-ink)"/>
 
-        <rect x="110" y="44" width="94" height="148" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="122" y="68" font-size="8.5" font-weight="600" fill="#7C7972">02</text>
-        <text x="122" y="90" font-size="12" font-weight="600" fill="#111110">Policy</text>
-        <text x="122" y="114" font-size="9.5" fill="#4A4A46">Allowed</text>
-        <text x="122" y="129" font-size="9.5" fill="#4A4A46">tool scope</text>
-        <line x1="204" y1="118" x2="220" y2="118" stroke="#111110" stroke-width="1.2" marker-end="url(#gr-en-ink)"/>
+        <rect x="110" y="44" width="94" height="148" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="122" y="68" font-size="8.5" font-weight="600" fill="#66707B">02</text>
+        <text x="122" y="90" font-size="12" font-weight="600" fill="#20242A">Policy</text>
+        <text x="122" y="114" font-size="9.5" fill="#414A54">Allowed</text>
+        <text x="122" y="129" font-size="9.5" fill="#414A54">tool scope</text>
+        <line x1="204" y1="118" x2="220" y2="118" stroke="#20242A" stroke-width="1.2" marker-end="url(#gr-en-ink)"/>
 
-        <rect x="222" y="44" width="88" height="148" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
-        <text x="234" y="68" font-size="8.5" font-weight="600" fill="#7C7972">03</text>
-        <text x="234" y="90" font-size="11.5" font-weight="600" fill="#111110">Registry</text>
-        <text x="234" y="114" font-size="9.5" fill="#4A4A46">Expose</text>
-        <text x="234" y="129" font-size="9.5" fill="#4A4A46">filtered</text>
-        <text x="234" y="144" font-size="9.5" fill="#4A4A46">schemas</text>
-        <line x1="310" y1="118" x2="332" y2="118" stroke="#C83E2B" stroke-width="1.4" marker-end="url(#gr-en-red)"/>
+        <rect x="222" y="44" width="88" height="148" fill="#F7F8FA" stroke="#20242A" stroke-width="1"/>
+        <text x="234" y="68" font-size="8.5" font-weight="600" fill="#66707B">03</text>
+        <text x="234" y="90" font-size="11.5" font-weight="600" fill="#20242A">Registry</text>
+        <text x="234" y="114" font-size="9.5" fill="#414A54">Expose</text>
+        <text x="234" y="129" font-size="9.5" fill="#414A54">filtered</text>
+        <text x="234" y="144" font-size="9.5" fill="#414A54">schemas</text>
+        <line x1="310" y1="118" x2="332" y2="118" stroke="#365D7B" stroke-width="1.4" marker-end="url(#gr-en-red)"/>
 
-        <rect x="334" y="44" width="118" height="148" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="346" y="68" font-size="8.5" font-weight="600" fill="#7C7972">04</text>
-        <text x="346" y="90" font-size="12" font-weight="600" fill="#111110">Planner</text>
-        <text x="346" y="114" font-size="9.5" fill="#4A4A46">Build plan</text>
-        <text x="346" y="129" font-size="9.5" fill="#4A4A46">with filtered</text>
-        <text x="346" y="144" font-size="9.5" fill="#4A4A46">tools + ctx</text>
-        <line x1="452" y1="118" x2="472" y2="118" stroke="#C83E2B" stroke-width="1.4" marker-end="url(#gr-en-red)"/>
+        <rect x="334" y="44" width="118" height="148" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="346" y="68" font-size="8.5" font-weight="600" fill="#66707B">04</text>
+        <text x="346" y="90" font-size="12" font-weight="600" fill="#20242A">Planner</text>
+        <text x="346" y="114" font-size="9.5" fill="#414A54">Build plan</text>
+        <text x="346" y="129" font-size="9.5" fill="#414A54">with filtered</text>
+        <text x="346" y="144" font-size="9.5" fill="#414A54">tools + ctx</text>
+        <line x1="452" y1="118" x2="472" y2="118" stroke="#365D7B" stroke-width="1.4" marker-end="url(#gr-en-red)"/>
 
-        <rect x="474" y="44" width="124" height="148" fill="none" stroke="#C83E2B" stroke-width="1.2"/>
-        <rect x="474" y="44" width="124" height="3" fill="#C83E2B"/>
-        <text x="486" y="68" font-size="8.5" font-weight="600" fill="#C83E2B">05 · CODE</text>
-        <text x="486" y="90" font-size="12" font-weight="600" fill="#111110">Validator</text>
-        <text x="486" y="114" font-size="9.5" fill="#3A3936">Allow-list</text>
-        <text x="486" y="129" font-size="9.5" fill="#3A3936">Required args</text>
-        <text x="486" y="144" font-size="9.5" fill="#3A3936">Step references</text>
-        <line x1="598" y1="118" x2="616" y2="118" stroke="#C83E2B" stroke-width="1.4" marker-end="url(#gr-en-red)"/>
+        <rect x="474" y="44" width="124" height="148" fill="none" stroke="#365D7B" stroke-width="1.2"/>
+        <rect x="474" y="44" width="124" height="3" fill="#365D7B"/>
+        <text x="486" y="68" font-size="8.5" font-weight="600" fill="#365D7B">05 · CODE</text>
+        <text x="486" y="90" font-size="12" font-weight="600" fill="#20242A">Validator</text>
+        <text x="486" y="114" font-size="9.5" fill="#414A54">Allow-list</text>
+        <text x="486" y="129" font-size="9.5" fill="#414A54">Required args</text>
+        <text x="486" y="144" font-size="9.5" fill="#414A54">Step references</text>
+        <line x1="598" y1="118" x2="616" y2="118" stroke="#365D7B" stroke-width="1.4" marker-end="url(#gr-en-red)"/>
 
-        <rect x="618" y="44" width="118" height="148" fill="none" stroke="#C83E2B" stroke-width="1.2"/>
-        <rect x="618" y="44" width="118" height="3" fill="#C83E2B"/>
-        <text x="630" y="68" font-size="8.5" font-weight="600" fill="#C83E2B">06 · INTENT</text>
-        <text x="630" y="90" font-size="12" font-weight="600" fill="#111110">Critic</text>
-        <text x="630" y="114" font-size="9.5" fill="#3A3936">Verify intent</text>
-        <text x="630" y="129" font-size="9.5" fill="#3A3936">&amp; tool order</text>
-        <text x="630" y="144" font-size="9.5" fill="#3A3936">alignment</text>
-        <line x1="736" y1="118" x2="758" y2="118" stroke="#111110" stroke-width="1.4" marker-end="url(#gr-en-ink)"/>
+        <rect x="618" y="44" width="118" height="148" fill="none" stroke="#365D7B" stroke-width="1.2"/>
+        <rect x="618" y="44" width="118" height="3" fill="#365D7B"/>
+        <text x="630" y="68" font-size="8.5" font-weight="600" fill="#365D7B">06 · INTENT</text>
+        <text x="630" y="90" font-size="12" font-weight="600" fill="#20242A">Critic</text>
+        <text x="630" y="114" font-size="9.5" fill="#414A54">Verify intent</text>
+        <text x="630" y="129" font-size="9.5" fill="#414A54">&amp; tool order</text>
+        <text x="630" y="144" font-size="9.5" fill="#414A54">alignment</text>
+        <line x1="736" y1="118" x2="758" y2="118" stroke="#20242A" stroke-width="1.4" marker-end="url(#gr-en-ink)"/>
 
-        <rect x="760" y="44" width="220" height="148" fill="#141413"/>
-        <text x="776" y="68" font-size="8.5" font-weight="600" fill="#E25845">07 · VERIFIED RUN</text>
-        <text x="776" y="92" font-size="13" font-weight="600" fill="#F4F3EE">Executor → Result Validator</text>
-        <line x1="776" y1="106" x2="964" y2="106" stroke="#2E2D2A" stroke-width="0.8"/>
-        <text x="776" y="128" font-size="10" fill="#C5C2B8">• Invoke tools only after both pass</text>
-        <text x="776" y="148" font-size="10" fill="#C5C2B8">• Validate output before replying</text>
+        <rect x="760" y="44" width="220" height="148" fill="#20242A"/>
+        <text x="776" y="68" font-size="8.5" font-weight="600" fill="#7BA3C2">07 · VERIFIED RUN</text>
+        <text x="776" y="92" font-size="13" font-weight="600" fill="#FFFFFF">Executor → Result Validator</text>
+        <line x1="776" y1="106" x2="964" y2="106" stroke="#37404B" stroke-width="0.8"/>
+        <text x="776" y="128" font-size="10" fill="#CFD6DE">• Invoke tools only after both pass</text>
+        <text x="776" y="148" font-size="10" fill="#CFD6DE">• Validate output before replying</text>
 
-        <line x1="474" y1="214" x2="736" y2="214" stroke="#C83E2B" stroke-width="0.9"/>
-        <text x="605" y="232" text-anchor="middle" font-size="9.5" font-weight="600" fill="#C83E2B">Blocks tool execution if either gate fails</text>
+        <line x1="474" y1="214" x2="736" y2="214" stroke="#365D7B" stroke-width="0.9"/>
+        <text x="605" y="232" text-anchor="middle" font-size="9.5" font-weight="600" fill="#365D7B">Blocks tool execution if either gate fails</text>
       </svg>`,
 
       folioContract: `<svg class="schematic" viewBox="0 0 640 206" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PDF and image unified page token contract diagram">
         <defs>
-          <marker id="fc-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
-          <marker id="fc-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
+          <marker id="fc-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#20242A"/></marker>
+          <marker id="fc-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#365D7B"/></marker>
         </defs>
-        <rect x="0" y="18" width="148" height="68" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="14" y="42" font-size="11.5" font-weight="600" fill="#111110">PDF Document</text>
-        <text x="14" y="61" font-size="9.5" fill="#7C7972">pdfplumber text &amp; coords</text>
-        <rect x="0" y="114" width="148" height="68" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="14" y="138" font-size="11.5" font-weight="600" fill="#111110">Image Document</text>
-        <text x="14" y="157" font-size="9.5" fill="#7C7972">EasyOCR text &amp; bbox</text>
+        <rect x="0" y="18" width="148" height="68" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="14" y="42" font-size="11.5" font-weight="600" fill="#20242A">PDF Document</text>
+        <text x="14" y="61" font-size="9.5" fill="#66707B">pdfplumber text &amp; coords</text>
+        <rect x="0" y="114" width="148" height="68" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="14" y="138" font-size="11.5" font-weight="600" fill="#20242A">Image Document</text>
+        <text x="14" y="157" font-size="9.5" fill="#66707B">EasyOCR text &amp; bbox</text>
 
-        <path d="M 148 52 L 178 52 L 178 100 L 208 100" fill="none" stroke="#C83E2B" stroke-width="1.3" marker-end="url(#fc-en-red)"/>
-        <path d="M 148 148 L 178 148 L 178 100" fill="none" stroke="#C83E2B" stroke-width="1.3"/>
+        <path d="M 148 52 L 178 52 L 178 100 L 208 100" fill="none" stroke="#365D7B" stroke-width="1.3" marker-end="url(#fc-en-red)"/>
+        <path d="M 148 148 L 178 148 L 178 100" fill="none" stroke="#365D7B" stroke-width="1.3"/>
 
-        <rect x="212" y="28" width="194" height="144" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
-        <rect x="212" y="28" width="194" height="3" fill="#C83E2B"/>
-        <text x="226" y="54" font-size="8.5" font-weight="600" letter-spacing="1" fill="#C83E2B">SHARED FORMAT</text>
-        <text x="226" y="78" font-size="12.5" font-weight="600" fill="#111110">Common Page Tokens</text>
-        <line x1="226" y1="92" x2="392" y2="92" stroke="#B5B1A8" stroke-width="0.8"/>
-        <text x="226" y="114" font-size="10" font-weight="600" fill="#111110">page · text · bbox</text>
-        <text x="226" y="134" font-size="9.5" fill="#4A4A46">One format for all files</text>
-        <line x1="406" y1="100" x2="438" y2="100" stroke="#111110" stroke-width="1.4" marker-end="url(#fc-en-ink)"/>
+        <rect x="212" y="28" width="194" height="144" fill="#F7F8FA" stroke="#20242A" stroke-width="1"/>
+        <rect x="212" y="28" width="194" height="3" fill="#365D7B"/>
+        <text x="226" y="54" font-size="8.5" font-weight="600" letter-spacing="1" fill="#365D7B">SHARED FORMAT</text>
+        <text x="226" y="78" font-size="12.5" font-weight="600" fill="#20242A">Common Page Tokens</text>
+        <line x1="226" y1="92" x2="392" y2="92" stroke="#C8CED6" stroke-width="0.8"/>
+        <text x="226" y="114" font-size="10" font-weight="600" fill="#20242A">page · text · bbox</text>
+        <text x="226" y="134" font-size="9.5" fill="#414A54">One format for all files</text>
+        <line x1="406" y1="100" x2="438" y2="100" stroke="#20242A" stroke-width="1.4" marker-end="url(#fc-en-ink)"/>
 
-        <rect x="442" y="28" width="198" height="144" fill="#141413"/>
-        <text x="456" y="54" font-size="8.5" font-weight="600" letter-spacing="1" fill="#E25845">GROUP BLOCKS</text>
-        <text x="456" y="78" font-size="12.5" font-weight="600" fill="#F4F3EE">_tokens_to_blocks</text>
-        <line x1="456" y1="92" x2="626" y2="92" stroke="#2E2D2A" stroke-width="0.8"/>
-        <text x="456" y="114" font-size="9.8" fill="#C5C2B8">Merge adjacent bboxes</text>
-        <text x="456" y="134" font-size="9.8" font-weight="600" fill="#F4F3EE">→ Pydantic analysis flow</text>
+        <rect x="442" y="28" width="198" height="144" fill="#20242A"/>
+        <text x="456" y="54" font-size="8.5" font-weight="600" letter-spacing="1" fill="#7BA3C2">GROUP BLOCKS</text>
+        <text x="456" y="78" font-size="12.5" font-weight="600" fill="#FFFFFF">_tokens_to_blocks</text>
+        <line x1="456" y1="92" x2="626" y2="92" stroke="#37404B" stroke-width="0.8"/>
+        <text x="456" y="114" font-size="9.8" fill="#CFD6DE">Merge adjacent bboxes</text>
+        <text x="456" y="134" font-size="9.8" font-weight="600" fill="#FFFFFF">→ Pydantic analysis flow</text>
       </svg>`,
 
       folioParallel: `<svg class="schematic" viewBox="0 0 980 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sequential core followed by 3 parallel worker threads DAG">
         <defs>
-          <marker id="fp-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
-          <marker id="fp-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
+          <marker id="fp-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#365D7B"/></marker>
+          <marker id="fp-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#20242A"/></marker>
         </defs>
-        <text x="0" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#7C7972">STEP 1 · RUN IN ORDER</text>
-        <line x1="0" y1="24" x2="250" y2="24" stroke="#B5B1A8" stroke-width="1"/>
-        <text x="314" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#C83E2B">STEP 2 · RUN 3 TASKS IN PARALLEL</text>
-        <line x1="314" y1="24" x2="684" y2="24" stroke="#C83E2B" stroke-width="1.2"/>
-        <text x="748" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#111110">STEP 3 · MERGE RESULTS</text>
-        <line x1="748" y1="24" x2="980" y2="24" stroke="#111110" stroke-width="1.2"/>
+        <text x="0" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#66707B">STEP 1 · RUN IN ORDER</text>
+        <line x1="0" y1="24" x2="250" y2="24" stroke="#C8CED6" stroke-width="1"/>
+        <text x="314" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#365D7B">STEP 2 · RUN 3 TASKS IN PARALLEL</text>
+        <line x1="314" y1="24" x2="684" y2="24" stroke="#365D7B" stroke-width="1.2"/>
+        <text x="748" y="16" font-size="9" font-weight="600" letter-spacing="1" fill="#20242A">STEP 3 · MERGE RESULTS</text>
+        <line x1="748" y1="24" x2="980" y2="24" stroke="#20242A" stroke-width="1.2"/>
 
-        <rect x="0" y="76" width="112" height="108" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="14" y="104" font-size="8.5" font-weight="600" fill="#7C7972">INPUT</text>
-        <text x="14" y="128" font-size="11.5" font-weight="600" fill="#111110">Structured</text>
-        <text x="14" y="145" font-size="11.5" font-weight="600" fill="#111110">Portfolio</text>
-        <line x1="112" y1="130" x2="136" y2="130" stroke="#111110" stroke-width="1.2" marker-end="url(#fp-en-ink)"/>
+        <rect x="0" y="76" width="112" height="108" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="14" y="104" font-size="8.5" font-weight="600" fill="#66707B">INPUT</text>
+        <text x="14" y="128" font-size="11.5" font-weight="600" fill="#20242A">Structured</text>
+        <text x="14" y="145" font-size="11.5" font-weight="600" fill="#20242A">Portfolio</text>
+        <line x1="112" y1="130" x2="136" y2="130" stroke="#20242A" stroke-width="1.2" marker-end="url(#fp-en-ink)"/>
 
-        <rect x="138" y="76" width="112" height="108" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
-        <text x="152" y="104" font-size="8.5" font-weight="600" fill="#C83E2B">CORE</text>
-        <text x="152" y="128" font-size="11.5" font-weight="600" fill="#111110">Core Pass</text>
-        <text x="152" y="146" font-size="9.2" fill="#4A4A46">Core Analysis</text>
+        <rect x="138" y="76" width="112" height="108" fill="#F7F8FA" stroke="#20242A" stroke-width="1"/>
+        <text x="152" y="104" font-size="8.5" font-weight="600" fill="#365D7B">CORE</text>
+        <text x="152" y="128" font-size="11.5" font-weight="600" fill="#20242A">Core Pass</text>
+        <text x="152" y="146" font-size="9.2" fill="#414A54">Core Analysis</text>
 
-        <path d="M 250 130 L 284 130 L 284 64 L 312 64" fill="none" stroke="#C83E2B" stroke-width="1.3" marker-end="url(#fp-en-red)"/>
-        <line x1="250" y1="130" x2="312" y2="130" stroke="#C83E2B" stroke-width="1.3" marker-end="url(#fp-en-red)"/>
-        <path d="M 250 130 L 284 130 L 284 196 L 312 196" fill="none" stroke="#C83E2B" stroke-width="1.3" marker-end="url(#fp-en-red)"/>
+        <path d="M 250 130 L 284 130 L 284 64 L 312 64" fill="none" stroke="#365D7B" stroke-width="1.3" marker-end="url(#fp-en-red)"/>
+        <line x1="250" y1="130" x2="312" y2="130" stroke="#365D7B" stroke-width="1.3" marker-end="url(#fp-en-red)"/>
+        <path d="M 250 130 L 284 130 L 284 196 L 312 196" fill="none" stroke="#365D7B" stroke-width="1.3" marker-end="url(#fp-en-red)"/>
 
-        <rect x="314" y="38" width="370" height="52" fill="none" stroke="#111110" stroke-width="1"/>
-        <rect x="314" y="38" width="4" height="52" fill="#C83E2B"/>
-        <text x="330" y="61" font-size="11.5" font-weight="600" fill="#111110">Worker 01 · Company Fit</text>
-        <text x="670" y="61" text-anchor="end" font-size="9.5" fill="#7C7972">recommended_companies</text>
-        <text x="330" y="78" font-size="9" fill="#4A4A46">Reads shared blocks + core pass (independent)</text>
+        <rect x="314" y="38" width="370" height="52" fill="none" stroke="#20242A" stroke-width="1"/>
+        <rect x="314" y="38" width="4" height="52" fill="#365D7B"/>
+        <text x="330" y="61" font-size="11.5" font-weight="600" fill="#20242A">Worker 01 · Company Fit</text>
+        <text x="670" y="61" text-anchor="end" font-size="9.5" fill="#66707B">recommended_companies</text>
+        <text x="330" y="78" font-size="9" fill="#414A54">Reads shared blocks + core pass (independent)</text>
 
-        <rect x="314" y="104" width="370" height="52" fill="none" stroke="#111110" stroke-width="1"/>
-        <rect x="314" y="104" width="4" height="52" fill="#C83E2B"/>
-        <text x="330" y="127" font-size="11.5" font-weight="600" fill="#111110">Worker 02 · Portfolio Review</text>
-        <text x="670" y="127" text-anchor="end" font-size="9.5" fill="#7C7972">portfolio_review</text>
-        <text x="330" y="144" font-size="9" fill="#4A4A46">Reads shared blocks + core pass (independent)</text>
+        <rect x="314" y="104" width="370" height="52" fill="none" stroke="#20242A" stroke-width="1"/>
+        <rect x="314" y="104" width="4" height="52" fill="#365D7B"/>
+        <text x="330" y="127" font-size="11.5" font-weight="600" fill="#20242A">Worker 02 · Portfolio Review</text>
+        <text x="670" y="127" text-anchor="end" font-size="9.5" fill="#66707B">portfolio_review</text>
+        <text x="330" y="144" font-size="9" fill="#414A54">Reads shared blocks + core pass (independent)</text>
 
-        <rect x="314" y="170" width="370" height="52" fill="none" stroke="#111110" stroke-width="1"/>
-        <rect x="314" y="170" width="4" height="52" fill="#C83E2B"/>
-        <text x="330" y="193" font-size="11.5" font-weight="600" fill="#111110">Worker 03 · Growth Roadmap</text>
-        <text x="670" y="193" text-anchor="end" font-size="9.5" fill="#7C7972">roadmap</text>
-        <text x="330" y="210" font-size="9" fill="#4A4A46">Reads shared blocks + core pass (independent)</text>
+        <rect x="314" y="170" width="370" height="52" fill="none" stroke="#20242A" stroke-width="1"/>
+        <rect x="314" y="170" width="4" height="52" fill="#365D7B"/>
+        <text x="330" y="193" font-size="11.5" font-weight="600" fill="#20242A">Worker 03 · Growth Roadmap</text>
+        <text x="670" y="193" text-anchor="end" font-size="9.5" fill="#66707B">roadmap</text>
+        <text x="330" y="210" font-size="9" fill="#414A54">Reads shared blocks + core pass (independent)</text>
 
-        <path d="M 684 64 L 716 64 L 716 130 L 746 130" fill="none" stroke="#111110" stroke-width="1.3" marker-end="url(#fp-en-ink)"/>
-        <line x1="684" y1="130" x2="746" y2="130" stroke="#111110" stroke-width="1.3" marker-end="url(#fp-en-ink)"/>
-        <path d="M 684 196 L 716 196 L 716 130" fill="none" stroke="#111110" stroke-width="1.3"/>
+        <path d="M 684 64 L 716 64 L 716 130 L 746 130" fill="none" stroke="#20242A" stroke-width="1.3" marker-end="url(#fp-en-ink)"/>
+        <line x1="684" y1="130" x2="746" y2="130" stroke="#20242A" stroke-width="1.3" marker-end="url(#fp-en-ink)"/>
+        <path d="M 684 196 L 716 196 L 716 130" fill="none" stroke="#20242A" stroke-width="1.3"/>
 
-        <rect x="748" y="68" width="232" height="124" fill="#141413"/>
-        <text x="766" y="94" font-size="8.5" font-weight="600" letter-spacing="1" fill="#E25845">WAIT FOR ALL 3</text>
-        <text x="766" y="120" font-size="15" font-weight="600" fill="#F4F3EE">consulting</text>
-        <line x1="766" y1="134" x2="962" y2="134" stroke="#2E2D2A" stroke-width="0.8"/>
-        <text x="766" y="156" font-size="9.5" fill="#C5C2B8">Merges core + 3 detail outputs</text>
-        <text x="766" y="174" font-size="9.5" fill="#827F77">Single Pydantic response</text>
+        <rect x="748" y="68" width="232" height="124" fill="#20242A"/>
+        <text x="766" y="94" font-size="8.5" font-weight="600" letter-spacing="1" fill="#7BA3C2">WAIT FOR ALL 3</text>
+        <text x="766" y="120" font-size="15" font-weight="600" fill="#FFFFFF">consulting</text>
+        <line x1="766" y1="134" x2="962" y2="134" stroke="#37404B" stroke-width="0.8"/>
+        <text x="766" y="156" font-size="9.5" fill="#CFD6DE">Merges core + 3 detail outputs</text>
+        <text x="766" y="174" font-size="9.5" fill="#9AA5B1">Single Pydantic response</text>
       </svg>`,
 
       chigoSignal: `<svg class="schematic" viewBox="0 0 640 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="chi-go VAD, Whisper, conditional retry, and confirmation boundary diagram">
         <defs>
-          <marker id="cs-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111110"/></marker>
-          <marker id="cs-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C83E2B"/></marker>
+          <marker id="cs-en-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#20242A"/></marker>
+          <marker id="cs-en-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#365D7B"/></marker>
         </defs>
-        <rect x="0" y="16" width="186" height="106" fill="none" stroke="#111110" stroke-width="1"/>
-        <text x="14" y="38" font-size="8.5" font-weight="600" letter-spacing="1" fill="#7C7972">01 / PREPROCESS</text>
-        <text x="14" y="60" font-size="12" font-weight="600" fill="#111110">Silero VAD + Mel</text>
-        <text x="14" y="82" font-size="9.5" fill="#4A4A46">Strip silence frames</text>
-        <text x="14" y="98" font-size="9.5" fill="#4A4A46">Extract Mel features</text>
-        <line x1="186" y1="69" x2="222" y2="69" stroke="#111110" stroke-width="1.3" marker-end="url(#cs-en-ink)"/>
+        <rect x="0" y="16" width="186" height="106" fill="none" stroke="#20242A" stroke-width="1"/>
+        <text x="14" y="38" font-size="8.5" font-weight="600" letter-spacing="1" fill="#66707B">01 / PREPROCESS</text>
+        <text x="14" y="60" font-size="12" font-weight="600" fill="#20242A">Silero VAD + Mel</text>
+        <text x="14" y="82" font-size="9.5" fill="#414A54">Strip silence frames</text>
+        <text x="14" y="98" font-size="9.5" fill="#414A54">Extract Mel features</text>
+        <line x1="186" y1="69" x2="222" y2="69" stroke="#20242A" stroke-width="1.3" marker-end="url(#cs-en-ink)"/>
 
-        <rect x="226" y="16" width="194" height="106" fill="#ECEAE3" stroke="#111110" stroke-width="1"/>
-        <rect x="226" y="16" width="194" height="3" fill="#C83E2B"/>
-        <text x="240" y="38" font-size="8.5" font-weight="600" letter-spacing="1" fill="#C83E2B">02 / FIRST PASS</text>
-        <text x="240" y="60" font-size="12" font-weight="600" fill="#111110">Encoder → Decoder</text>
-        <text x="240" y="82" font-size="9.5" fill="#3A3936">Encode acoustics</text>
-        <text x="240" y="98" font-size="9.5" fill="#3A3936">Generate pass-1 transcript</text>
-        <line x1="420" y1="69" x2="456" y2="69" stroke="#111110" stroke-width="1.3" marker-end="url(#cs-en-ink)"/>
+        <rect x="226" y="16" width="194" height="106" fill="#F7F8FA" stroke="#20242A" stroke-width="1"/>
+        <rect x="226" y="16" width="194" height="3" fill="#365D7B"/>
+        <text x="240" y="38" font-size="8.5" font-weight="600" letter-spacing="1" fill="#365D7B">02 / FIRST PASS</text>
+        <text x="240" y="60" font-size="12" font-weight="600" fill="#20242A">Encoder → Decoder</text>
+        <text x="240" y="82" font-size="9.5" fill="#414A54">Encode acoustics</text>
+        <text x="240" y="98" font-size="9.5" fill="#414A54">Generate pass-1 transcript</text>
+        <line x1="420" y1="69" x2="456" y2="69" stroke="#20242A" stroke-width="1.3" marker-end="url(#cs-en-ink)"/>
 
-        <rect x="460" y="16" width="180" height="106" fill="none" stroke="#111110" stroke-width="1.2"/>
-        <text x="474" y="38" font-size="8.5" font-weight="600" letter-spacing="1" fill="#7C7972">CHECK</text>
-        <text x="474" y="60" font-size="12" font-weight="600" fill="#111110">Command Match?</text>
-        <line x1="474" y1="74" x2="626" y2="74" stroke="#D6D3CB" stroke-width="0.8"/>
-        <text x="474" y="96" font-size="9.5" fill="#4A4A46">Retry once only on miss</text>
+        <rect x="460" y="16" width="180" height="106" fill="none" stroke="#20242A" stroke-width="1.2"/>
+        <text x="474" y="38" font-size="8.5" font-weight="600" letter-spacing="1" fill="#66707B">CHECK</text>
+        <text x="474" y="60" font-size="12" font-weight="600" fill="#20242A">Command Match?</text>
+        <line x1="474" y1="74" x2="626" y2="74" stroke="#E1E4E8" stroke-width="0.8"/>
+        <text x="474" y="96" font-size="9.5" fill="#414A54">Retry once only on miss</text>
 
-        <path d="M 550 122 L 550 182 L 424 182" fill="none" stroke="#C83E2B" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#cs-en-red)"/>
-        <text x="540" y="156" text-anchor="end" font-size="9" font-weight="600" fill="#C83E2B">Branch once on miss</text>
+        <path d="M 550 122 L 550 182 L 424 182" fill="none" stroke="#365D7B" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#cs-en-red)"/>
+        <text x="540" y="156" text-anchor="end" font-size="9" font-weight="600" fill="#365D7B">Branch once on miss</text>
 
-        <rect x="0" y="150" width="420" height="72" fill="none" stroke="#C83E2B" stroke-width="1.2"/>
-        <rect x="0" y="150" width="4" height="72" fill="#C83E2B"/>
-        <text x="16" y="172" font-size="8.8" font-weight="600" letter-spacing="1" fill="#C83E2B">CONDITIONAL RETRY — KOREAN NUMERAL PROMPT</text>
-        <text x="16" y="192" font-size="10.5" font-weight="600" fill="#111110">Reuse in-request Encoder output → Re-run Decoder only</text>
-        <text x="16" y="209" font-size="9.2" fill="#4A4A46">Skips duplicate encoding: 31/37 intact · CPU p95 -35.1%</text>
+        <rect x="0" y="150" width="420" height="72" fill="none" stroke="#365D7B" stroke-width="1.2"/>
+        <rect x="0" y="150" width="4" height="72" fill="#365D7B"/>
+        <text x="16" y="172" font-size="8.8" font-weight="600" letter-spacing="1" fill="#365D7B">CONDITIONAL RETRY — KOREAN NUMERAL PROMPT</text>
+        <text x="16" y="192" font-size="10.5" font-weight="600" fill="#20242A">Reuse in-request Encoder output → Re-run Decoder only</text>
+        <text x="16" y="209" font-size="9.2" fill="#414A54">Skips duplicate encoding: 31/37 intact · CPU p95 -35.1%</text>
 
-        <line x1="320" y1="222" x2="320" y2="258" stroke="#111110" stroke-width="1.4" marker-end="url(#cs-en-ink)"/>
+        <line x1="320" y1="222" x2="320" y2="258" stroke="#20242A" stroke-width="1.4" marker-end="url(#cs-en-ink)"/>
 
-        <rect x="0" y="262" width="640" height="98" fill="#141413"/>
-        <text x="18" y="286" font-size="8.5" font-weight="600" letter-spacing="1" fill="#E25845">03 / SAFETY STEP — USER CONFIRMATION</text>
-        <line x1="18" y1="296" x2="622" y2="296" stroke="#2E2D2A" stroke-width="0.8"/>
-        <text x="18" y="320" font-size="10.8" font-weight="600" fill="#F4F3EE">Validate allowed commands + keep audit trail</text>
-        <text x="18" y="338" font-size="9.2" fill="#C5C2B8">Preserve raw transcript &amp; pronunciation correction log</text>
-        <line x1="316" y1="306" x2="316" y2="346" stroke="#2E2D2A" stroke-width="1"/>
-        <text x="336" y="320" font-size="10.8" font-weight="600" fill="#E25845">Return candidate → User confirms</text>
-        <text x="336" y="338" font-size="9.2" fill="#C5C2B8">Final scorecard commit stays in the app layer</text>
+        <rect x="0" y="262" width="640" height="98" fill="#20242A"/>
+        <text x="18" y="286" font-size="8.5" font-weight="600" letter-spacing="1" fill="#7BA3C2">03 / SAFETY STEP — USER CONFIRMATION</text>
+        <line x1="18" y1="296" x2="622" y2="296" stroke="#37404B" stroke-width="0.8"/>
+        <text x="18" y="320" font-size="10.8" font-weight="600" fill="#FFFFFF">Validate allowed commands + keep audit trail</text>
+        <text x="18" y="338" font-size="9.2" fill="#CFD6DE">Preserve raw transcript &amp; pronunciation correction log</text>
+        <line x1="316" y1="306" x2="316" y2="346" stroke="#37404B" stroke-width="1"/>
+        <text x="336" y="320" font-size="10.8" font-weight="600" fill="#7BA3C2">Return candidate → User confirms</text>
+        <text x="336" y="338" font-size="9.2" fill="#CFD6DE">Final scorecard commit stays in the app layer</text>
       </svg>`
     }
   };
@@ -554,70 +554,215 @@
   /* ==================== CONTENT STORE (KO & EN) ==================== */
   const content = {
     ko: {
-      brand: 'PORTFOLIO 2026',
-      nav: { index: '목록', stack: '기술 스택', contact: '연락처' },
-      back: '← 목록으로',
+      brandMain: '장준민',
+      brandSub: '· Junmin Jang',
+      nav: {
+        opensource: '오픈소스',
+        projects: '프로젝트',
+        strengths: '강점',
+        activities: '수상 · 활동',
+        education: '학력',
+        skills: '기술',
+        contact: '연락처'
+      },
+      back: '← 포트폴리오로 돌아가기',
       pagerPrev: '이전 프로젝트',
       pagerNext: '다음 프로젝트',
       pagerIndex: '전체 목록',
-      footerLeft: '장준민 · AI 엔지니어링 포트폴리오 (2026)',
-      footerRight: 'AI 시스템 · 에이전트 · 음성',
-      metaDescription: '장준민의 AI 엔지니어링 포트폴리오. Gotion Agent 문맥 제어, Folio 문서 정규화·병렬 파이프라인, chi-go 음성 추론 최적화 사례를 담았습니다.',
+      footerLeft: '장준민 · Junmin Jang · 대한민국',
+      footerRight: '마지막 업데이트 · 2026-12-23',
+      metaDescription: '장준민의 AI 엔지니어링 포트폴리오. MLX·Haystack·LangChain Docs 오픈소스 기여와 Gotion Agent, chi-go, Folio 프로젝트 및 수상·활동을 담았습니다.',
       docTitleHome: '장준민 — AI 엔지니어링 포트폴리오',
-      cover: {
-        reg: '주요 엔지니어링 사례 · 01—03',
-        wordmark: 'portfolio',
-        statement: '문제를 정확히 정의하고, 안정적으로 운영되며<br>성능과 신뢰를 검증할 수 있는 실전형 AI 시스템을 만듭니다.',
-        authorName: '장준민',
-        authorEn: 'AI 엔지니어 · 백엔드 & 모델 추론',
-        contacts: [
-          { label: 'wkdwnsals0413@gmail.com', href: 'mailto:wkdwnsals0413@gmail.com', ext: false },
-          { label: 'github.com/wkd09', href: 'https://github.com/wkd09', ext: true },
-          { label: 'linkedin.com/in/junmin09', href: 'https://www.linkedin.com/in/junmin09/', ext: true }
+      hero: {
+        eyebrow: 'AI 엔지니어 · 대한민국',
+        name: '장준민',
+        subname: 'Junmin Jang',
+        role: '경북소프트웨어마이스터고등학교 · 인공지능 전공 (2025–2028)',
+        focus: 'LLM 에이전트 · 음성 추론 · 백엔드 시스템 · 오픈소스',
+        bio: '문제를 정확히 정의하고, 안정적으로 운영되며 성능과 신뢰를 검증할 수 있는 실전형 AI 시스템을 만듭니다.<br>문제가 생기면 원인을 끝까지 추적하고, 다른 사람이 검증할 수 있도록 회귀 테스트와 측정 기록을 남깁니다.',
+        chips: [
+          { label: 'junminn.j@gmail.com', href: 'mailto:junminn.j@gmail.com', ext: false, primary: true },
+          { label: 'GitHub ↗', href: 'https://github.com/wkd09', ext: true, primary: false },
+          { label: 'LinkedIn ↗', href: 'https://www.linkedin.com/in/junmin09/', ext: true, primary: false },
+          { label: 'Gotion 평가 기록 ↗', href: './evidence/gotion-context-eval.html', ext: false, primary: false }
+        ],
+        ledgerHead: '주요 성과',
+        ledgerMore: '오픈소스 PR 전체 보기 →',
+        ledgerMoreHref: '#opensource',
+        highlights: [
+          { val: '-62%', lbl: 'MLX', title: 'Apple MLX PR #5045 병합', meta: 'BatchNorm 평가 경로 불필요 그래프 생략 · M4 측정', href: 'https://github.com/ml-explore/mlx/pull/5045', ext: true },
+          { val: '13/15', lbl: 'Gotion', title: 'Gotion Agent 문맥 관리 개선', meta: '답변 충족 53.3% → 86.7% · 입력 토큰 -45.7%', href: './generated-page.html#project-gotion', ext: false },
+          { val: '-35.1%', lbl: 'chi-go', title: 'chi-go Whisper CPU 추론 최적화', meta: 'Encoder 캐시로 p95 4,069 → 2,640 ms · 31/37 유지', href: './generated-page.html#project-chigo', ext: false }
         ]
       },
-      index: {
-        topLeft: '02 / 프로젝트 목록', topCenter: '장준민', topRight: '전체 요약',
-        title: '프로젝트 목록',
-        intro: '문제를 가설과 지표로 나눠 검증하고, 실험으로 근거가 확인된 구조만 서비스에 남깁니다.<br>세 프로젝트 모두 <strong>입력 정규화 · 추론 효율 · 실행 전 검증</strong>이라는 같은 기준으로 설계했습니다.',
-        cta: '자세히 보기 ↗',
-        stackStrip: 'Python · FastAPI · Pydantic · LangGraph · Whisper · CTranslate2 · PostgreSQL / pgvector'
+      strengths: {
+        title: '일하는 방식',
+        items: [
+          ['근본 원인 추적과 회귀 테스트', '겉으로 보이는 증상을 임시로 가리기보다 버그가 난 정확한 지점을 코드에서 찾고, 다시 깨지지 않도록 회귀 테스트를 남깁니다.'],
+          ['한 번에 하나씩 바꿔 측정하기', '문맥 선택(Gotion)과 Encoder 캐시(chi-go)처럼 비교 변수를 하나로 고정해 정확도·토큰·지연시간의 변화를 근거로 판단합니다.'],
+          ['입출력 경계와 실행 전 안전장치', '공통 페이지 토큰(Folio), 허용 도구 필터링·2단계 검증(Gotion), 사용자 확인 단계(chi-go)로 오류가 다음 단계로 번지지 않게 막습니다.'],
+          ['안 되는 최적화는 과감히 기각', '재학습 없는 Whisper 구조 축소처럼 정확도가 무너지는 시도는 서비스에서 빼고, 실패 수치와 기각 이유를 함께 기록합니다.']
+        ]
       },
-      colophon: {
-        topLeft: '03 / 원칙 · 스택 · 연락처', topCenter: '장준민', topRight: '기술 및 근거',
-        kicker: '엔지니어링 원칙',
-        heading: '측정할 수 있는<br>AI 시스템을 만듭니다.',
-        lead: '모델 호출 자체보다 입력 정리, 문맥 제어, 실행 전 검사, 속도 측정처럼 시스템이 흔들리기 쉬운 경계에 집중합니다.',
-        principles: [
-          ['01 — 한 가지 변수만 바꿔 비교하기', '문맥 선택(Gotion)과 Encoder 캐시(chi-go) 모두 변수를 하나로 고정해 정확도·토큰·지연의 변화를 수치로 확인했습니다. 표본과 실행 조건의 한계도 결과와 함께 적습니다.'],
-          ['02 — 입력과 출력을 명확한 형식으로 나누기', 'PDF/이미지 공통 토큰(Folio), 허용 도구 필터링(Gotion), 확인 후보 반환(chi-go)처럼 오류가 다음 단계로 번지지 않도록 책임을 분명한 형식으로 나눕니다.'],
-          ['03 — 실패한 실험과 기각 이유 남기기', 'Whisper 구조 축소처럼 정확도가 무너지는 최적화는 서비스에 넣지 않습니다. 실패한 실험과 기각 이유를 남겨 이후 판단이 흔들리지 않게 합니다.']
+      opensource: {
+        title: '오픈소스 기여',
+        sub: '직접 사용하는 AI 프레임워크의 버그와 느린 경로를 고치고, 테스트와 벤치마크 기록을 남겨 4건의 PR이 병합되었습니다.',
+        linkText: 'GitHub ↗ github.com/wkd09',
+        linkHref: 'https://github.com/wkd09',
+        cta: 'PR 보기 ↗',
+        detailLabel: '검증 내용 · 메모',
+        items: [
+          {
+            repo: 'MLX',
+            pr: 'PR #5045',
+            status: 'Merged',
+            href: 'https://github.com/ml-explore/mlx/pull/5045',
+            title: 'BatchNorm 평가 경로의 불필요한 그래프 생성 생략',
+            desc: '배치 통계 계산을 실제로 사용하는 분기 안으로 옮겨, running statistics를 쓰는 BatchNorm 평가 시 불필요한 그래프 생성을 건너뛰었습니다.',
+            metrics: '<strong>그래프 생성 -62.1–62.8%</strong> · 동기화 포함 forward 지연 <strong>-2.2–2.9%</strong> (Apple M4, 3회 단일 forward 중앙값)',
+            bullets: [
+              '평가 모드에서 쓰지 않는 배치 통계 연산이 계산 그래프에 포함되지 않도록 분기 구조를 수정했습니다.',
+              '해당 경로의 동작을 보장하는 회귀 테스트를 추가해 PR과 함께 제출했습니다.'
+            ]
+          },
+          {
+            repo: 'Haystack',
+            pr: 'PR #13721',
+            status: 'Merged',
+            href: 'https://github.com/deepset-ai/haystack/pull/13721',
+            title: 'RecursiveDocumentSplitter 한글·이모지 깨짐 및 오프셋 수정',
+            desc: '토큰 바이트에서 UTF-8 문자 시작 위치를 계산해 원본 텍스트를 정확히 자르도록 고쳐 다바이트 문자 깨짐을 해결했습니다.',
+            metrics: '<strong>한글 · 이모지 · chunk overlap</strong> 회귀 테스트 추가 · 리뷰 피드백 반영',
+            bullets: [
+              '기존 바이트 경계 처리에서 발생하던 한글·이모지 문자 깨짐과 잘못된 offset 문제를 재현·수정했습니다.',
+              '메인테이너 리뷰 의견을 반영해 엣지 케이스 회귀 테스트를 보완한 뒤 병합되었습니다.'
+            ]
+          },
+          {
+            repo: 'Haystack',
+            pr: 'PR #14052',
+            status: 'Merged',
+            href: 'https://github.com/deepset-ai/haystack/pull/14052',
+            title: 'MarkdownHeaderSplitter 주석 내 제목(#) 오인식 수정',
+            desc: 'HTML 주석과 코드 블록을 문서 순서대로 스캔해 HTML 주석 안의 제목을 실제 헤더 메타데이터로 잘못 읽지 않도록 고쳤습니다.',
+            metrics: '<strong>133 / 133 pytest 통과</strong> · 문서 및 릴리즈 노트 업데이트',
+            bullets: [
+              'HTML 주석 블록과 fenced code block을 문서 순서대로 추적해 주석 내부 헤더를 건너뛰게 했습니다.',
+              '주석·코드 블록 회귀 테스트 케이스를 추가하고 관련 문서와 릴리즈 노트를 함께 수정했습니다.'
+            ]
+          },
+          {
+            repo: 'LangChain Docs',
+            pr: 'PR #8352',
+            status: 'Merged',
+            href: 'https://github.com/langchain-ai/docs/pull/8352',
+            title: 'Python 문서 로더 가이드에 DuckDBLoader 추가',
+            desc: 'Python 문서 로더 가이드에 DuckDBLoader 사용법, 지원 종료 상태, 원본 링크를 정리해 공식 문서에 반영했습니다.',
+            metrics: '<strong>2개 쿼리 행 문서 분리</strong> 동작 검증 완료 · 공식 문서 병합',
+            bullets: [
+              '지원 종료된 상태를 명확히 안내하고 원본 소스 링크를 연결해 사용자 혼란을 줄였습니다.',
+              '쿼리 결과 2행이 각각 독립된 텍스트와 메타데이터 문서로 나뉘는 동작을 직접 확인했습니다.'
+            ]
+          }
+        ]
+      },
+      projectsSection: {
+        title: '프로젝트',
+        sub: '카드를 누르거나 “설계 상세 · 한계 보기”를 펼치면 핵심 내용을 바로 볼 수 있고, “케이스 스터디 →”에서 전체 도식과 벤치마크를 확인할 수 있습니다.',
+        detailLabel: '설계 상세 · 한계 보기',
+        openCaseStudy: '케이스 스터디 →'
+      },
+      activities: {
+        title: '수상 · 활동',
+        sub: '전시 데모, 해커톤, 수상 내역과 해외 연수 프로그램을 정리했습니다.',
+        foldLabel: '수상 6건 전체 및 해외 프로그램 보기',
+        highlights: [
+          {
+            org: 'AI EXPO KOREA 2026',
+            date: '2026년 5월 6–8일',
+            title: 'Folio 부스 운영 및 라이브 데모',
+            sub: '오프라인 전시 · 실시간 시연',
+            bullets: ['방문객에게 포트폴리오 업로드부터 AI 분석 결과 확인까지 Folio의 실제 동작 과정을 직접 시연·설명했습니다.']
+          },
+          {
+            org: 'AX Talent War Hackathon',
+            date: '2026년 7월',
+            title: 'MUSINSA 예선 챌린지 — 상위 약 10%',
+            sub: '약 5,300명 신청 · 예선 상위권',
+            bullets: ['MUSINSA 관련 비즈니스 문제를 정의하고 해결 방향을 탐색해 예선 상위 약 10% 안에 들었습니다.']
+          },
+          {
+            org: '대회 · 전시 · 논문',
+            date: '2026년',
+            title: 'ADSA+ EXPO 2026 아이디어톤 · 한국인공지능협회장상',
+            sub: '전시 참가 · 본선 진출 · 논문 투고',
+            bullets: [
+              'ADSA+ EXPO 2026(2026년 11월 26–27일) 전시에 참가하고 아이디어톤에서 한국인공지능협회장상을 수상했습니다.',
+              '경북대학교 스타트업 아이디어톤 본선에 진출했고, 삼성휴먼테크논문대상에 논문을 제출했습니다.'
+            ]
+          }
         ],
-        stackTitle: '기술 스택',
-        stack: [
-          ['언어', 'Python'],
-          ['백엔드', 'FastAPI · Pydantic'],
-          ['LLM / 에이전트', 'LangGraph · Hugging Face Transformers · PEFT · TRL'],
-          ['모델 서빙 · 음성', 'vLLM · SGLang · TensorRT-LLM · Whisper · CTranslate2'],
-          ['데이터베이스', 'PostgreSQL · pgvector · Neo4j'],
-          ['인프라 / 도구', 'Docker · GitHub · Weights & Biases']
+        awardsLabel: '수상 내역 (6건)',
+        awards: [
+          ['한국인공지능협회장상', 'ADSA+ EXPO 2026 아이디어톤'],
+          ['우수상', '연합 소프트웨어 해커톤'],
+          ['성장향상장학금 (100만 원)', '장학금'],
+          ['최우수상', '교내 해커톤'],
+          ['금상', '교내 캡스톤 프로젝트'],
+          ['동상', '교내 포트폴리오 대회']
         ],
-        linksTitle: '연락처 및 근거 자료',
-        links: [
-          ['이메일', 'wkdwnsals0413@gmail.com ↗', 'mailto:wkdwnsals0413@gmail.com', false],
-          ['GitHub', 'github.com/wkd09 ↗', 'https://github.com/wkd09', true],
-          ['LinkedIn', 'linkedin.com/in/junmin09 ↗', 'https://www.linkedin.com/in/junmin09/', true],
-          ['Gotion Agent 평가 요약', 'evidence/gotion-context-eval.html ↗', './evidence/gotion-context-eval.html', false],
-          ['Folio 저장소', 'github.com/Folio-Ai-project/Folio ↗', 'https://github.com/Folio-Ai-project/Folio', true]
+        intlLabel: '해외 연수 및 교류 프로그램',
+        intl: [
+          ['G-STEP 2025 (싱가포르)', '영어 연수 및 IT 기업 탐방 · 2025년 8월'],
+          ['일본 고교 수업 및 IT 기업 탐방', '현지 수업 참여 및 기업 방문 · 2026년 10월 5–9일'],
+          ['실리콘밸리 소프트웨어 연수 (미국)', '참가 예정 · 2027년 1월']
+        ]
+      },
+      education: {
+        title: '학력',
+        items: [
+          {
+            org: '경북소프트웨어마이스터고등학교',
+            date: '2025–2028',
+            title: '인공지능(AI) 전공',
+            sub: 'Gyeongbuk Software Meister High School · 대한민국',
+            bullets: ['팀 프로젝트(Gotion Agent, chi-go, Folio)와 오픈소스 기여(MLX, Haystack, LangChain Docs)를 중심으로 백엔드·AI 시스템을 학습하고 있습니다.']
+          }
+        ]
+      },
+      skills: {
+        title: '기술 스택',
+        groups: [
+          ['언어 · 백엔드', ['Python', 'SQL', 'FastAPI', 'Pydantic']],
+          ['LLM · 에이전트', ['LangGraph', 'Hugging Face Transformers']],
+          ['음성 추론 · 문서 처리', ['Whisper', 'CTranslate2', 'Silero VAD', 'pdfplumber', 'EasyOCR']],
+          ['데이터베이스 · 테스트 · 도구', ['PostgreSQL', 'pgvector', 'pytest', 'Docker', 'GitHub']]
+        ]
+      },
+      contact: {
+        title: '연락처',
+        lead: 'AI 엔지니어링, 오픈소스 협업, 프로젝트 관련 이야기는 이메일로 편하게 연락해 주세요.',
+        chips: [
+          { label: 'junminn.j@gmail.com', href: 'mailto:junminn.j@gmail.com', ext: false, primary: true },
+          { label: 'GitHub ↗', href: 'https://github.com/wkd09', ext: true, primary: false },
+          { label: 'LinkedIn ↗', href: 'https://www.linkedin.com/in/junmin09/', ext: true, primary: false },
+          { label: 'Gotion 평가 요약 ↗', href: './evidence/gotion-context-eval.html', ext: false, primary: false },
+          { label: 'Folio 저장소 ↗', href: 'https://github.com/Folio-Ai-project/Folio', ext: true, primary: false }
         ]
       },
       projects: {
         gotion: {
           num: '01', cat: '에이전트 · 문맥 제어', name: 'Gotion Agent',
-          meta: '팀 프로젝트 · 에이전트 & 문맥', tocMeta: '문맥 제어 · 검증 · 평가',
+          meta: '팀 프로젝트 · 노트 및 퀴즈 도우미', tocMeta: '문맥 제어 · 검증 · 평가',
+          figVal: '8 → 13 / 15', figSub: '답변 충족률 +33.4%p<br>입력 토큰 -45.7% · 비용 -31.8%',
+          cardMetrics: '<span><strong>86.7%</strong> 기준 충족 (13/15)</span><span><strong>-45.7%</strong> 입력 토큰</span><span><strong>-31.8%</strong> 추정 비용</span>',
+          cardLinks: [{ label: '평가 기록 ↗', href: './evidence/gotion-context-eval.html', ext: false }],
+          cardDetails: [
+            '기존 최근 8턴(각 1,000자) 절단에서 빠지던 퀴즈 <code>result</code> 필드를 질문 기반 최대 200건 후보 선별로 복구했습니다.',
+            '<strong>대화(2,000 tok) / 도구 결과(1,600 tok)</strong> 예산을 분리하고 LangGraph에서 허용 도구 필터링·2단계 실행 전 검증(Validator, Critic)을 추가했습니다.',
+            '<strong>한계:</strong> <code>gpt-4o-mini</code> temperature 0, 고정 15건 단일 실행 결과입니다(p50 -371 ms, p95 +88 ms). 사례 확대와 반복 실행 검증이 다음 과제입니다.'
+          ],
           desc: '긴 대화에서 이전 퀴즈와 사용자 조건이 빠지던 문제를 질문 기반 문맥 선별, 토큰 예산 분리, 실행 전 2단계 검증으로 해결했습니다.',
-          metricVal: '8/15 → 13/15',
-          metricSub: '답변 충족 +33.4%p<br>입력 토큰 -45.7% · 비용 -31.8%',
           tabs: [
             { id: 'overview', label: '01 문맥 관리' },
             { id: 'routing', label: '02 실행 전 검증' },
@@ -730,11 +875,17 @@
         },
 
         folio: {
-          num: '02', cat: '문서 AI · 백엔드', name: 'Folio',
-          meta: '팀 프로젝트 · 문서 AI', tocMeta: '공통 형식 · 병렬 처리',
+          num: '03', cat: '문서 AI · 백엔드', name: 'Folio',
+          meta: '팀 프로젝트 · AI 서버 개발 · 2026년 1–4월', tocMeta: '공통 형식 · 병렬 처리',
+          figVal: '단일 토큰', figSub: 'PDF·이미지 공통 블록<br>3개 작업 병렬 실행',
+          cardMetrics: '<span><strong>page · text · bbox</strong> 공통 형식</span><span><strong>3 workers</strong> 병렬 실행</span>',
+          cardLinks: [{ label: '저장소 ↗', href: 'https://github.com/Folio-Ai-project/Folio', ext: true }],
+          cardDetails: [
+            'PDF(<code>pdfplumber</code>)와 이미지(<code>EasyOCR</code>)의 다른 추출 결과를 <code>page + text + bbox</code> 공통 토큰으로 묶어 <code>_tokens_to_blocks</code>와 Pydantic 응답 모델로 연결했습니다.',
+            '핵심 분석만 순차로 두고 서로 독립적인 회사 추천·리뷰·로드맵 3개 작업을 <code>ThreadPoolExecutor(max_workers=3)</code>로 병렬 실행했습니다.',
+            '<strong>한계:</strong> 통합 <code>consulting</code> 응답을 위해 전체 완료를 기다리는 구조(All-Wait Join)이며, 동일 조건 순차 대비 지연 단축 수치는 원본 로그가 없어 별도로 주장하지 않습니다.'
+          ],
           desc: 'PDF(pdfplumber)와 이미지(EasyOCR)의 서로 다른 추출 결과를 하나의 좌표 토큰 형식으로 통합하고, 독립적인 3가지 세부 분석을 병렬 실행으로 분리했습니다.',
-          metricVal: '단일 토큰 형식',
-          metricSub: 'PDF·이미지 공통 블록 변환<br>세부 분석 3종 병렬 취합',
           tabs: [
             { id: 'overview', label: '01 문서 형식 통합' },
             { id: 'parallel', label: '02 병렬 실행' }
@@ -800,11 +951,17 @@
         },
 
         chigo: {
-          num: '03', cat: '음성 AI · 추론 최적화', name: 'chi-go',
-          meta: '팀 프로젝트 · 음성 AI', tocMeta: '음성 파이프라인 · CPU 벤치마크',
+          num: '02', cat: '음성 AI · 추론 최적화', name: 'chi-go',
+          meta: '팀 프로젝트 · 골프 음성 명령 API', tocMeta: '음성 파이프라인 · CPU 벤치마크',
+          figVal: 'p95 -35.1%', figSub: '4,069 → 2,640 ms (CPU INT8)<br>명령 일치 31/37 유지',
+          cardMetrics: '<span><strong>p95 -35.1%</strong> (4,069 → 2,640 ms)</span><span><strong>31/37</strong> 명령 일치 유지</span><span><strong>3종 기각</strong> 구조 축소</span>',
+          cardLinks: [],
+          cardDetails: [
+            '야외 무음·잡음을 막기 위해 <code>Silero VAD</code>로 실제 말소리만 통과시키고, 명령 미검출 시에만 한국어 숫자 힌트로 1회 재인식해 사용자 확인 후보를 반환합니다.',
+            '재인식은 Mel 입력이 같으므로 같은 요청 안의 Whisper <strong>Encoder 출력을 재사용</strong>해 정확도 31/37을 지키며 CPU p95를 1,429 ms 단축했습니다.',
+            '<strong>기각·한계:</strong> 5초 축소(28/37)와 재학습 없는 FFN·채널·블록 축소(11/37, 0/37)는 모두 기각했습니다. 합성 음성 37개×3회 로컬 벤치마크라 실제 야외 발화 검증이 추가로 필요합니다.'
+          ],
           desc: '짧은 한국어 골프 음성 명령의 오인식을 막기 위해 조건부 재인식과 사용자 확인 단계를 설계하고, 요청 내 Encoder 캐시와 구조 축소 실험을 측정했습니다.',
-          metricVal: 'p95 -35.1%',
-          metricSub: '정확도 31/37 유지 (CPU INT8)<br>구조 축소 3종 실험 후 기각',
           tabs: [
             { id: 'overview', label: '01 음성 파이프라인' },
             { id: 'evaluation', label: '02 CPU 벤치마크' }
@@ -897,70 +1054,215 @@
     },
 
     en: {
-      brand: 'PORTFOLIO 2026',
-      nav: { index: 'Projects', stack: 'Stack', contact: 'Contact' },
-      back: '← Projects',
+      brandMain: 'Junmin Jang',
+      brandSub: '· 장준민',
+      nav: {
+        opensource: 'Open Source',
+        projects: 'Projects',
+        strengths: 'Strengths',
+        activities: 'Activities',
+        education: 'Education',
+        skills: 'Skills',
+        contact: 'Contact'
+      },
+      back: '← Back to portfolio',
       pagerPrev: 'Previous project',
       pagerNext: 'Next project',
       pagerIndex: 'All projects',
-      footerLeft: 'Junmin Jang · AI Engineering Portfolio (2026)',
-      footerRight: 'AI SYSTEMS · AGENT · SPEECH',
-      metaDescription: 'Junmin Jang’s AI engineering portfolio: Gotion Agent context control, Folio document parsing & parallel pipeline, and chi-go speech speed optimization.',
+      footerLeft: 'Junmin Jang · South Korea',
+      footerRight: 'LAST UPDATED · 2026-12-23',
+      metaDescription: 'Junmin Jang’s AI engineering portfolio: merged open-source PRs in MLX, Haystack, and LangChain Docs, plus Gotion Agent, chi-go, and Folio.',
       docTitleHome: 'Junmin Jang — AI Engineering Portfolio',
-      cover: {
-        reg: 'Selected Engineering Case Studies · 01—03',
-        wordmark: 'portfolio',
-        statement: 'I define problems clearly and build practical AI systems that run reliably, with performance and trust I can measure and verify.',
-        authorName: 'Junmin Jang',
-        authorEn: 'AI Engineer · Backend & Inference',
-        contacts: [
-          { label: 'wkdwnsals0413@gmail.com', href: 'mailto:wkdwnsals0413@gmail.com', ext: false },
-          { label: 'github.com/wkd09', href: 'https://github.com/wkd09', ext: true },
-          { label: 'linkedin.com/in/junmin09', href: 'https://www.linkedin.com/in/junmin09/', ext: true }
+      hero: {
+        eyebrow: 'AI Engineer · South Korea',
+        name: 'Junmin Jang',
+        subname: '장준민',
+        role: 'Gyeongbuk Software Meister High School · AI Major (2025–2028)',
+        focus: 'LLM Agents · Speech Inference · Backend Systems · Open Source',
+        bio: 'I define problems clearly and build practical AI systems that run reliably, with performance and trust I can measure and verify.<br>When something breaks, I trace the root cause and leave regression tests and benchmark notes so others can verify every fix.',
+        chips: [
+          { label: 'junminn.j@gmail.com', href: 'mailto:junminn.j@gmail.com', ext: false, primary: true },
+          { label: 'GitHub ↗', href: 'https://github.com/wkd09', ext: true, primary: false },
+          { label: 'LinkedIn ↗', href: 'https://www.linkedin.com/in/junmin09/', ext: true, primary: false },
+          { label: 'Gotion Eval Notes ↗', href: './evidence/gotion-context-eval.html', ext: false, primary: false }
+        ],
+        ledgerHead: 'Selected highlights',
+        ledgerMore: 'All open-source PRs →',
+        ledgerMoreHref: '#opensource',
+        highlights: [
+          { val: '-62%', lbl: 'MLX', title: 'Apple MLX PR #5045 merged', meta: 'Skip unused graph build in BatchNorm eval · Apple M4', href: 'https://github.com/ml-explore/mlx/pull/5045', ext: true },
+          { val: '13/15', lbl: 'Gotion', title: 'Gotion Agent context manager', meta: 'Pass rate 53.3% → 86.7% · Input tokens -45.7%', href: './en.html#project-gotion', ext: false },
+          { val: '-35.1%', lbl: 'chi-go', title: 'chi-go Whisper CPU optimization', meta: 'Encoder cache cut p95 4,069 → 2,640 ms · 31/37 kept', href: './en.html#project-chigo', ext: false }
         ]
       },
-      index: {
-        topLeft: '02 / Projects', topCenter: 'Junmin Jang', topRight: 'Overview',
-        title: 'Projects',
-        intro: 'I turn problems into clear tests and keep only the designs that prove their value in numbers.<br>All three projects focus on the same three things: <strong>clean inputs · faster inference · checks before execution</strong>.',
-        cta: 'Read case study ↗',
-        stackStrip: 'Python · FastAPI · Pydantic · LangGraph · Whisper · CTranslate2 · PostgreSQL / pgvector'
+      strengths: {
+        title: 'How I work',
+        items: [
+          ['Find root causes & leave tests', 'Instead of patching symptoms, I trace the exact source line where something fails and add regression tests so it stays fixed.'],
+          ['Change one thing at a time', 'In both Gotion context selection and chi-go Encoder caching, I kept other variables fixed so accuracy, tokens, and speed stayed fair to compare.'],
+          ['Clear contracts & safety checks', 'Shared page tokens (Folio), allowed-tool lists and pre-run checks (Gotion), and user confirmation steps (chi-go) stop errors from spreading.'],
+          ['Reject optimizations that hurt accuracy', 'When un-retrained Whisper layer cuts broke accuracy, I kept them out of the app and wrote down the failed numbers and reasons.']
+        ]
       },
-      colophon: {
-        topLeft: '03 / Principles & Stack', topCenter: 'Junmin Jang / 장준민', topRight: 'Stack & Links',
-        kicker: 'Engineering Principles',
-        heading: 'Building AI systems<br>you can measure.',
-        lead: 'I focus less on the model call itself and more on the parts that usually break: clean inputs, context selection, checks before tools run, and speed measurement.',
-        principles: [
-          ['01 — Change One Thing at a Time', 'In both Gotion context selection and chi-go Encoder caching, I changed only one part at a time so I could measure accuracy, tokens, and speed fairly—and I always note sample limits.'],
-          ['02 — Clear Input & Output Rules', 'Shared page tokens (Folio), allowed-tool lists (Gotion), and confirmation candidates (chi-go) keep errors inside one step instead of spreading to the next.'],
-          ['03 — Write Down What Failed', 'Cuts that break accuracy—like shrinking Whisper layers without retraining—stay out of the app. Keeping failed results and reasons makes future choices clearer.']
+      opensource: {
+        title: 'Open Source',
+        sub: 'I fix bugs and slow paths in AI frameworks I use, leaving tests and benchmarks so maintainers can verify every change. 4 pull requests merged.',
+        linkText: 'GitHub ↗ github.com/wkd09',
+        linkHref: 'https://github.com/wkd09',
+        cta: 'View PR ↗',
+        detailLabel: 'Verification notes',
+        items: [
+          {
+            repo: 'MLX',
+            pr: 'PR #5045',
+            status: 'Merged',
+            href: 'https://github.com/ml-explore/mlx/pull/5045',
+            title: 'Skip unused graph work in BatchNorm eval',
+            desc: 'Moved batch statistics computation into only the branches that use it, so BatchNorm evaluation with running statistics skips graph construction.',
+            metrics: '<strong>Graph build -62.1–62.8%</strong> · Forward latency w/ sync <strong>-2.2–2.9%</strong> (Apple M4, 3 single-forward runs)',
+            bullets: [
+              'Moved batch statistics out of the eval path when running statistics are used so no unused compute graph is built.',
+              'Added regression tests covering this BatchNorm evaluation path.'
+            ]
+          },
+          {
+            repo: 'Haystack',
+            pr: 'PR #13721',
+            status: 'Merged',
+            href: 'https://github.com/deepset-ai/haystack/pull/13721',
+            title: 'Fix UTF-8 corruption in RecursiveDocumentSplitter',
+            desc: 'Counted UTF-8 character start bytes to slice source text at exact offsets, fixing Hangul and emoji corruption and wrong chunk offsets.',
+            metrics: '<strong>Hangul · emoji · chunk overlap</strong> regression tests · review feedback applied',
+            bullets: [
+              'Reproduced and fixed text corruption caused by multi-byte UTF-8 characters during splitting.',
+              'Added regression tests for Hangul, emoji, and chunk overlap and updated the PR based on reviewer feedback.'
+            ]
+          },
+          {
+            repo: 'Haystack',
+            pr: 'PR #14052',
+            status: 'Merged',
+            href: 'https://github.com/deepset-ai/haystack/pull/14052',
+            title: 'Skip comment headings in MarkdownHeaderSplitter',
+            desc: 'Scanned HTML comments and fenced code blocks in source order to skip headings inside HTML comment blocks instead of turning them into metadata.',
+            metrics: '<strong>133 / 133 pytest passed</strong> · docs & release notes updated',
+            bullets: [
+              'Tracked HTML comments and fenced code blocks in source order so commented headings are ignored.',
+              'Added regression tests for comments and code fences and updated docs and release notes.'
+            ]
+          },
+          {
+            repo: 'LangChain Docs',
+            pr: 'PR #8352',
+            status: 'Merged',
+            href: 'https://github.com/langchain-ai/docs/pull/8352',
+            title: 'Add DuckDBLoader to Python loader guide',
+            desc: 'Added DuckDBLoader to the Python document loader guide, noted its discontinued status, and linked directly to the source.',
+            metrics: '<strong>2-row split verified</strong> · merged into official docs',
+            bullets: [
+              'Documented the loader clearly alongside its discontinued status and upstream source link.',
+              'Verified that two query rows turned into separate documents with their own text and metadata.'
+            ]
+          }
+        ]
+      },
+      projectsSection: {
+        title: 'Projects',
+        sub: 'Expand “Details & limits” for a quick summary, or open “Case study →” for full diagrams and measured benchmarks.',
+        detailLabel: 'Details & limits',
+        openCaseStudy: 'Case study →'
+      },
+      activities: {
+        title: 'Awards & Activities',
+        sub: 'Live demos, hackathons, awards, and international study programs.',
+        foldLabel: 'Show all 6 awards & international programs',
+        highlights: [
+          {
+            org: 'AI EXPO KOREA 2026',
+            date: 'May 6–8, 2026',
+            title: 'Folio Booth and Live Demo',
+            sub: 'Live exhibition demo',
+            bullets: ['Walked booth visitors through Folio live, from uploading a portfolio to viewing the AI analysis.']
+          },
+          {
+            org: 'AX Talent War Hackathon',
+            date: 'Jul 2026',
+            title: 'MUSINSA Preliminary Challenge — Top ~10%',
+            sub: 'About 5,300 registered',
+            bullets: ['Defined a business problem related to MUSINSA and explored solutions, ranking in approximately the top 10% in the preliminary round.']
+          },
+          {
+            org: 'Competitions & Research',
+            date: '2026',
+            title: 'Korea AI Association Chair’s Award · ADSA+ EXPO 2026',
+            sub: 'Exhibition · Finals · Paper submission',
+            bullets: [
+              'Exhibited at ADSA+ EXPO 2026 (Nov 26–27, 2026) and won the Korea AI Association Chair’s Award at the ideathon.',
+              'Advanced to the finals of the Kyungpook National University Startup Ideathon and submitted a paper to the Samsung Humantech Paper Awards.'
+            ]
+          }
         ],
-        stackTitle: 'Tech Stack',
-        stack: [
-          ['Languages', 'Python'],
-          ['Backend', 'FastAPI · Pydantic'],
-          ['LLM / Agent', 'LangGraph · Hugging Face Transformers · PEFT · TRL'],
-          ['Serving & Speech', 'vLLM · SGLang · TensorRT-LLM · Whisper · CTranslate2'],
-          ['Database', 'PostgreSQL · pgvector · Neo4j'],
-          ['Infra / Tools', 'Docker · GitHub · Weights & Biases']
+        awardsLabel: 'Awards (6)',
+        awards: [
+          ['Korea Artificial Intelligence Association Chair’s Award', 'ADSA+ EXPO 2026 Ideathon'],
+          ['Excellence Award', 'Joint Software Hackathon'],
+          ['Growth and Improvement Scholarship', 'KRW 1,000,000'],
+          ['Top Excellence Award', 'School Hackathon'],
+          ['Gold Award', 'School Capstone Project'],
+          ['Bronze Award', 'School Portfolio Competition']
         ],
-        linksTitle: 'Contact & Evidence',
-        links: [
-          ['Email', 'wkdwnsals0413@gmail.com ↗', 'mailto:wkdwnsals0413@gmail.com', false],
-          ['GitHub', 'github.com/wkd09 ↗', 'https://github.com/wkd09', true],
-          ['LinkedIn', 'linkedin.com/in/junmin09 ↗', 'https://www.linkedin.com/in/junmin09/', true],
-          ['Gotion Evaluation Summary', 'evidence/gotion-context-eval.html ↗', './evidence/gotion-context-eval.html', false],
-          ['Folio Repository', 'github.com/Folio-Ai-project/Folio ↗', 'https://github.com/Folio-Ai-project/Folio', true]
+        intlLabel: 'International Programs',
+        intl: [
+          ['G-STEP 2025 (Singapore)', 'English training and IT company visits · Aug 2025'],
+          ['Japan High School & IT Visits', 'Joined classes and visited IT companies · Oct 5–9, 2026'],
+          ['Silicon Valley Software Study Program (US)', 'Scheduled · Jan 2027']
+        ]
+      },
+      education: {
+        title: 'Education',
+        items: [
+          {
+            org: 'Gyeongbuk Software Meister High School',
+            date: '2025–2028',
+            title: 'Major in Artificial Intelligence',
+            sub: 'South Korea',
+            bullets: ['Learning AI engineering through team projects (Gotion Agent, chi-go, Folio) and merged open-source contributions (MLX, Haystack, LangChain Docs).']
+          }
+        ]
+      },
+      skills: {
+        title: 'Technical Skills',
+        groups: [
+          ['Programming & Backend', ['Python', 'SQL', 'FastAPI', 'Pydantic']],
+          ['LLMs & Agents', ['LangGraph', 'Hugging Face Transformers']],
+          ['Speech & Document Processing', ['Whisper', 'CTranslate2', 'Silero VAD', 'pdfplumber', 'EasyOCR']],
+          ['Databases, Testing & Tools', ['PostgreSQL', 'pgvector', 'pytest', 'Docker', 'GitHub']]
+        ]
+      },
+      contact: {
+        title: 'Contact',
+        lead: 'Feel free to reach out by email about AI engineering, open-source work, or projects.',
+        chips: [
+          { label: 'junminn.j@gmail.com', href: 'mailto:junminn.j@gmail.com', ext: false, primary: true },
+          { label: 'GitHub ↗', href: 'https://github.com/wkd09', ext: true, primary: false },
+          { label: 'LinkedIn ↗', href: 'https://www.linkedin.com/in/junmin09/', ext: true, primary: false },
+          { label: 'Gotion Eval Summary ↗', href: './evidence/gotion-context-eval.html', ext: false, primary: false },
+          { label: 'Folio Repository ↗', href: 'https://github.com/Folio-Ai-project/Folio', ext: true, primary: false }
         ]
       },
       projects: {
         gotion: {
           num: '01', cat: 'Agent & Context', name: 'Gotion Agent',
-          meta: 'Team project · Agent & Context', tocMeta: 'Context · Checks · Eval',
+          meta: 'Team project · Notes & Quiz Assistant', tocMeta: 'Context · Checks · Eval',
+          figVal: '8 → 13 / 15', figSub: 'Pass rate +33.4%p<br>Input tokens -45.7% · Cost -31.8%',
+          cardMetrics: '<span><strong>86.7%</strong> criteria met (13/15)</span><span><strong>-45.7%</strong> input tokens</span><span><strong>-31.8%</strong> est. cost</span>',
+          cardLinks: [{ label: 'Eval notes ↗', href: './evidence/gotion-context-eval.html', ext: false }],
+          cardDetails: [
+            'Recovered dropped quiz <code>result</code> fields from an 8-turn cut by picking relevant history from up to 200 turns.',
+            'Split budgets into <strong>chat (2,000 tok) and tool output (1,600 tok)</strong>, plus LangGraph tool filtering and two pre-run checks (Validator, Critic).',
+            '<strong>Limits:</strong> Single run of 15 fixed cases using <code>gpt-4o-mini</code> at temperature 0 (p50 -371 ms, p95 +88 ms). Expanding tests and repeated runs are next.'
+          ],
           desc: 'Fixed dropped quiz context and user rules in long chats by picking relevant history, splitting token budgets, and adding two checks before tools run.',
-          metricVal: '8/15 → 13/15',
-          metricSub: 'Pass rate +33.4%p<br>Input tokens -45.7% · Cost -31.8%',
           tabs: [
             { id: 'overview', label: '01 Context Manager' },
             { id: 'routing', label: '02 Pre-run Checks' },
@@ -1073,11 +1375,17 @@
         },
 
         folio: {
-          num: '02', cat: 'Document AI & Backend', name: 'Folio',
-          meta: 'Team project · Document AI', tocMeta: 'Shared Format · Parallel Run',
+          num: '03', cat: 'Document AI & Backend', name: 'Folio',
+          meta: 'Team project · AI Server · Jan–Apr 2026', tocMeta: 'Shared Format · Parallel Run',
+          figVal: 'One Schema', figSub: 'Shared PDF/image blocks<br>3 parallel review tasks',
+          cardMetrics: '<span><strong>page · text · bbox</strong> shared format</span><span><strong>3 workers</strong> in parallel</span>',
+          cardLinks: [{ label: 'Repository ↗', href: 'https://github.com/Folio-Ai-project/Folio', ext: true }],
+          cardDetails: [
+            'Normalized PDF (<code>pdfplumber</code>) and image (<code>EasyOCR</code>) outputs into <code>page + text + bbox</code> tokens for <code>_tokens_to_blocks</code> and Pydantic response models.',
+            'Kept the core analysis sequential and ran company recommendations, portfolio reviews, and growth roadmaps across 3 threads via <code>ThreadPoolExecutor(max_workers=3)</code>.',
+            '<strong>Limits:</strong> Uses an all-wait join for one consistent <code>consulting</code> response; matched sequential-vs.-parallel timing deltas are omitted without baseline logs.'
+          ],
           desc: 'Turned different PDF (pdfplumber) and image (EasyOCR) outputs into one shared page-token format and ran 3 independent review steps in parallel.',
-          metricVal: 'One Token Format',
-          metricSub: 'Shared PDF/image blocks<br>3 parallel review tasks',
           tabs: [
             { id: 'overview', label: '01 Shared Format' },
             { id: 'parallel', label: '02 Parallel Run' }
@@ -1143,11 +1451,17 @@
         },
 
         chigo: {
-          num: '03', cat: 'Speech AI & Speed', name: 'chi-go',
-          meta: 'Team project · Speech AI', tocMeta: 'Speech · CPU Benchmark',
+          num: '02', cat: 'Speech AI & Speed', name: 'chi-go',
+          meta: 'Team project · Golf Voice Command API', tocMeta: 'Speech · CPU Benchmark',
+          figVal: 'p95 -35.1%', figSub: '4,069 → 2,640 ms (CPU INT8)<br>31/37 match kept',
+          cardMetrics: '<span><strong>p95 -35.1%</strong> (4,069 → 2,640 ms)</span><span><strong>31/37</strong> command match kept</span><span><strong>3 cuts rejected</strong></span>',
+          cardLinks: [],
+          cardDetails: [
+            'Filtered silence with <code>Silero VAD</code>, retried once with Korean number hints only when no command was found, and returned confirmation choices to protect the scorecard.',
+            'Reused the same-request Whisper <strong>Encoder output</strong> during retry because the Mel audio input is unchanged, saving 1,429 ms on CPU p95 at 31/37 match.',
+            '<strong>Rejected & limits:</strong> Rejected 5s cropping (28/37) and un-retrained FFN, channel, and block cuts (11/37, 0/37). Tested on 37 synthetic commands × 3 locally; outdoor speech validation is still needed.'
+          ],
           desc: 'Reduced errors in short Korean golf voice commands with one smart retry and a user check step, then tested Encoder caching and model cuts on CPU.',
-          metricVal: 'p95 -35.1%',
-          metricSub: '31/37 accuracy kept (CPU INT8)<br>3 shrunk variants rejected',
           tabs: [
             { id: 'overview', label: '01 Speech Pipeline' },
             { id: 'evaluation', label: '02 CPU Benchmark' }
@@ -1254,10 +1568,10 @@
 
   const languageSwitch = () => {
     const hash = window.location.hash || '#main';
-    return `<div class="lang-switch" aria-label="${en ? 'Language' : '언어'}"><a href="./generated-page.html${hash}" lang="ko" ${!en ? 'aria-current="page"' : ''}>KO</a><span class="separator" aria-hidden="true">/</span><a href="./en.html${hash}" lang="en" ${en ? 'aria-current="page"' : ''}>EN</a></div>`;
+    return `<div class="lang-switch" aria-label="${en ? 'Language' : '언어'}"><a href="./generated-page.html${hash}" lang="ko" ${!en ? 'aria-current="page"' : ''}>KO</a><a href="./en.html${hash}" lang="en" ${en ? 'aria-current="page"' : ''}>EN</a></div>`;
   };
 
-  const renderHeader = () => `<header class="site-header"><div class="shell header-inner"><a class="brand" href="./${page}#main" aria-label="${en ? 'Junmin Jang home' : '장준민 홈'}">${t.brand}<span>.</span></a><div class="header-actions"><nav class="primary-nav" aria-label="${en ? 'Main navigation' : '주요 메뉴'}"><a href="./${page}#projects">${t.nav.index}</a><a href="./${page}#stack">${t.nav.stack}</a><a href="./${page}#contact">${t.nav.contact}</a></nav>${languageSwitch()}</div></div></header>`;
+  const renderHeader = () => `<header class="site-header"><div class="shell header-inner"><a class="brand" href="./${page}#main" aria-label="${en ? 'Junmin Jang home' : '장준민 홈'}">${t.brandMain} <span>${t.brandSub}</span></a><div class="header-actions"><nav class="primary-nav" aria-label="${en ? 'Main navigation' : '주요 메뉴'}"><a href="./${page}#opensource">${t.nav.opensource}</a><a href="./${page}#projects">${t.nav.projects}</a><a href="./${page}#strengths">${t.nav.strengths}</a><a href="./${page}#activities">${t.nav.activities}</a><a href="./${page}#education">${t.nav.education}</a><a href="./${page}#skills">${t.nav.skills}</a><a href="./${page}#contact">${t.nav.contact}</a></nav>${languageSwitch()}</div></div></header>`;
 
   const renderFooter = () => `<footer class="site-footer"><div class="shell footer-inner"><span>${t.footerLeft}</span><span>${t.footerRight}</span></div></footer>`;
 
@@ -1279,83 +1593,148 @@
 
   /* ==================== HOME VIEW ==================== */
   const renderHome = () => {
-    const c = t.cover;
-    const idx = t.index;
-    const col = t.colophon;
+    const h = t.hero;
+    const st = t.strengths;
+    const oss = t.opensource;
+    const ps = t.projectsSection;
+    const act = t.activities;
+    const edu = t.education;
+    const sk = t.skills;
+    const ct = t.contact;
 
-    const tocRows = projectOrder.map(id => {
+    const heroLedgerItems = h.highlights.map(item => `<a class="ledger-item" href="${item.href}"${extAttrs(item.ext)}>
+      <div class="pub-tile"><span class="pub-tile-val">${item.val}</span><span class="pub-tile-lbl">${item.lbl}</span></div>
+      <div><div class="ledger-item-title">${item.title}</div><div class="ledger-item-meta">${item.meta}</div></div>
+    </a>`).join('');
+
+    const strengthCards = st.items.map(([title, desc]) => `<div class="strength-item"><h3>${title}</h3><p>${desc}</p></div>`).join('');
+
+    const ossRows = oss.items.map(item => `<article class="pub-row">
+      <div class="oss-plate"><span class="oss-repo">${item.repo}</span><span class="oss-pr">${item.pr}</span><span class="meta-pill">${item.status}</span></div>
+      <div>
+        <h3 class="pub-main-title"><a href="${item.href}" target="_blank" rel="noopener noreferrer">${item.title}</a></h3>
+        <p class="pub-desc">${item.desc}</p>
+        <p class="pub-metrics">${item.metrics}</p>
+        <details class="inline-detail">
+          <summary>${oss.detailLabel}</summary>
+          <div class="inline-detail-body"><ul>${item.bullets.map(b => `<li>${b}</li>`).join('')}</ul></div>
+        </details>
+      </div>
+      <div class="row-actions"><a href="${item.href}" target="_blank" rel="noopener noreferrer">${oss.cta}</a></div>
+    </article>`).join('');
+
+    const projectCards = projectOrder.map(id => {
       const p = t.projects[id];
-      return `<a class="cover-toc-row" href="./${page}#project-${id}"><span class="idx">${p.num}</span><span class="proj">${p.name}</span><span class="meta">${p.tocMeta} ↗</span></a>`;
+      const extraLinks = (p.cardLinks || []).map(l => `<a href="${l.href}"${extAttrs(l.ext)}>${l.label}</a>`).join('');
+      return `<article class="project-card">
+        <a class="card-fig" href="./${page}#project-${id}">
+          <div class="card-fig-top"><span class="fig-num">${p.num}</span><span>${p.cat}</span></div>
+          <div><div class="card-fig-val">${p.figVal}</div><div class="card-fig-sub">${p.figSub}</div></div>
+          <div class="card-fig-cta">${ps.openCaseStudy}</div>
+        </a>
+        <div>
+          <div class="card-meta-row">
+            <span class="card-meta">${p.meta}</span>
+            <div class="card-links"><a href="./${page}#project-${id}">${ps.openCaseStudy}</a>${extraLinks}</div>
+          </div>
+          <h3 class="card-title"><a href="./${page}#project-${id}">${p.name}</a></h3>
+          <p class="card-desc">${p.desc}</p>
+          <div class="metrics-line">${p.cardMetrics}</div>
+          <details class="inline-detail">
+            <summary>${ps.detailLabel}</summary>
+            <div class="inline-detail-body">
+              <ul>${p.cardDetails.map(b => `<li>${b}</li>`).join('')}</ul>
+              <div class="inline-detail-actions"><a class="accent-link" href="./${page}#project-${id}">${en ? 'View diagrams & benchmarks →' : '전체 도식 · 벤치마크 보기 →'}</a></div>
+            </div>
+          </details>
+        </div>
+      </article>`;
     }).join('');
 
-    const ledgerRows = projectOrder.map(id => {
-      const p = t.projects[id];
-      return `<a class="ledger-row" href="./${page}#project-${id}">
-        <div class="ledger-num">${p.num}</div>
-        <div class="ledger-title-col"><div class="cat">${p.cat}</div><div class="name">${p.name}</div><div class="pages">${p.meta}</div></div>
-        <div class="ledger-desc">${p.desc}</div>
-        <div class="ledger-metric"><div class="val">${p.metricVal}</div><div class="sub">${p.metricSub}</div><span class="row-cta">${idx.cta}</span></div>
-      </a>`;
-    }).join('');
+    const activityRows = act.highlights.map(item => `<div class="role-row">
+      <div class="role-meta"><div class="role-org">${item.org}</div><div>${item.date}</div></div>
+      <div class="role-body"><h3>${item.title}</h3><p class="role-sub">${item.sub}</p><ul class="role-bullets">${item.bullets.map(b => `<li>${b}</li>`).join('')}</ul></div>
+    </div>`).join('');
+
+    const awardRows = act.awards.map(([name, meta]) => `<li class="award-item"><strong>${name}</strong><span class="award-meta">${meta}</span></li>`).join('');
+    const intlRows = act.intl.map(([name, meta]) => `<li class="award-item"><strong>${name}</strong><span class="award-meta">${meta}</span></li>`).join('');
+
+    const eduRows = edu.items.map(item => `<div class="role-row">
+      <div class="role-meta"><div class="role-org">${item.org}</div><div>${item.date}</div></div>
+      <div class="role-body"><h3>${item.title}</h3><p class="role-sub">${item.sub}</p><ul class="role-bullets">${item.bullets.map(b => `<li>${b}</li>`).join('')}</ul></div>
+    </div>`).join('');
+
+    const skillGroups = sk.groups.map(([label, tags]) => `<div class="tool-group"><h3>${label}</h3><div class="tag-list">${tags.map(tag => `<span class="tag">${tag}</span>`).join('')}</div></div>`).join('');
+
+    const renderChips = (chips) => `<div class="chips">${chips.map(c => `<a class="chip${c.primary ? ' primary' : ''}" href="${c.href}"${extAttrs(c.ext)}>${c.label}</a>`).join('')}</div>`;
 
     return `<main id="main" tabindex="-1">
-      <section class="cover-section" aria-label="${en ? 'Cover' : '표지'}">
-        <div class="shell">
-          ${renderFolioTop(en ? ['01 / COVER', 'JUNMIN JANG', 'AI SYSTEMS · AGENT · SPEECH'] : ['01 / 표지', '장준민 · AI 엔지니어', 'AI 시스템 · 에이전트 · 음성'])}
-          <div class="cover-grid">
-            <div class="cover-left">
-              <div class="cover-reg"><span class="accent-dot" aria-hidden="true"></span><span>${c.reg}</span></div>
-              <div class="cover-title-block">
-                <h1 class="cover-wordmark">${c.wordmark}<span class="mark">.</span></h1>
-                <p class="cover-statement">${c.statement}</p>
-              </div>
-            </div>
-            <div class="cover-right">
-              <div class="cover-author">
-                <div class="cover-author-name">${c.authorName}</div>
-                <div class="cover-author-en">${c.authorEn}</div>
-              </div>
-              <nav class="cover-toc" aria-label="${en ? 'Selected projects' : '프로젝트 목차'}">${tocRows}</nav>
-              <div class="cover-contact">${c.contacts.map(item => `<a href="${item.href}"${extAttrs(item.ext)}>${item.label}</a>`).join('')}</div>
-            </div>
-          </div>
+      <section class="shell hero" aria-label="${en ? 'Introduction' : '소개'}">
+        <div>
+          <p class="hero-eyebrow">${h.eyebrow}</p>
+          <h1 class="hero-name">${h.name}<span class="hero-subname">${h.subname}</span></h1>
+          <p class="hero-role">${h.role}</p>
+          <p class="hero-focus">${h.focus}</p>
+          <p class="hero-bio">${h.bio}</p>
+          ${renderChips(h.chips)}
         </div>
+        <aside class="ledger" aria-label="${h.ledgerHead}">
+          <p class="ledger-head">${h.ledgerHead}</p>
+          ${heroLedgerItems}
+          <a class="ledger-more" href="${h.ledgerMoreHref}">${h.ledgerMore}</a>
+        </aside>
       </section>
 
-      <section class="index-section" id="projects" aria-labelledby="index-heading">
-        <div class="shell">
-          ${renderFolioTop([idx.topLeft, idx.topCenter, idx.topRight])}
-          <div class="index-head">
-            <h2 id="index-heading">${idx.title}</h2>
-            <p>${idx.intro}</p>
-          </div>
-          <div class="ledger-list">${ledgerRows}</div>
-          <div class="index-stack-strip"><span>${idx.stackStrip}</span><span>01—03</span></div>
-        </div>
+      <section class="shell block" id="strengths" aria-labelledby="strengths-heading">
+        <div class="section-head"><h2 id="strengths-heading">${st.title}</h2></div>
+        <div class="strength-grid">${strengthCards}</div>
       </section>
 
-      <section class="colophon-section" id="stack" aria-labelledby="colophon-heading">
-        <div class="shell">
-          ${renderFolioTop([col.topLeft, col.topCenter, col.topRight])}
-          <div class="colophon-grid">
-            <div class="colophon-left">
-              <div class="kicker">${col.kicker}</div>
-              <h2 class="colophon-hed" id="colophon-heading">${col.heading}</h2>
-              <p class="body-copy">${col.lead}</p>
-              <div class="principle-list">${col.principles.map(([pt, pd]) => `<div class="principle-row"><div class="pt">${pt}</div><div class="pd">${pd}</div></div>`).join('')}</div>
-            </div>
-            <div class="colophon-right">
-              <div>
-                <div class="colophon-subhead">${col.stackTitle}</div>
-                <div class="stack-ledger">${col.stack.map(([cat, val]) => `<div class="stack-row"><span class="cat">${cat}</span><span class="val">${val}</span></div>`).join('')}</div>
-              </div>
-              <div id="contact">
-                <div class="colophon-subhead">${col.linksTitle}</div>
-                <div class="link-ledger">${col.links.map(([label, text, href, ext]) => `<div class="link-row"><span>${label}</span><a href="${href}"${extAttrs(ext)}>${text}</a></div>`).join('')}</div>
-              </div>
-            </div>
-          </div>
+      <section class="shell block" id="opensource" aria-labelledby="opensource-heading">
+        <div class="section-head">
+          <div><h2 id="opensource-heading">${oss.title}</h2><p class="section-sub">${oss.sub}</p></div>
+          <a class="section-link" href="${oss.linkHref}" target="_blank" rel="noopener noreferrer">${oss.linkText}</a>
         </div>
+        <div class="pub-list">${ossRows}</div>
+      </section>
+
+      <section class="shell block" id="projects" aria-labelledby="projects-heading">
+        <div class="section-head">
+          <div><h2 id="projects-heading">${ps.title}</h2><p class="section-sub">${ps.sub}</p></div>
+        </div>
+        <div class="card-list">${projectCards}</div>
+      </section>
+
+      <section class="shell block" id="activities" aria-labelledby="activities-heading">
+        <div class="section-head">
+          <div><h2 id="activities-heading">${act.title}</h2><p class="section-sub">${act.sub}</p></div>
+        </div>
+        <div class="role-list">${activityRows}</div>
+        <details class="fold">
+          <summary>${act.foldLabel}</summary>
+          <div class="fold-body">
+            <div class="sub-group-label">${act.awardsLabel}</div>
+            <ul class="award-list">${awardRows}</ul>
+            <div class="sub-group-label">${act.intlLabel}</div>
+            <ul class="award-list">${intlRows}</ul>
+          </div>
+        </details>
+      </section>
+
+      <section class="shell block" id="education" aria-labelledby="education-heading">
+        <div class="section-head"><h2 id="education-heading">${edu.title}</h2></div>
+        <div class="role-list">${eduRows}</div>
+      </section>
+
+      <section class="shell block" id="skills" aria-labelledby="skills-heading">
+        <div class="section-head"><h2 id="skills-heading">${sk.title}</h2></div>
+        <div class="tools-grid">${skillGroups}</div>
+      </section>
+
+      <section class="shell block" id="contact" aria-labelledby="contact-heading">
+        <div class="section-head"><h2 id="contact-heading">${ct.title}</h2></div>
+        <p class="contact-lead">${ct.lead}</p>
+        ${renderChips(ct.chips)}
       </section>
     </main>`;
   };
