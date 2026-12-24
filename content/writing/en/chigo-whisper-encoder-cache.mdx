@@ -1,0 +1,40 @@
+---
+title: chi-go Whisper Encoder caching and model cuts
+description: Two CPU experiments on Korean golf commands separate same-request caching from unretrained Whisper small architecture changes.
+tags: [Speech AI, Evaluation]
+order: 2
+date: "2026-12-24"
+---
+
+## What a retry can reuse
+
+Silero VAD filters the audio before creating Whisper Mel features. The API adds a Korean number hint and retries once if the first decode finds no command. That retry changes the Decoder hint while the model and Mel input remain the same. Reusing the Encoder output is limited to matching model and Mel input within the request. The API returns confirmation choices and a correction log, and the user confirms the score in the app.
+
+## Experiment A · CPU command API
+
+The local FastAPI benchmark used CTranslate2 INT8 and ran 37 synthetic commands three times each, for 111 requests.
+
+| Setting | Command and argument match | p50 | p95 |
+| --- | ---: | ---: | ---: |
+| 30-second baseline | 31/37 | 1,700 ms | 4,069 ms |
+| 30 seconds with same-request Encoder caching | 31/37 | 1,585 ms | 2,640 ms |
+| 5-second input with 30-second retry on miss | 28/37 | 459 ms | 2,111 ms |
+
+Caching kept the same 31/37 matches and cut p95 by 1,429 ms (35.1%). The five-second input was rejected after matches fell to 28/37.
+
+## Experiment B · Model changes without retraining
+
+The second experiment used PyTorch FP32 Whisper small with the same Decoder. It checked command match on 37 cases and measured Encoder latency on six utterances, with three runs per utterance.
+
+| Setting | Encoder p50 | Command match | Decision |
+| --- | ---: | ---: | --- |
+| Original model | 530.1 ms | 27/37 | Baseline |
+| Average adjacent time frames (1,500 → 750) | 282.1 ms | 29/37 | Follow-up candidate |
+| Narrower FFN (3,072 → 2,048) | 439.8 ms | 11/37 | Rejected |
+| 512 channels / 8 blocks, cut separately | 351.6 / 358.4 ms | 0/37 each | Rejected |
+
+## Scope
+
+Experiment A measured the local command API. Experiment B measured Encoder latency and command match under a different runtime. Each result belongs to its own baseline. The synthetic speech tests leave performance with real speakers and outdoor noise open.
+
+[See the chi-go benchmark](/projects/chigo/#evaluation)

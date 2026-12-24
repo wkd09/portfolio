@@ -1,0 +1,27 @@
+---
+title: Reproduction and regression tests in open source
+description: How four merged PRs in MLX, Haystack, and LangChain Docs made fixes and examples verifiable.
+tags: [Open Source, Testing]
+order: 3
+date: "2026-12-24"
+---
+
+## MLX · Trace unused work in evaluation
+
+[MLX #5045](https://github.com/ml-explore/mlx/pull/5045) traced BatchNorm evaluation when running statistics are used. Moving batch statistics computation into the branches that need it avoided unused graph construction. The PR added a regression test for that evaluation path. On an Apple M4, the median of three single-forward runs showed 62.1–62.8% less graph construction and 2.2–2.9% lower forward latency with synchronization.
+
+## Haystack · Make input boundaries test cases
+
+[Haystack #13721](https://github.com/deepset-ai/haystack/pull/13721) fixed corruption and incorrect offsets around UTF-8 boundaries in `RecursiveDocumentSplitter`. Counting character-start bytes let the splitter slice the original text at the right offsets. Review feedback informed the regression coverage for Hangul, emoji, and chunk overlap.
+
+[Haystack #14052](https://github.com/deepset-ai/haystack/pull/14052) fixed `MarkdownHeaderSplitter` treating headings inside HTML comments as metadata. Tracking HTML comment blocks and fenced code blocks in document order fixed the parsing and provided boundaries for regression tests. All 133 pytest cases passed, and the PR updated the docs and release notes.
+
+## LangChain Docs · Verify the example output
+
+[LangChain Docs #8352](https://github.com/langchain-ai/docs/pull/8352) added DuckDBLoader to the Python loader guide, documented its discontinued status, and linked to the source. Verification checked that two query rows became two separate documents with their own text and metadata.
+
+## What to leave for a reviewer
+
+Record the input or environment needed to reproduce the issue, and connect each changed branch to the check that verifies its result. Performance changes benefit from a before-and-after measurement with the device and run count. A documentation change can be verified against the output its example promises.
+
+[See the open-source contribution ledger](/open-source/)

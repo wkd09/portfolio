@@ -4,3 +4,14 @@
 # Local design-review artifacts
 .design-evidence/
 design-qa.md
+
+# Next.js build artifacts
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+/public/rss.xml
+/public/en/rss.xml
+/public/sitemap.xml
+/public/robots.txt

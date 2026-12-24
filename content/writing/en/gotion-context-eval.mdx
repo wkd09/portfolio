@@ -1,0 +1,36 @@
+---
+title: Gotion Agent multi-turn context evaluation
+description: A 15-case comparison of answer quality, token usage, and latency after changing the context passed to the answer tool.
+tags: [Agents, Evaluation]
+order: 1
+date: "2026-12-24"
+---
+
+## Method
+
+The baseline (`be5324d`) and update (`c1eb066`) each ran the same 15 fixed multi-turn cases once. Both used the same agent graph, rule-based Planner, Critic and Executor, and real LLM answer tool. The answer model was `gpt-4o-mini-2024-07-18` at temperature 0.
+
+The only changed input was the context passed to the answer tool. The baseline retained the latest eight messages at up to 1,000 characters each and dropped the quiz `result` field, which contained the questions and choices. The update selected relevant history from up to 200 messages in the same session and used separate budgets for chat (2,000 tokens) and tool output (1,600 tokens). Live DB retrieval and LLM planning were excluded. Saved final answers were checked for the facts and format required by each case.
+
+## Results
+
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Final answers meeting case criteria | 8/15 (53.3%) | 13/15 (86.7%) |
+| Model-reported input tokens | 17,577 | 9,551 |
+| Input and output tokens | 20,469 | 12,453 |
+| Estimated answer-call cost | $0.003921 | $0.002675 |
+| Latency p50 | 1,596 ms | 1,225 ms |
+| Latency p95 | 7,683 ms | 7,771 ms |
+
+Input tokens fell by 45.7% and p50 fell by 371 ms. The p95 result rose by 88 ms, so the tail latency needs further testing.
+
+## Scope and remaining failures
+
+The cost estimate applies the published prices cited in the source report to model-reported input, output, and cached tokens. It covers only answer calls. Cache usage depends on run order. An invoice, full agent/API costs, statistical significance, reproducibility, and production performance are outside the scope of this single comparison.
+
+Two cases still failed. One requested an English answer and received Korean. Another produced a long reply to low-information repeated text and failed the format check. Next steps in the case study include more scenarios, repeated runs, and comparisons of other budget splits.
+
+The source report and per-case results are `docs/agent-context-live-eval.md` and `docs/agent-context-live-eval.json` in the Gotion repository. This summary contains no conversation transcripts or private data. A public repository link could not be verified.
+
+[See the Gotion evaluation spread](/projects/gotion/#evaluation)
